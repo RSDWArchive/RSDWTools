@@ -26,10 +26,10 @@
         "ObjectName": "BlueprintGeneratedClass'PA_Secateurs_Harvest_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Farming/Tools/PA_Secateurs_Harvest.0"
       },
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
@@ -67,6 +67,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Skeleton/Weapons/Tool/Secateurs_Iron_1h_01/SM_Secateurs_Iron_1h_01_Drop.SM_Secateurs_Iron_1h_01_Drop",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 11.0,
+          "Z": 4.6456985
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -8.367971,
+          "Y": -3.3543015,
+          "Z": -12.0
+        },
+        "Max": {
+          "X": 8.367971,
+          "Y": 3.6456985,
+          "Z": 34.0
+        },
+        "IsValid": 1
       },
       "Weight": 2.0,
       "Category": {

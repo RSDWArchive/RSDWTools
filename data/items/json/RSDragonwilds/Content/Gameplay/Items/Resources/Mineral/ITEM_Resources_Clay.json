@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Clay/SM_Clay_Ore_Small_01.SM_Clay_Ore_Small_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.2845626,
+          "Y": 1.0098066,
+          "Z": 9.422023
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -9.317667,
+          "Y": -12.209036,
+          "Z": -8.422023
+        },
+        "Max": {
+          "X": 11.886793,
+          "Y": 10.189423,
+          "Z": 12.4113
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

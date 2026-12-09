@@ -29,6 +29,35 @@
         "AssetPathName": "/DowdunReach/Art/Item/Resources/Cloths/SM_Mystic_Cloth_01.SM_Mystic_Cloth_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.16425228,
+          "Y": -0.065683365,
+          "Z": 15.815903
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -28.936808,
+          "Y": -25.361832,
+          "Z": -0.9864406
+        },
+        "Max": {
+          "X": 28.80544,
+          "Y": 25.690338,
+          "Z": 14.815903
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
@@ -36,6 +65,9 @@
       "Category": {
         "TagName": "Item.Resource"
       },
+      "ItemFilterTags": [
+        "ItemFilter.Material.Textile"
+      ],
       "AudioSwitchTag": {
         "TagName": "Audio.Cloth"
       },

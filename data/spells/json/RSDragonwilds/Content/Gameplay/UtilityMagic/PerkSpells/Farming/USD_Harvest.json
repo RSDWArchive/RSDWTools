@@ -1,38 +1,12 @@
 [
   {
-    "Type": "DominionShape_Sphere",
-    "Name": "DominionShape_Sphere_0",
-    "Outer": {
-      "ObjectName": "SpellModule_Shape'USD_Harvest:SpellModule_Shape_0'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.7"
-    },
-    "Class": "UScriptClass'DominionShape_Sphere'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Radius": 750.0
-    }
-  },
-  {
-    "Type": "DominionShape_Sphere",
-    "Name": "DominionShape_Sphere_1",
-    "Outer": {
-      "ObjectName": "SpellModule_Shape'USD_Harvest:SpellModule_Shape_0'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.7"
-    },
-    "Class": "UScriptClass'DominionShape_Sphere'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Radius": 1250.0
-    }
-  },
-  {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Harvest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.9"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Cast",
@@ -48,13 +22,13 @@
     }
   },
   {
-    "Type": "SpellModule_Collision",
+    "Type": "AbilityModule_Collision",
     "Name": "SpellModule_Collision_3",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Harvest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.9"
     },
-    "Class": "UScriptClass'SpellModule_Collision'",
+    "Class": "UScriptClass'AbilityModule_Collision'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Profile": {
@@ -74,7 +48,7 @@
       },
       "ModuleName": "HarvestCollision",
       "Triggers": {
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "PlayMontageRef": {
           "ModuleName": "PlayMontage"
         },
@@ -86,13 +60,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Harvest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.9"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -125,13 +99,13 @@
     }
   },
   {
-    "Type": "SpellModule_Harvest",
+    "Type": "AbilityModule_Harvest",
     "Name": "SpellModule_Harvest_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Harvest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.9"
     },
-    "Class": "UScriptClass'SpellModule_Harvest'",
+    "Class": "UScriptClass'AbilityModule_Harvest'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Harvest",
@@ -143,35 +117,36 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Harvest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.9"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Sorcery_Spellcast_Harvest'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/Farming/Harvest/AM_PlayerM_Sorcery_Spellcast_Harvest.0"
       },
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage"
     }
   },
   {
-    "Type": "SpellModule_Shape",
+    "Type": "AbilityModule_Shape",
     "Name": "SpellModule_Shape_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Harvest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.9"
     },
-    "Class": "UScriptClass'SpellModule_Shape'",
+    "Class": "UScriptClass'AbilityModule_Shape'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Shape": {
         "ObjectName": "DominionShape_Sphere'USD_Harvest:SpellModule_Shape_0.DominionShape_Sphere_0'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.0"
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.7"
       },
       "PerkForUpgradedShape": {
         "ObjectName": "SkillPerkData'PerkV2_Farming_HarvestSpellUpgrade'",
@@ -179,7 +154,7 @@
       },
       "UpgradedShape": {
         "ObjectName": "DominionShape_Sphere'USD_Harvest:SpellModule_Shape_0.DominionShape_Sphere_1'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.1"
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.8"
       },
       "ModuleName": "Shape",
       "Triggers": {
@@ -195,13 +170,13 @@
     }
   },
   {
-    "Type": "SpellModule_UtilityMagic",
+    "Type": "AbilityModule_UtilityMagic",
     "Name": "SpellModule_UtilityMagic_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Harvest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.9"
     },
-    "Class": "UScriptClass'SpellModule_UtilityMagic'",
+    "Class": "UScriptClass'AbilityModule_UtilityMagic'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "UtilitySpellClass": {
@@ -212,6 +187,32 @@
       "Triggers": {
         "bHasStateTrigger": true
       }
+    }
+  },
+  {
+    "Type": "DominionShape_Sphere",
+    "Name": "DominionShape_Sphere_0",
+    "Outer": {
+      "ObjectName": "AbilityModule_Shape'USD_Harvest:SpellModule_Shape_0'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.5"
+    },
+    "Class": "UScriptClass'DominionShape_Sphere'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Radius": 750.0
+    }
+  },
+  {
+    "Type": "DominionShape_Sphere",
+    "Name": "DominionShape_Sphere_1",
+    "Outer": {
+      "ObjectName": "AbilityModule_Shape'USD_Harvest:SpellModule_Shape_0'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.5"
+    },
+    "Class": "UScriptClass'DominionShape_Sphere'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Radius": 1250.0
     }
   },
   {
@@ -235,7 +236,6 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Farming.T_Icon_Tag_Skill_Farming",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
       "TraceProfile": {
         "Name": "NoCollision"
       },
@@ -251,44 +251,44 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_Harvest:SpellModule_PlayMontage_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.6"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_Harvest:SpellModule_CostItems_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_Harvest:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.4"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Shape'USD_Harvest:SpellModule_Shape_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.7"
+              "ObjectName": "AbilityModule_CostItems'USD_Harvest:SpellModule_CostItems_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.2"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Collision'USD_Harvest:SpellModule_Collision_3'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.3"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Harvest'USD_Harvest:SpellModule_Harvest_0'",
+              "ObjectName": "AbilityModule_Shape'USD_Harvest:SpellModule_Shape_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.5"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_UtilityMagic'USD_Harvest:SpellModule_UtilityMagic_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.8"
+              "ObjectName": "AbilityModule_Collision'USD_Harvest:SpellModule_Collision_3'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.1"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_Harvest:SpellModule_Cast_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.2"
+              "ObjectName": "AbilityModule_Harvest'USD_Harvest:SpellModule_Harvest_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.3"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_UtilityMagic'USD_Harvest:SpellModule_UtilityMagic_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.6"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Activate'USD_Harvest:SpellModule_Cast_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Harvest.0"
             }
           }
         ]

@@ -30,6 +30,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Planks/SM_Plank_Yew_01.SM_Plank_Yew_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.020888805,
+          "Y": 0.009056091,
+          "Z": 8.373945
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -51.52842,
+          "Y": -13.101652,
+          "Z": -1.0513616
+        },
+        "Max": {
+          "X": 51.54653,
+          "Y": 13.143431,
+          "Z": 7.3739448
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

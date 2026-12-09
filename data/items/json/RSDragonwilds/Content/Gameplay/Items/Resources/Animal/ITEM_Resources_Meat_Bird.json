@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Bird/SM_Bird_Raw_01.SM_Bird_Raw_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.46487522,
+          "Y": -4.564416,
+          "Z": 21.992111
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.49152,
+          "Y": -27.20792,
+          "Z": -0.35076976
+        },
+        "Max": {
+          "X": 18.421272,
+          "Y": 18.07909,
+          "Z": 20.992111
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

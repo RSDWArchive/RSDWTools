@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Vault_Core/SM_Vault_Core_01.SM_Vault_Core_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.00051021576,
+          "Y": -0.010577727,
+          "Z": 1.8970375
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -16.882092,
+          "Y": -16.859932,
+          "Z": -0.89703685
+        },
+        "Max": {
+          "X": 16.881073,
+          "Y": 16.881088,
+          "Z": 33.804718
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

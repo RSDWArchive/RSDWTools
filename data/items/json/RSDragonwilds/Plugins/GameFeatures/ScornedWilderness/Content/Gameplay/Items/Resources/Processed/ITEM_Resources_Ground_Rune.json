@@ -29,14 +29,44 @@
         "AssetPathName": "/Game/Art/Item/Resources/Ground_Rune_Essence/SM_Ground_Rune_Essence.SM_Ground_Rune_Essence",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.67417836,
+          "Y": -0.81528395,
+          "Z": 11.824139
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -20.464033,
+          "Y": -22.732779,
+          "Z": -1.1809967
+        },
+        "Max": {
+          "X": 19.115675,
+          "Y": 21.102211,
+          "Z": 10.824139
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
       "Category": {
-        "TagName": "ItemFilter.Material.ProcessedMaterial"
+        "TagName": "Item.BuildingResource"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.ProcessedMaterial"
+        "ItemFilter.Material.ProcessedMaterial",
+        "ItemFilter.Material.Mineral"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Stone.Dust"

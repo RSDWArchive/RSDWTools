@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Fleece/SM_Fleece_01.SM_Fleece_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.1861763,
+          "Y": 1.0245228,
+          "Z": 7.5084443
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -27.032337,
+          "Y": -32.774033,
+          "Z": 0.09249729
+        },
+        "Max": {
+          "X": 29.40469,
+          "Y": 34.823074,
+          "Z": 6.5084443
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
@@ -37,7 +66,8 @@
         "TagName": "ItemFilter.Material.BasicMaterial"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.BasicMaterial"
+        "ItemFilter.Material.BasicMaterial",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Leather"

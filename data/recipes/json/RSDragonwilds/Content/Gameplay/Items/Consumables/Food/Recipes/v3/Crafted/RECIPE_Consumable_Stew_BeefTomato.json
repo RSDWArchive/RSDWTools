@@ -38,7 +38,7 @@
         }
       ],
       "AudioTag": {
-        "TagName": "Audio.Food.Meat"
+        "TagName": "Audio.Food.Slurp"
       },
       "SkillUsedToCraft": {
         "ObjectName": "SkillData'SKILL_Cooking'",

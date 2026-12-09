@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Granite/SM_Granite_01.SM_Granite_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.06212902,
+          "Y": -0.19490433,
+          "Z": 2.000002
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -20.254904,
+          "Y": -20.01019,
+          "Z": -1.0000017
+        },
+        "Max": {
+          "X": 20.379162,
+          "Y": 20.399998,
+          "Z": 19.3
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -31,17 +31,17 @@
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Crossbow/A_PlayerM_CrossBow_Poses.0"
       },
       "WindUpMaxMovementSpeedOverride": 300.0,
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Bows"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerDamageNegation'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerDamageNegation.0"
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerDamageNegation'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerDamageNegation.0"
         },
         "RowName": "Crossbow"
       },
@@ -98,6 +98,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Skeleton/Weapons/Ranged/Crossbow_Steel_1H_01/SM_Crossbow_Steel_1H_01.SM_Crossbow_Steel_1H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 17.91794,
+          "Y": -0.018312478,
+          "Z": 13.291245
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -41.472862,
+          "Y": -34.56132,
+          "Z": -8.226344
+        },
+        "Max": {
+          "X": 5.6369843,
+          "Y": 34.524696,
+          "Z": 12.291246
+        },
+        "IsValid": 1
       },
       "PowerLevel": 5,
       "Weight": 10.0,

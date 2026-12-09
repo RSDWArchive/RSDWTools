@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Clay_Bowls/SM_Clay_Bowl_Unfired_01.SM_Clay_Bowl_Unfired_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.049236,
+          "Y": -0.077368,
+          "Z": 1.364323
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -16.890251,
+          "Y": -16.69179,
+          "Z": -0.36432302
+        },
+        "Max": {
+          "X": 16.79178,
+          "Y": 16.846527,
+          "Z": 19.271793
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

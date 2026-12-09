@@ -33,6 +33,26 @@
         "AssetPathName": "/Game/Art/Item/Resource/Key/SM_BossSoul_Inner_OuterDungeon.SM_BossSoul_Inner_OuterDungeon",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.02344513,
+          "Y": 3.8146973E-06,
+          "Z": 22.004288
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -21.012077,
+          "Y": -21.035526,
+          "Z": -21.004288
+        },
+        "Max": {
+          "X": 21.058968,
+          "Y": 21.035519,
+          "Z": 21.066757
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

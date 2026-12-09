@@ -1,0 +1,111 @@
+[
+  {
+    "Type": "TrinketItemData",
+    "Name": "ITEM_Trinket_Inspiring_Prayer",
+    "Class": "UScriptClass'TrinketItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "bLosesDurabilityOverTimeEquipped": true,
+      "bLosesDurabilityOnAttack": false,
+      "bLosesDurabilityOnDamageReceived": false,
+      "AssociatedSkill": {
+        "ObjectName": "SkillData'SKILL_Attack'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Attack.1"
+      },
+      "GrantedEffects": [
+        {
+          "ObjectName": "BlueprintGeneratedClass'GE_Trinket_AddPrayerXp_RingOfPrayer_C'",
+          "ObjectPath": "/Prayer/Gameplay/GameplayEffects/GE_Trinket_AddPrayerXp_RingOfPrayer"
+        }
+      ],
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "Trinket.InspiringRingOfPrayer",
+        "SourceString": "Inspiring Ring of Prayer",
+        "LocalizedString": "Inspiring Ring of Prayer"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "Trinket.Inspiring.DurabilityWhenEquipped",
+        "SourceString": "This item loses durability over time when equipped.",
+        "LocalizedString": "This item loses durability over time when equipped."
+      },
+      "Icon": {
+        "AssetPathName": "/Game/Art/UI/Icons/Resources_ConceptArt/T_Icon_Ring_Inspiring.T_Icon_Ring_Inspiring",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Jewelers_Box/SM_Jewelers_Box_01.SM_Jewelers_Box_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -1.2523022,
+          "Z": 2.44554
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -24.112701,
+          "Y": -16.874136,
+          "Z": -1.44554
+        },
+        "Max": {
+          "X": 24.112701,
+          "Y": 19.37874,
+          "Z": 28.042828
+        },
+        "IsValid": 1
+      },
+      "Weight": 1.0,
+      "Category": {
+        "TagName": "Item.Equipment.Trinket"
+      },
+      "ItemFilterTags": [
+        "Item.Equipment.Trinket"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Magic.Trinket"
+      },
+      "BaseDurability": 32000,
+      "RepairCostRatios": [
+        1.0
+      ],
+      "DurabilityVsResourceConsumptionCurve": {
+        "ObjectName": "CurveFloat'CF_DurabilityRepairCost'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Hatchet/CF_DurabilityRepairCost.0"
+      },
+      "OnBreakSound": {
+        "ObjectName": "DominionMetaSoundSource'MSS_Pl_Cr_ItemBreak_Trinket'",
+        "ObjectPath": "RSDragonwilds/Content/Audio/MetasoundSources/UI/Crafting/Workbench/ItemBreak/MSS_Pl_Cr_ItemBreak_Trinket.0"
+      },
+      "BuffDatas": [
+        {
+          "Title": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+            "Key": "SpecialEffect",
+            "SourceString": "Special Effect",
+            "LocalizedString": "Special Effect"
+          },
+          "Description": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+            "Key": "Trinket.Inspiring.Prayer.Description",
+            "SourceString": "+5% Increased PRAYER XP",
+            "LocalizedString": "+5% Increased PRAYER XP"
+          },
+          "BuffIcon": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          }
+        }
+      ],
+      "PersistenceID": "0ynRhkDJnnMLzyK63A5YZQ",
+      "InternalName": "trinket_inspiring_prayer"
+    }
+  }
+]

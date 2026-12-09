@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Stone_Blocks/SM_Block_Stone.SM_Block_Stone",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.12953234,
+          "Y": -0.17071438,
+          "Z": 2.4431453
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.968056,
+          "Y": -13.398264,
+          "Z": -1.4431453
+        },
+        "Max": {
+          "X": 13.708992,
+          "Y": 13.739693,
+          "Z": 26.350643
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

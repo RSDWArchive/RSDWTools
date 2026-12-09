@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Metal_Ingot/SM_Metal_Ingot_01.SM_Metal_Ingot_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 2.0840166,
+          "Y": 2.37728,
+          "Z": 2.0565321
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -23.93535,
+          "Y": -21.753399,
+          "Z": -1.056533
+        },
+        "Max": {
+          "X": 19.767317,
+          "Y": 16.998838,
+          "Z": 33.67779
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

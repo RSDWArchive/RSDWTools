@@ -6,7 +6,7 @@
   },
   {
     "item_id": "ITEM_Ammo_Arrows_Bone_Bodkin",
-    "display_name": "Fang Arrow",
+    "display_name": "Bone Arrow",
     "icon": "T_Arrows_Bone.png"
   },
   {
@@ -16,7 +16,7 @@
   },
   {
     "item_id": "ITEM_Ammo_Arrows_Bone_Poison",
-    "display_name": "Poisoned Fang Arrow",
+    "display_name": "Poisoned Bone Arrow",
     "icon": "T_Arrows_Bone.png"
   },
   {
@@ -170,9 +170,19 @@
     "icon": "T_Icon_M_MED_BODY_HardLeather_01.png"
   },
   {
+    "item_id": "ITEM_Armour_T3_Body_RetroBronze",
+    "display_name": "Retro Bronze Platebody",
+    "icon": "T_Icon_Osrs_Bronze_Body.png"
+  },
+  {
     "item_id": "ITEM_Armour_T3_Body_Wizard",
     "display_name": "Wizard Robes",
     "icon": "T_Icon_M_MED_Upperhalf_WizardRobe_01.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Body_ArmadylMage",
+    "display_name": "Aviansie Robes",
+    "icon": "T_Icon_Avianese_Body.png"
   },
   {
     "item_id": "ITEM_Armour_T4_Body_DarkMage",
@@ -195,6 +205,11 @@
     "icon": "T_Icon_Paladin_s_Chestplatel.png"
   },
   {
+    "item_id": "ITEM_Armour_T4_Body_RetroIron",
+    "display_name": "Retro Iron Platebody",
+    "icon": "T_Icon_Osrs_Iron_Body.png"
+  },
+  {
     "item_id": "ITEM_Armour_T4_Body_StuddedLeather",
     "display_name": "Studded Leather Body",
     "icon": "T_Icon_M_MED_BODY_StuddedLeather_01.png"
@@ -215,9 +230,19 @@
     "icon": "T_icon_Necromancer_Body.png"
   },
   {
+    "item_id": "ITEM_Armour_T5_Body_OSRS",
+    "display_name": "armour_body_osrs",
+    "icon": "T_icon_Steel_Body.png"
+  },
+  {
     "item_id": "ITEM_Armour_T5_Body_Ranger",
     "display_name": "Ranger Tunic",
     "icon": "T_icon_Ranger_Body.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T5_Body_RetroSteel",
+    "display_name": "Retro Steel Platebody",
+    "icon": "T_Icon_Osrs_Steel_Body.png"
   },
   {
     "item_id": "ITEM_Armour_T5_Body_Skeleton",
@@ -585,6 +610,11 @@
     "icon": "T_Icon_M_MED_HEAD_HardLeather_01.png"
   },
   {
+    "item_id": "ITEM_Armour_T3_Head_RetroBronze",
+    "display_name": "Retro Bronze Full Helm",
+    "icon": "T_Icon_Osrs_Bronze_Head.png"
+  },
+  {
     "item_id": "ITEM_Armour_T3_Head_WhiteMed",
     "display_name": "White Med Helm",
     "icon": "T_Icon_M_Head_BronzeArmour_01.png"
@@ -593,6 +623,11 @@
     "item_id": "ITEM_Armour_T3_Head_Wizard",
     "display_name": "Wizard Hat",
     "icon": "T_Icon_M_MED_Head_WizardRobe_01.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Head_ArmadylMage",
+    "display_name": "Aviansie Hat",
+    "icon": "T_Icon_Avianese_Armour_Head.png"
   },
   {
     "item_id": "ITEM_Armour_T4_Head_DarkMage",
@@ -620,6 +655,11 @@
     "icon": "T_Icon_Paladin_s_Helmet.png"
   },
   {
+    "item_id": "ITEM_Armour_T4_Head_RetroIron",
+    "display_name": "Retro Iron Full Helm",
+    "icon": "T_Icon_Osrs_Iron_Head.png"
+  },
+  {
     "item_id": "ITEM_Armour_T4_Head_StuddedLeather",
     "display_name": "Studded Leather Cowl",
     "icon": "T_Icon_M_MED_HEAD_StuddedLeather_01.png"
@@ -640,9 +680,19 @@
     "icon": "T_icon_Necromancer_crown.png"
   },
   {
+    "item_id": "ITEM_Armour_T5_Head_OSRS",
+    "display_name": "armour_head_osrs",
+    "icon": "T_icon_Steel_Helmet.png"
+  },
+  {
     "item_id": "ITEM_Armour_T5_Head_Ranger",
     "display_name": "Ranger Hat",
     "icon": "T_icon_Ranger_Hat.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T5_Head_RetroSteel",
+    "display_name": "Retro Steel Full Helm",
+    "icon": "T_Icon_Osrs_Steel_Head.png"
   },
   {
     "item_id": "ITEM_Armour_T5_Head_Skeleton",
@@ -915,6 +965,11 @@
     "icon": "T_Icon_Pumpkin_seeds.png"
   },
   {
+    "item_id": "ITEM_Farming_Seed_Ranarr",
+    "display_name": "tool_farming_seed_ranarr",
+    "icon": "T_Icon__Journal_Ranarr_Seeds.png"
+  },
+  {
     "item_id": "ITEM_Farming_Seed_Redberry",
     "display_name": "Redberry Seeds",
     "icon": "T_Icon_Redberry_seeds.png"
@@ -923,6 +978,11 @@
     "item_id": "ITEM_Farming_Seed_Snapdragon",
     "display_name": "Snapdragon Seeds",
     "icon": "T_Icon_Snapdragon_seeds.png"
+  },
+  {
+    "item_id": "ITEM_Farming_Seed_SnapeGrass",
+    "display_name": "Snape Grass Seeds",
+    "icon": "T_Icon__Journal_Snape_Grass_Seeds.png"
   },
   {
     "item_id": "ITEM_Farming_Seed_SwampWeed",
@@ -973,6 +1033,11 @@
     "item_id": "ITEM_Farming_TreeSeed_Oak",
     "display_name": "Oak Tree Seed",
     "icon": "T_Icon_Oal_Tree_Seed.png"
+  },
+  {
+    "item_id": "ITEM_Farming_TreeSeed_Pine",
+    "display_name": "Ash Tree Seed",
+    "icon": "T_Icon_Ash_Tree_Seed.png"
   },
   {
     "item_id": "ITEM_Farming_TreeSeed_Willow",
@@ -1625,9 +1690,19 @@
     "icon": "T_Icon_M_MED_LEGS_HardLeather_01.png"
   },
   {
+    "item_id": "ITEM_Armour_T3_Legs_RetroBronze",
+    "display_name": "Retro Bronze Platelegs",
+    "icon": "T_Icon_Osrs_Bronze_Legs.png"
+  },
+  {
     "item_id": "ITEM_Armour_T3_Legs_Wizard",
     "display_name": "Wizard Robe Legs",
     "icon": "T_Icon_M_MED_Lowerhalf_WizardRobe_01.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Legs_ArmadylMage",
+    "display_name": "Aviansie Legs",
+    "icon": "T_Icon_Avianese_Legs.png"
   },
   {
     "item_id": "ITEM_Armour_T4_Legs_DarkMage",
@@ -1650,6 +1725,11 @@
     "icon": "T_Icon_Paladin_s_Platelegs.png"
   },
   {
+    "item_id": "ITEM_Armour_T4_Legs_RetroIron",
+    "display_name": "Retro Iron Platelegs",
+    "icon": "T_Icon_Osrs_Iron_Legs.png"
+  },
+  {
     "item_id": "ITEM_Armour_T4_Legs_StuddedLeather",
     "display_name": "Studded Leather Chaps",
     "icon": "T_Icon_M_MED_LEGS_StuddedLeather_01.png"
@@ -1670,9 +1750,19 @@
     "icon": "T_icon_Necromancer_Legs.png"
   },
   {
+    "item_id": "ITEM_Armour_T5_Legs_OSRS",
+    "display_name": "armour_legs_osrs",
+    "icon": "T_icon_Steel_Legs.png"
+  },
+  {
     "item_id": "ITEM_Armour_T5_Legs_Ranger",
     "display_name": "Ranger Tights",
     "icon": "T_icon_Ranger_Legs.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T5_Legs_RetroSteel",
+    "display_name": "Retro Steel Platelegs",
+    "icon": "T_Icon_Osrs_Steel_Legs.png"
   },
   {
     "item_id": "ITEM_Armour_T5_Legs_Skeleton",
@@ -2206,7 +2296,7 @@
   },
   {
     "item_id": "ITEM_Consumable_Watermelon_Burnt",
-    "display_name": "Burnt Watermelon",
+    "display_name": "Burnt Watermelon Jerky",
     "icon": "T_Icon_Watermelon_Jerky.png"
   },
   {
@@ -2440,6 +2530,11 @@
     "icon": "T_Icon_Resources_Goblin_Pack.png"
   },
   {
+    "item_id": "ITEM_Consumable_KuldraPack",
+    "display_name": "Queenslayer's Reward Pack",
+    "icon": "T_Icon_Dragon_chest.png"
+  },
+  {
     "item_id": "ITEM_Consumable_MagicFocus",
     "display_name": "Magical Focus",
     "icon": "T_Icon_Magic_Focus.png"
@@ -2571,7 +2666,7 @@
   },
   {
     "item_id": "ITEM_Consumable_Tome_Tier1_Artisan",
-    "display_name": "Tome of the Artisan - Vol 1",
+    "display_name": "Tome of Artisan - Vol 1",
     "icon": "T_Icon_Skill_Tome_Artisan.png"
   },
   {
@@ -2621,7 +2716,7 @@
   },
   {
     "item_id": "ITEM_Consumable_Tome_Tier2_Artisan",
-    "display_name": "Tome of the Artisan - Vol 2",
+    "display_name": "Tome of Artisan - Vol 2",
     "icon": "T_Icon_Skill_Tome_Artisan.png"
   },
   {
@@ -2730,6 +2825,11 @@
     "icon": ""
   },
   {
+    "item_id": "ITEM_Resources_RuniteBar",
+    "display_name": "res_bar_runite_old",
+    "icon": ""
+  },
+  {
     "item_id": "ITEM_Resources_RuniteOre_Deleted",
     "display_name": "res_ore_runite_old",
     "icon": ""
@@ -2811,13 +2911,48 @@
   },
   {
     "item_id": "ITEM_Resources_AnimalBone",
-    "display_name": "Animal Bone",
-    "icon": "T_Icon_Animal_Bone.png"
+    "display_name": "Bones",
+    "icon": "T_Icon_Bone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ashes",
+    "display_name": "res_ashes",
+    "icon": "T_Icon_Ash.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ashes_Burnt",
+    "display_name": "res_ashes_burnt",
+    "icon": "T_Icon_BurntAshes.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ashes_Infernal",
+    "display_name": "res_ashes_infernal",
+    "icon": "T_Icon_InfernalAshes.png"
   },
   {
     "item_id": "ITEM_Resources_Bone_Undead",
     "display_name": "Undead Bone",
-    "icon": "T_Icon_Undead_Bone.png"
+    "icon": "T_Icon_BoneUndead.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Bones_Big",
+    "display_name": "res_bones_big",
+    "icon": "T_Icon_BigBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Bones_Dragon",
+    "display_name": "res_bones_dragon",
+    "icon": "T_Icon_DragonBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Bones_Dragon_Superior",
+    "display_name": "res_bones_dragon_superior",
+    "icon": "T_Icon_SuperiorDragonBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Bones_Titan",
+    "display_name": "res_bones_titan",
+    "icon": "T_Icon_TitanBone.png"
   },
   {
     "item_id": "ITEM_Resources_Coarse_Animal_Fur",
@@ -2845,9 +2980,89 @@
     "icon": "T_Resources_Egg.png"
   },
   {
+    "item_id": "ITEM_Resources_Ensouled_Ashes_Demon",
+    "display_name": "res_ensouled_ashes_demon",
+    "icon": "T_Icon_Ensouled_Ashes.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Ashes_Kalphite",
+    "display_name": "res_ensouled_ashes_kalphite",
+    "icon": "T_Icon_Ensouled_Ashes.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Ashes_KotHaar",
+    "display_name": "res_ensouled_ashes_kothaar",
+    "icon": "T_Icon_Ensouled_Ashes.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Cow",
+    "display_name": "res_ensouled_bones_cow",
+    "icon": "T_Icon_Ensouled_Bone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Dragon_Black",
+    "display_name": "res_ensouled_bones_dragon_black",
+    "icon": "T_Icon_Ensouled_DragonBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Dragon_Blue",
+    "display_name": "res_ensouled_bones_dragon_blue",
+    "icon": "T_Icon_Ensouled_DragonBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Dragon_Green",
+    "display_name": "res_ensouled_bones_dragon_green",
+    "icon": "T_Icon_Ensouled_DragonBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Dragon_Red",
+    "display_name": "res_ensouled_bones_dragon_red",
+    "icon": "T_Icon_Ensouled_DragonBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Garou",
+    "display_name": "res_ensouled_bones_garou",
+    "icon": "T_Icon_Ensouled_Bone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Goblin",
+    "display_name": "res_ensouled_bones_goblin",
+    "icon": "T_Icon_Ensouled_Bone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Rat_King",
+    "display_name": "res_ensouled_bones_rat_king",
+    "icon": "T_Icon_Ensouled_Bone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Skeleton",
+    "display_name": "res_ensouled_bones_skeleton",
+    "icon": "T_Icon_Ensouled_BoneUndead.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Thane",
+    "display_name": "res_ensouled_bones_thane",
+    "icon": "T_Icon_Ensouled_BigBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Zamorakian",
+    "display_name": "res_ensouled_bones_zamorakian",
+    "icon": "T_Icon_Ensouled_Bone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Zogre",
+    "display_name": "res_ensouled_bones_zogre",
+    "icon": "T_Icon_Ensouled_BigBone.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Ensouled_Bones_Zombie",
+    "display_name": "res_ensouled_bones_zombie",
+    "icon": "T_Icon_Ensouled_BoneUndead.png"
+  },
+  {
     "item_id": "ITEM_Resources_Fang",
-    "display_name": "Small Animal Fang",
-    "icon": "T_Icon_Animal_Fang.png"
+    "display_name": "Small Bones",
+    "icon": "T_Icon_SmallBone.png"
   },
   {
     "item_id": "ITEM_Resources_Feathers",
@@ -3515,6 +3730,11 @@
     "icon": "T_Icon_UMS_Letter.png"
   },
   {
+    "item_id": "ITEM_Resources_T6_Upgrade_Shard",
+    "display_name": "Ascension Shard 6",
+    "icon": "T_Icon_Upgrade_Core_small_Pink.png"
+  },
+  {
     "item_id": "ITEM_Resources_VaultCore",
     "display_name": "Vault Core",
     "icon": "T_Icon_Resource_Vault_Core.png"
@@ -3653,11 +3873,6 @@
     "item_id": "ITEM_Resources_MithrilOre",
     "display_name": "Mithril Ore",
     "icon": "T_Icon_Mithril_Ore.png"
-  },
-  {
-    "item_id": "ITEM_Resources_RuniteBar",
-    "display_name": "Rune Bar",
-    "icon": "T_Resources_IronIngot.png"
   },
   {
     "item_id": "ITEM_Resources_SilverBar",
@@ -4255,6 +4470,11 @@
     "icon": "T_Icon_Mystic_Robe.png"
   },
   {
+    "item_id": "ITEM_Armour_T6_Body_RetroMithril",
+    "display_name": "Retro Mithril Platebody",
+    "icon": "T_Icon_Osrs_Mithril_Body.png"
+  },
+  {
     "item_id": "ITEM_Armour_T6_Body_Zamorak",
     "display_name": "Zamorak Robes",
     "icon": "T_Icon_Zamorak_Robe.png"
@@ -4353,6 +4573,11 @@
     "item_id": "ITEM_Armour_T6_Head_Mystic",
     "display_name": "Mystic Hat",
     "icon": "T_Icon_Mystic_Hood.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T6_Head_RetroMithril",
+    "display_name": "Retro Mithril Full Helm",
+    "icon": "T_Icon_Osrs_Mithril_Head.png"
   },
   {
     "item_id": "ITEM_Armour_T6_Head_Zamorak",
@@ -4498,6 +4723,11 @@
     "item_id": "ITEM_Armour_T6_Legs_Mystic",
     "display_name": "Mystic Robe Legs",
     "icon": "T_Icon_Mystic_Robe_Legs.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T6_Legs_RetroMithril",
+    "display_name": "Retro Mithril Platelegs",
+    "icon": "T_Icon_Osrs_Mithril_Legs.png"
   },
   {
     "item_id": "ITEM_Armour_T6_Legs_Zamorak",
@@ -5185,9 +5415,334 @@
     "icon": "T_Icon_Wrapped_Liquid_Container_01.png"
   },
   {
+    "item_id": "ITEM_quest_Guthix_Orb",
+    "display_name": "Guthix Statue Key",
+    "icon": "Guthix_Orb_Texture.png"
+  },
+  {
+    "item_id": "ITEM_quest_Saradomin_Orb",
+    "display_name": "Saradomin Statue Key",
+    "icon": "Saradomin_Orb.png"
+  },
+  {
+    "item_id": "ITEM_quest_Zamorak_Orb",
+    "display_name": "Zamorak Statue Key",
+    "icon": "Zamorak_Orb.png"
+  },
+  {
     "item_id": "ITEM_Saradomin_Symbol_Puzzle",
     "display_name": "Saradomin Symbol",
     "icon": "T_Icon_Saradomin_Symbol.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Body_Mage_LU",
+    "display_name": "Light Dancer Robes",
+    "icon": "T_Icon_ElvenMageArmour_Body.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Body_Ranger_LU",
+    "display_name": "Roving Scout Body",
+    "icon": "T_Icon_ElvenRangedArmour_Body.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Body_Warrior_LU",
+    "display_name": "Stoic Sentry Platebody",
+    "icon": "T_Icon_ElvenArmour_Body.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T9_Body_AncientCeremonial",
+    "display_name": "Ancient Ceremonial Top",
+    "icon": "T_Icon_Ancient_Ceremonial_Robes_Body.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T9_Body_RoyalDragonhide",
+    "display_name": "Royal Dragonhide Body",
+    "icon": "T_Icon_Royal_Dragon_Hide_Body.png"
+  },
+  {
+    "item_id": "ITEM_Armour_Head_PartyHat_Blue",
+    "display_name": "Blue Partyhat",
+    "icon": "T_Icon_PartyHat_Blue_1.png"
+  },
+  {
+    "item_id": "ITEM_Armour_Head_PartyHat_Green",
+    "display_name": "Green Partyhat",
+    "icon": "T_Icon_PartyHat_Green_1.png"
+  },
+  {
+    "item_id": "ITEM_Armour_Head_PartyHat_Purple",
+    "display_name": "Purple Partyhat",
+    "icon": "T_Icon_PartyHat_Purple_1.png"
+  },
+  {
+    "item_id": "ITEM_Armour_Head_PartyHat_Red",
+    "display_name": "Red Partyhat",
+    "icon": "T_Icon_PartyHat_Red_1.png"
+  },
+  {
+    "item_id": "ITEM_Armour_Head_PartyHat_White",
+    "display_name": "White Partyhat",
+    "icon": "T_Icon_PartyHat_White_1.png"
+  },
+  {
+    "item_id": "ITEM_Armour_Head_PartyHat_Yellow",
+    "display_name": "Yellow Partyhat",
+    "icon": "T_Icon_PartyHat_Yellow_1.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Head_Mage_LU",
+    "display_name": "Light Dancer Hood",
+    "icon": "T_Icon_ElvenMageArmour_Head.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Head_Ranger_LU",
+    "display_name": "Roving Scout Cowl",
+    "icon": "T_Icon_ElvenRanged_ArmourHead.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Head_Warrior_LU",
+    "display_name": "Stoic Sentry Helmet",
+    "icon": "T_Icon_ElvenArmour_Head.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T9_Head_AncientCeremonial",
+    "display_name": "Ancient Ceremonial Mask",
+    "icon": "T_Icon_Ancient_Ceremonial_Robes_Head.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T9_Head_RoyalDragonHide",
+    "display_name": "Royal Dragonhide Coif",
+    "icon": "T_Icon_Royal_Dragon_Hide_Head.png"
+  },
+  {
+    "item_id": "ITEM_Longbow_LU",
+    "display_name": "Disgleiried Longbow",
+    "icon": "T_Icon_Longbow_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Shortbow_LU",
+    "display_name": "Disgleiried Shortbow",
+    "icon": "T_Icon_Shortbow_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Crossbow_LU",
+    "display_name": "Disgleiried Crossbow",
+    "icon": "T_Icon_Crossbow_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Dagger_LU",
+    "display_name": "Disgleiried Dagger",
+    "icon": "T_Icon_Dagger_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Greataxe_LU",
+    "display_name": "Disgleiried Greataxe",
+    "icon": "T_Icon_Greataxe_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Greatsword_LU",
+    "display_name": "Disgleiried Greatsword",
+    "icon": "T_Icon_GreatSword_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Hammer_LU",
+    "display_name": "Disgleiried Warhammer",
+    "icon": "T_Icon_Warhammer_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Mace_LU",
+    "display_name": "Disgleiried Mace",
+    "icon": "T_Icon_Mace_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Scimitar_LU",
+    "display_name": "Disgleiried Scimitar",
+    "icon": "T_Icon_Scimitar_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Shield_LU",
+    "display_name": "Disgleiried Shield",
+    "icon": "T_Icon_Kite_Sheild_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Staff_LU",
+    "display_name": "Disgleiried Staff",
+    "icon": "T_Icon_Staff_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Sword_LU",
+    "display_name": "Disgleiried Sword",
+    "icon": "T_Icon_Sword_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Wand_LU",
+    "display_name": "Disgleiried Wand",
+    "icon": "T_Icon_Wand_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Legs_Mage_LU",
+    "display_name": "Light Dancer Legs",
+    "icon": "T_Icon_ElvenMageArmour_Legs.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Legs_Ranger_LU",
+    "display_name": "Roving Scout Chaps",
+    "icon": "T_Icon_ElvenRangedArmour_Legs.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T4_Legs_Warrior_LU",
+    "display_name": "Stoic Sentry Platelegs",
+    "icon": "T_Icon_ElvenArmour_Legs.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T9_Legs_AncientCeremonial",
+    "display_name": "Ancient Ceremonial Legs",
+    "icon": "T_Icon_Ancient_Ceremonial_Robes_Legs.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T9_Legs_RoyalDragonHide",
+    "display_name": "Royal Dragonhide Legs",
+    "icon": "T_Icon_Royal_Dragon_Hide_Legs.png"
+  },
+  {
+    "item_id": "ITEM_Lyre",
+    "display_name": "Ceridwen's Lyre",
+    "icon": "T_Icon_Lyre_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Resources_LULimbs",
+    "display_name": "Disgleiried Crossbow Limbs",
+    "icon": "T_Icon_Crossbow_Arms_Elven.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Mineral_LU_Crystals",
+    "display_name": "Harmonised Crystal",
+    "icon": "T_Icon_Harmonised_Crystal_Fragment.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Wood_Evergreen",
+    "display_name": "Evergreen Logs",
+    "icon": "T_Icon_Evergreen_Logs.png"
+  },
+  {
+    "item_id": "ITEM_Cape_Skillcape_Prayer",
+    "display_name": "Prayer Cape",
+    "icon": "T_Icon_Cape_Skill_Prayer.png"
+  },
+  {
+    "item_id": "ITEM_Cape_Trimmed_Skillcape_Prayer",
+    "display_name": "Prayer Cape (Trimmed)",
+    "icon": "T_Icon_Cape_Skill_Prayer_Master.png"
+  },
+  {
+    "item_id": "ITEM_Consumable_Potion_Focused_T1_Weak_Prayer",
+    "display_name": "Weak Focused Prayer Potion",
+    "icon": "T_Icon_Potion_Weak_Prayer.png"
+  },
+  {
+    "item_id": "ITEM_Consumable_Potion_Focused_T2_Lesser_Prayer",
+    "display_name": "Lesser Focused Prayer Potion",
+    "icon": "T_Icon_Potion_Lesser_Prayer.png"
+  },
+  {
+    "item_id": "ITEM_Consumable_Potion_Focused_T3_Prayer",
+    "display_name": "Focused Prayer Potion",
+    "icon": "T_Icon_Potion_Focused_Prayer.png"
+  },
+  {
+    "item_id": "ITEM_Consumable_Potion_Focused_T4_Super_Prayer",
+    "display_name": "Super Focused Prayer Potion",
+    "icon": "T_Icon_Potion_Super_Focused_Prayer.png"
+  },
+  {
+    "item_id": "ITEM_Trinket_Holy_Symbol",
+    "display_name": "Holy Symbol",
+    "icon": "T_Icon_Holy_Symbol.png"
+  },
+  {
+    "item_id": "ITEM_Trinket_Inspiring_Prayer",
+    "display_name": "Inspiring Ring of Prayer",
+    "icon": "T_Icon_Ring_Inspiring.png"
+  },
+  {
+    "item_id": "ITEM_Trinket_Ring_of_Devotion",
+    "display_name": "Ring of Devotion",
+    "icon": "T_Icon_Ring_of_Devotion.png"
+  },
+  {
+    "item_id": "ITEM_Trinket_Ring_of_Retribution",
+    "display_name": "Ring of Retribution",
+    "icon": "T_Icon_Ring_of_Retribuition.png"
+  },
+  {
+    "item_id": "ITEM_Trinket_Symbol_of_Balance",
+    "display_name": "Symbol of Balance",
+    "icon": "T_Icon_Symbol_of_Balance.png"
+  },
+  {
+    "item_id": "ITEM_Herb_Ranarr",
+    "display_name": "res_herb_ranarr",
+    "icon": "T_Icon_Ranarr_Weed.png"
+  },
+  {
+    "item_id": "ITEM_Resources_SnapeGrass",
+    "display_name": "res_SnapeGrass",
+    "icon": "T_Icon_SnapeGrass.png"
+  },
+  {
+    "item_id": "ITEM_Resources_IncenseStick_Aromatic",
+    "display_name": "res_incense_stick_aromatic",
+    "icon": "T_Icon_Incense_Sticks_Aromatic.png"
+  },
+  {
+    "item_id": "ITEM_Resources_AromaticOil",
+    "display_name": "res_aromatic_oil",
+    "icon": "T_Icon_Aromatic_Insence_Oil.png"
+  },
+  {
+    "item_id": "ITEM_Resources_IncenseStick_Elegant",
+    "display_name": "res_incense_stick_elegant",
+    "icon": "T_Icon_Incense_Sticks_Elegant.png"
+  },
+  {
+    "item_id": "ITEM_Resources_ElegantOil",
+    "display_name": "res_elegant_oil",
+    "icon": "T_Icon_Elegant_Incense_Oil.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Elixir",
+    "display_name": "res_elixir",
+    "icon": "T_Icon_Elixir.png"
+  },
+  {
+    "item_id": "ITEM_Resources_Elixir_Holy",
+    "display_name": "res_elixir_holy",
+    "icon": "T_Icon_HolyElixir.png"
+  },
+  {
+    "item_id": "ITEM_Resources_HolyWater",
+    "display_name": "res_holywater",
+    "icon": "T_Icon_HolyWater.png"
+  },
+  {
+    "item_id": "ITEM_Resources_IncenseStick",
+    "display_name": "res_incense_stick",
+    "icon": "T_Icon_Incense_Sticks.png"
+  },
+  {
+    "item_id": "ITEM_Resources_UndeadOil",
+    "display_name": "res_undead_oil",
+    "icon": "T_Icon_UndeadOil.png"
+  },
+  {
+    "item_id": "ITEM_Consumable_Tome_Tier1_Prayer",
+    "display_name": "Tome of Prayer - Vol 1",
+    "icon": "T_Icon_Skill_Tome_Prayer.png"
+  },
+  {
+    "item_id": "ITEM_Consumable_Tome_Tier2_Prayer",
+    "display_name": "Tome of Prayer - Vol 2",
+    "icon": "T_Icon_Skill_Tome_Prayer.png"
   },
   {
     "item_id": "ITEM_Ammo_Arrows_rune_Bleed",
@@ -5240,6 +5795,11 @@
     "icon": "T_Icon_SM_M_MED_BODY_DragonArmour_01.png"
   },
   {
+    "item_id": "ITEM_Armour_T8_Body_RetroRune",
+    "display_name": "Retro Rune Platebody",
+    "icon": "T_Icon_Osrs_Rune_Body.png"
+  },
+  {
     "item_id": "ITEM_Armour_T8_Body_Rune",
     "display_name": "Rune Platebody",
     "icon": "T_Icon_SM_M_MED_BODY_RuneArmour_01.png"
@@ -5278,6 +5838,11 @@
     "item_id": "ITEM_Armour_T8_Head_DragonMed",
     "display_name": "Dragon Med Helm",
     "icon": "T_Icon_SM_U_MED_HEAD_MediumHelmet_Dragon_01.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T8_Head_RetroRune",
+    "display_name": "Retro Rune Full Helm",
+    "icon": "T_Icon_Osrs_Rune_Head.png"
   },
   {
     "item_id": "ITEM_Armour_T8_Head_Rune",
@@ -5405,6 +5970,11 @@
     "icon": "T_Icon_SM_M_MED_LEGS_DragonArmour_01.png"
   },
   {
+    "item_id": "ITEM_Armour_T8_Legs_RetroRune",
+    "display_name": "Retro Rune Platelegs",
+    "icon": "T_Icon_Osrs_Rune_Legs.png"
+  },
+  {
     "item_id": "ITEM_Armour_T8_Legs_Rune",
     "display_name": "Rune Platelegs",
     "icon": "T_Icon_SM_M_MED_LEGS_RuneArmour_01.png"
@@ -5413,11 +5983,6 @@
     "item_id": "ITEM_Resources_RuneLimbs",
     "display_name": "Rune Crossbow Limbs",
     "icon": "T_Icon_SM_Crossbow_Runite_Arms_1H_01.png"
-  },
-  {
-    "item_id": "ITEM_Consumable_KuldraPack",
-    "display_name": "Queenslayer's Reward Pack",
-    "icon": "T_Icon_Dragon_chest.png"
   },
   {
     "item_id": "ITEM_Consumable_KuldraPack_Unique",
@@ -5476,7 +6041,7 @@
   },
   {
     "item_id": "ITEM_Resources_Ore_Luminite",
-    "display_name": "Luminite Ore",
+    "display_name": "Luminite",
     "icon": "T_Icon_Luminute_Ore.png"
   },
   {
@@ -5605,6 +6170,11 @@
     "icon": "T_Icon_BODY_Red_Dragon_Hide_Armour.png"
   },
   {
+    "item_id": "ITEM_Armour_T7_Body_RetroAdamant",
+    "display_name": "Retro Adamant Platebody",
+    "icon": "T_Icon_Osrs_Adamant_Body.png"
+  },
+  {
     "item_id": "ITEM_Cape_Fire",
     "display_name": "Fire Cape",
     "icon": "T_Icon_Fire_Cape.png"
@@ -5703,6 +6273,11 @@
     "item_id": "ITEM_Armour_T7_Head_RedDragon",
     "display_name": "Red Dragonhide Coif",
     "icon": "T_Icon_HEAD_Red_Dragon_Hide_Armour_01.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T7_Head_RetroAdamant",
+    "display_name": "Retro Adamant Full Helm",
+    "icon": "T_Icon_Osrs_Adamant_Head.png"
   },
   {
     "item_id": "ITEM_Longbow_BowofElidinis",
@@ -5883,6 +6458,11 @@
     "item_id": "ITEM_Armour_T7_Legs_RedDragon",
     "display_name": "Red Dragonhide Chaps",
     "icon": "T_Icon_LEGS_Red_Dragon_Hide_Armour_01.png"
+  },
+  {
+    "item_id": "ITEM_Armour_T7_Legs_RetroAdamant",
+    "display_name": "Retro Adamant Platelegs",
+    "icon": "T_Icon_Osrs_Adamant_Legs.png"
   },
   {
     "item_id": "ITEM_Resources_AdamantLimbs",
@@ -6081,7 +6661,7 @@
   },
   {
     "item_id": "ITEM_Consumable_Fish_DesertSole",
-    "display_name": "Sun Baked Sole",
+    "display_name": "Sunbaked Desert Sole",
     "icon": "T_Icon_Fish_Desert_Sole_Cooked_Sunbaked.png"
   },
   {
@@ -6400,11 +6980,6 @@
     "icon": "T_Icon_Nightmare_Crucible_Keys_01_Pink.png"
   },
   {
-    "item_id": "ITEM_Resources_T6_Upgrade_Shard",
-    "display_name": "Ascension Shard 6",
-    "icon": "T_Icon_Upgrade_Core_small_Pink.png"
-  },
-  {
     "item_id": "ITEM_Resources_T7_Upgrade_Core",
     "display_name": "Ascension Core 7",
     "icon": "T_Icon_Nightmare_Crucible_Keys_01_Red.png"
@@ -6416,7 +6991,7 @@
   },
   {
     "item_id": "ITEM_Resources_T8_Upgrade_Core",
-    "display_name": "Ascension Core",
+    "display_name": "Ascension Core 8",
     "icon": "T_Icon_Nightmare_Crucible_Keys_01_Orange.png"
   },
   {

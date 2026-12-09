@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Ores/SM_Iron_Ore_Small_01.SM_Iron_Ore_Small_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.284563,
+          "Y": 1.009807,
+          "Z": 10.866074
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -10.142157,
+          "Y": -13.033525,
+          "Z": -9.866074
+        },
+        "Max": {
+          "X": 12.711283,
+          "Y": 11.013912,
+          "Z": 12.61623
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -27,16 +27,16 @@
         "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
       },
       "Name": {
-        "Namespace": "",
-        "Key": "3DD8A3544BF4119FAAE4EC94A2B81149",
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "BronzePlatelegs",
         "SourceString": "Bronze Platelegs",
         "LocalizedString": "Bronze Platelegs"
       },
       "FlavourText": {
-        "Namespace": "",
-        "Key": "72E1ACA8459D471106C182BE8C51DE6F",
-        "SourceString": "Heavy platelegs made from bronze. ",
-        "LocalizedString": "Heavy platelegs made from bronze. "
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "BronzePlateBodyLegs",
+        "SourceString": "Heavy leg armour made from bronze.",
+        "LocalizedString": "Heavy leg armour made from bronze."
       },
       "Icon": {
         "AssetPathName": "/Game/Art/UI/Icons/Armour_09_24/T_Icon_M_MED_LowerHalf_BronzeArmour_01.T_Icon_M_MED_LowerHalf_BronzeArmour_01",
@@ -45,6 +45,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Napsack/SM_Human_Napsack_01.SM_Human_Napsack_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.07684803,
+          "Y": -1.000639,
+          "Z": 1.6672428
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.52168,
+          "Y": -14.434641,
+          "Z": -0.66724235
+        },
+        "Max": {
+          "X": 11.367984,
+          "Y": 16.435919,
+          "Z": 36.412514
+        },
+        "IsValid": 1
       },
       "PowerLevel": 3,
       "Weight": 12.0,

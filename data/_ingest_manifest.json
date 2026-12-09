@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-11T05:27:25.104997+00:00",
-  "game_root": "E:\\Github\\RSDWArchive\\1.0.2.0",
+  "generated_at_utc": "2026-12-09T00:49:39.206026+00:00",
+  "game_root": "E:\\Github\\RSDWArchive\\1.1.0.1",
   "output_root": "data",
   "options": {
     "core_categories": [
@@ -18,8 +18,8 @@
     "dry_run": false
   },
   "summary": {
-    "json_scanned": 74867,
-    "json_unmatched": 72014,
+    "json_scanned": 81550,
+    "json_unmatched": 78489,
     "duplicates_skipped": 0,
     "unmatched_samples": [
       "ArchiveExtractManifest.json",
@@ -60,14 +60,14 @@
       ]
     },
     "icons": {
-      "files_discovered": 3021,
-      "files_copied": 3021,
+      "files_discovered": 3510,
+      "files_copied": 3510,
       "source_roots": [],
       "sample_files": []
     },
     "items": {
-      "files_discovered": 1307,
-      "files_copied": 1307,
+      "files_discovered": 1422,
+      "files_copied": 1422,
       "source_roots": [
         "json"
       ],
@@ -80,8 +80,8 @@
       ]
     },
     "recipes": {
-      "files_discovered": 1200,
-      "files_copied": 1200,
+      "files_discovered": 1298,
+      "files_copied": 1298,
       "source_roots": [
         "json"
       ],
@@ -94,8 +94,8 @@
       ]
     },
     "skills": {
-      "files_discovered": 12,
-      "files_copied": 12,
+      "files_discovered": 13,
+      "files_copied": 13,
       "source_roots": [
         "json"
       ],
@@ -108,8 +108,8 @@
       ]
     },
     "spells": {
-      "files_discovered": 52,
-      "files_copied": 52,
+      "files_discovered": 46,
+      "files_copied": 46,
       "source_roots": [
         "json"
       ],
@@ -161,8 +161,8 @@
     }
   },
   "icon_discovery": {
-    "object_paths_found": 4440,
-    "object_paths_resolved": 1209,
+    "object_paths_found": 4782,
+    "object_paths_resolved": 1313,
     "prefixes": [
       "t_icon_",
       "t_skill_"

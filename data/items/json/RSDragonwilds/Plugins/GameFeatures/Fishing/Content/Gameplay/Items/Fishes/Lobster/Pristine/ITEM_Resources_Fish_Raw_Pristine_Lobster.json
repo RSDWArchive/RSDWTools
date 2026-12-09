@@ -29,6 +29,35 @@
         "AssetPathName": "/Fishing/Art/Skeleton/NPC/Aquatic/Fish_Lobster_01/SM_Fish_Lobster_01.SM_Fish_Lobster_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.888948E-08,
+          "Y": 2.9724627,
+          "Z": 19.64089
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -22.256966,
+          "Y": -37.02096,
+          "Z": -0.3585885
+        },
+        "Max": {
+          "X": 22.256966,
+          "Y": 42.965885,
+          "Z": 18.64089
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

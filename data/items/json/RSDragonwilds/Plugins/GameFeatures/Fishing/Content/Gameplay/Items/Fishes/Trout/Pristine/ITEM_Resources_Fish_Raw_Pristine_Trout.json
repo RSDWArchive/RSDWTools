@@ -29,6 +29,35 @@
         "AssetPathName": "/Fishing/Art/Skeleton/NPC/Aquatic/Fish_Trout_01/SM_Fish_Trout_01.SM_Fish_Trout_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.35841846,
+          "Y": -26.580997,
+          "Z": 5.831867
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": 0.0,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -4.831851,
+          "Y": -54.037563,
+          "Z": -8.611225
+        },
+        "Max": {
+          "X": 4.831867,
+          "Y": 0.8755712,
+          "Z": 9.328062
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

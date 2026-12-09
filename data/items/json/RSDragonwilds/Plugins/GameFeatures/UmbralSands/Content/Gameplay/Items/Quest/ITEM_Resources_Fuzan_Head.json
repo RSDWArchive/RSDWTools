@@ -33,6 +33,35 @@
         "AssetPathName": "/Game/Art/Item/Resource/Animal/SM_Bone_01.SM_Bone_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.10259318,
+          "Y": 2.1686182,
+          "Z": 6.731571
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -7.0176864,
+          "Y": -30.9807,
+          "Z": -5.850247
+        },
+        "Max": {
+          "X": 6.8125,
+          "Y": 35.317936,
+          "Z": 5.731571
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 25,

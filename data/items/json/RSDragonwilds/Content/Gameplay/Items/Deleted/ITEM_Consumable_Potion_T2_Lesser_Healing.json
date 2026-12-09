@@ -75,6 +75,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Potions/SM_Lesser_Red_Potion.SM_Lesser_Red_Potion",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.9073486E-06,
+          "Y": 0.39403653,
+          "Z": 2.6341155
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -6.506835,
+          "Y": -6.9008694,
+          "Z": -1.6341151
+        },
+        "Max": {
+          "X": 6.506831,
+          "Y": 6.112797,
+          "Z": 25.357782
+        },
+        "IsValid": 1
+      },
       "MaxStackSize": 50,
       "Weight": 1.0,
       "Category": {

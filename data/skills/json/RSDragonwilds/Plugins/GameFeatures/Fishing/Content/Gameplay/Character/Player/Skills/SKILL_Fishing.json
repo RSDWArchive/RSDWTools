@@ -72,6 +72,7 @@
           }
         }
       ],
+      "UIDisplayOrderPriority": 11,
       "DamageXPEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Damage'",
@@ -85,6 +86,10 @@
       },
       "TrimmedCapeRecipe": {
         "AssetPathName": "/Fishing/Gameplay/Character/Player/Equipment/Body/RECIPE_Armour_T0_Cape_TrimmedSkillcape_Fishing.RECIPE_Armour_T0_Cape_TrimmedSkillcape_Fishing",
+        "SubPathString": ""
+      },
+      "SkillsUnlockedNotificationDefinition": {
+        "AssetPathName": "/Game/Gameplay/Character/Player/Skills/BP_FarmingAndFishingSkillsUnlocked.BP_FarmingAndFishingSkillsUnlocked_C",
         "SubPathString": ""
       },
       "PersistenceID": "vwY5IkQJJDwb2PKEfoc8MQ",

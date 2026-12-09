@@ -29,14 +29,45 @@
         "AssetPathName": "/Game/Art/Item/Resources/Black_Dragon_Hide/SM_Black_Dragon_Hide_01.SM_Black_Dragon_Hide_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.309995,
+          "Y": -0.588841,
+          "Z": 9.235255
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -32.407238,
+          "Y": -39.134895,
+          "Z": -1.2933795
+        },
+        "Max": {
+          "X": 33.027225,
+          "Y": 37.957214,
+          "Z": 8.235255
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
+      "Weight": 0.3,
       "Category": {
-        "TagName": "ItemFilter.Material.ProcessedMaterial"
+        "TagName": "Item.BuildingResource"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.ProcessedMaterial"
+        "ItemFilter.Material.ProcessedMaterial",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Leather"

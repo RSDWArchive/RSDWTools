@@ -1,10 +1,35 @@
 [
   {
-    "Type": "ItemData",
+    "Type": "InterrableRemainsData",
     "Name": "ITEM_Resources_AnimalBone",
-    "Class": "UScriptClass'ItemData'",
+    "Class": "UScriptClass'InterrableRemainsData'",
     "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
+      "IntermentAbility": {
+        "ObjectName": "ModularAbilityData'DA_BuryBones'",
+        "ObjectPath": "/Prayer/Gameplay/Character/Player/Spells/DA_BuryBones"
+      },
+      "PrayerAltarOfferingXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T2_Bones&Ashes"
+      },
+      "InterrableRemainsTier": 2,
+      "UseVerb": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+        "Key": "UseVerbBuryBones",
+        "SourceString": "Bury",
+        "LocalizedString": "Bury"
+      },
+      "ConsumeXpEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T2_Bones&Ashes"
+      },
       "SkillUsed": {
         "ObjectName": "SkillData'SKILL_Artisan'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
@@ -12,22 +37,55 @@
       "Name": {
         "TableId": "/Game/UI/ST_Localization.ST_Localization",
         "Key": "LargeBone",
-        "SourceString": "Animal Bone",
-        "LocalizedString": "Animal Bone"
+        "SourceString": "Bones",
+        "LocalizedString": "Bones"
       },
       "FlavourText": {
-        "Namespace": "",
-        "Key": "95CC64A6452699A16FEE90A9D433BD7A",
-        "SourceString": "A sturdy bone from a sizeable creature.",
-        "LocalizedString": "A sturdy bone from a sizeable creature."
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "Bones.Description",
+        "SourceString": null,
+        "LocalizedString": null
       },
       "Icon": {
-        "AssetPathName": "/Game/Art/UI/Icons/Resources_ConceptArt/T_Icon_Animal_Bone.T_Icon_Animal_Bone",
+        "AssetPathName": "/Game/Art/UI/Icons/Luminance/Icons/T_Icon_Bone.T_Icon_Bone",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
         "SubPathString": ""
       },
       "StaticMesh": {
-        "AssetPathName": "/Game/Art/Item/Resources/Animal_Bone/SM_Animal_Bone_01.SM_Animal_Bone_01",
+        "AssetPathName": "/Prayer/Art/Env/Decorations/Props/SM_BoneDrop_01.SM_BoneDrop_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 14.676214
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -26.418095,
+          "Y": -27.832333,
+          "Z": -1.419632
+        },
+        "Max": {
+          "X": 26.418095,
+          "Y": 27.832333,
+          "Z": 13.676214
+        },
+        "IsValid": 1
       },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,

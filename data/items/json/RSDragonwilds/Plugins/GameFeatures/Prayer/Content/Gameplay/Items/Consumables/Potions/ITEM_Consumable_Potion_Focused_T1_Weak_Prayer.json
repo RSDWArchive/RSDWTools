@@ -1,0 +1,153 @@
+[
+  {
+    "Type": "BP_Consumables_Potion_C",
+    "Name": "ITEM_Consumable_Potion_Focused_T1_Weak_Prayer",
+    "Class": "BlueprintGeneratedClass'RSDragonwilds/Content/Gameplay/Items/Consumables/BP_Consumables_Potion.BP_Consumables_Potion_C'",
+    "Template": {
+      "ObjectName": "BP_Consumables_Potion_C'Default__BP_Consumables_Potion_C'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/BP_Consumables_Potion.1"
+    },
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "ConsumeXpEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_ConsumeItems'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_ConsumeItems.0"
+        },
+        "RowName": "Consume_Weak_Potion"
+      },
+      "Duration": 300.0,
+      "SimpleMontageRowHandle": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_Consumable_Montages'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/DT_Consumable_Montages.0"
+        },
+        "RowName": "Drink"
+      },
+      "GameplayEffectsToApply": [
+        {
+          "Effect": {
+            "ObjectName": "GE_Potion_FocusedPrayer_C'ITEM_Consumable_Potion_Focused_T1_Weak_Prayer:GE_Potion_FocusedPrayer_C_0'",
+            "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T1_Weak_Prayer.2"
+          }
+        }
+      ],
+      "ConsumeCooldownEffectToApply": {
+        "Effect": {
+          "ObjectName": "GE_Cooldown_Drink_C'ITEM_Consumable_Potion_Focused_T1_Weak_Prayer:GE_Cooldown_Drink_C_1'",
+          "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T1_Weak_Prayer.1"
+        }
+      },
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "WeakFocusedPrayerPotion",
+        "SourceString": "Weak Focused Prayer Potion",
+        "LocalizedString": "Weak Focused Prayer Potion"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "FocusedPrayerPotion",
+        "SourceString": "Increases XP gain for the Prayer skill.",
+        "LocalizedString": "Increases XP gain for the Prayer skill."
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Potion_Weak_Prayer.T_Icon_Potion_Weak_Prayer",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Potions/SM_Weak_Prayer_Potion.SM_Weak_Prayer_Potion",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -4.7683716E-07,
+          "Y": 11.861835,
+          "Z": 6.168936
+        },
+        "Rotation": {
+          "X": 0.5,
+          "Y": 0.5,
+          "Z": -0.5,
+          "W": 0.5,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -5.168936,
+          "Y": -5.1689353,
+          "Z": -1.8435042
+        },
+        "Max": {
+          "X": 5.168936,
+          "Y": 5.1689363,
+          "Z": 25.567173
+        },
+        "IsValid": 1
+      },
+      "MaxStackSize": 50,
+      "Weight": 1.0,
+      "Category": {
+        "TagName": "ItemFilter.Type.Consumable.Potion"
+      },
+      "AudioSwitchTag": {
+        "TagName": "Audio.Glass.Bottle"
+      },
+      "BuffDatas": [
+        {
+          "Title": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "FocusedPrayer.Title",
+            "SourceString": "Focused Prayer",
+            "LocalizedString": "Focused Prayer"
+          },
+          "Description": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "FocusedPrayer.Description",
+            "SourceString": "Grants a 15% XP BOOST for the PRAYER Skill",
+            "LocalizedString": "Grants a 15% XP BOOST for the PRAYER Skill"
+          },
+          "BuffIcon": {
+            "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Buff_LesserFocusedPrayer.T_Icon_Buff_LesserFocusedPrayer",
+            "SubPathString": ""
+          }
+        }
+      ],
+      "PersistenceID": "Onb28EOc0pAKIWy4Lgg7aw",
+      "InternalName": "potion_focused_t1_weak_prayer",
+      "NativeClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_Consumables_Potion_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/BP_Consumables_Potion.0"
+      }
+    }
+  },
+  {
+    "Type": "GE_Cooldown_Drink_C",
+    "Name": "GE_Cooldown_Drink_C_1",
+    "Outer": {
+      "ObjectName": "BP_Consumables_Potion_C'ITEM_Consumable_Potion_Focused_T1_Weak_Prayer'",
+      "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T1_Weak_Prayer.0"
+    },
+    "Class": "BlueprintGeneratedClass'RSDragonwilds/Content/Gameplay/GameplayEffects/StatusEffects/GE_Cooldown_Drink.GE_Cooldown_Drink_C'",
+    "Template": {
+      "ObjectName": "GE_Cooldown_Drink_C'Default__BP_Consumables_Potion_C:GE_Cooldown_Drink_C_1'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/BP_Consumables_Potion.2"
+    },
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted"
+  },
+  {
+    "Type": "GE_Potion_FocusedPrayer_C",
+    "Name": "GE_Potion_FocusedPrayer_C_0",
+    "Outer": {
+      "ObjectName": "BP_Consumables_Potion_C'ITEM_Consumable_Potion_Focused_T1_Weak_Prayer'",
+      "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T1_Weak_Prayer.0"
+    },
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted"
+  }
+]

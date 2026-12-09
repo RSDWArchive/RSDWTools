@@ -36,7 +36,7 @@
         },
         {
           "ItemData": {
-            "ObjectName": "ItemData'ITEM_Resources_SacredOil'",
+            "ObjectName": "PrayerFuelItemData'ITEM_Resources_SacredOil'",
             "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_SacredOil.0"
           },
           "Count": 2

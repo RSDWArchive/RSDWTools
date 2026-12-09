@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Kalphite_Drop_01/SM_Kalphite_Drop_01.SM_Kalphite_Drop_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.06268501,
+          "Y": -0.42821312,
+          "Z": 12.274085
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -25.188837,
+          "Y": -24.622843,
+          "Z": -1.9396772
+        },
+        "Max": {
+          "X": 24.33241,
+          "Y": 24.497473,
+          "Z": 11.274085
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

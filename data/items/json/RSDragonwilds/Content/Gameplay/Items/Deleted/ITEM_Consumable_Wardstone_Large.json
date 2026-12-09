@@ -39,6 +39,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Wardstone/SM_Wardstone.SM_Wardstone",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.55293757,
+          "Y": 0.43392134,
+          "Z": 2.3249552
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.146596,
+          "Y": -8.599797,
+          "Z": -1.3249553
+        },
+        "Max": {
+          "X": 10.040721,
+          "Y": 7.7319546,
+          "Z": 26.543692
+        },
+        "IsValid": 1
+      },
       "MaxStackSize": 25,
       "Weight": 5.0,
       "Category": {

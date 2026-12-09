@@ -38,7 +38,7 @@
         }
       ],
       "AudioTag": {
-        "TagName": "Audio.Metal.BludgeonLarge"
+        "TagName": "Audio.Metal.Bludgeon"
       },
       "SkillUsedToCraft": {
         "ObjectName": "SkillData'SKILL_Artisan'",

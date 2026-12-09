@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Meat/SM_Raw_Mutton_01.SM_Raw_Mutton_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.17636919,
+          "Y": 0.32729483,
+          "Z": 6.6759486
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -16.177176,
+          "Y": -11.358038,
+          "Z": -1.3240514
+        },
+        "Max": {
+          "X": 16.831766,
+          "Y": 11.0053005,
+          "Z": 5.6759486
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

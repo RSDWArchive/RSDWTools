@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Env/Props/Narrative_Props/Human_Rowboat/SM_Human_Rowboat_Bottle_01.SM_Human_Rowboat_Bottle_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -18.27,
+          "Y": 28.256897,
+          "Z": -24.531696
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": 6.41899,
+          "Y": -50.065018,
+          "Z": 25.531696
+        },
+        "Max": {
+          "X": 30.121012,
+          "Y": -6.448775,
+          "Z": 49.45994
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

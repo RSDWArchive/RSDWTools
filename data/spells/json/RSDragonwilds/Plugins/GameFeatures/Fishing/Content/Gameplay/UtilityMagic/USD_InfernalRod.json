@@ -1,12 +1,12 @@
 [
   {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InfernalRod'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.5"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Cast",
@@ -22,13 +22,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InfernalRod'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.5"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -44,36 +44,36 @@
       "ModuleName": "CostItems",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_ExpireAfterDuration",
+    "Type": "AbilityModule_ExpireAfterDuration",
     "Name": "SpellModule_ExpireAfterDuration_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InfernalRod'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.5"
     },
-    "Class": "UScriptClass'SpellModule_ExpireAfterDuration'",
+    "Class": "UScriptClass'AbilityModule_ExpireAfterDuration'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Duration": 3.0,
       "ModuleName": "ExpireAfterDuration",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_HeldEquipmentEffect",
+    "Type": "AbilityModule_HeldEquipmentEffect",
     "Name": "SpellModule_HeldEquipmentEffect_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InfernalRod'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.5"
     },
-    "Class": "UScriptClass'SpellModule_HeldEquipmentEffect'",
+    "Class": "UScriptClass'AbilityModule_HeldEquipmentEffect'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "HeldEquipmentEffectData": {
@@ -83,18 +83,18 @@
       "ModuleName": "HeldEquipmentEffect",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InfernalRod'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.5"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
@@ -137,7 +137,6 @@
         "AssetPathName": "/Fishing/Art/UI/Icons/Fishing_Skill_Icons/T_Icon_Tag_Skill_Fishing.T_Icon_Tag_Skill_Fishing",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::None",
       "SpellPlacementMontage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Fire_SpellCastMode_Targeting'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/SpellCastMode/AM_PlayerM_Fire_SpellCastMode_Targeting.0"
@@ -159,7 +158,7 @@
         "ObjectName": "ForceFeedbackEffect'SpellPadColourOrange'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpellPadColourFeedback/SpellPadColourOrange.1"
       },
-      "SpecialRequirementsStrategy": {
+      "ActivationRequirementsStrategy": {
         "ObjectName": "BlueprintGeneratedClass'BP_USSRS_RequiresFishingRodEquipped_C'",
         "ObjectPath": "/Fishing/Gameplay/UtilityMagic/SpecialRequirementsStrategies/BP_USSRS_RequiresFishingRodEquipped"
       },
@@ -167,31 +166,31 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_InfernalRod:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_InfernalRod:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.4"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_HeldEquipmentEffect'USD_InfernalRod:SpellModule_HeldEquipmentEffect_0'",
+              "ObjectName": "AbilityModule_HeldEquipmentEffect'USD_InfernalRod:SpellModule_HeldEquipmentEffect_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.3"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_InfernalRod:SpellModule_CostItems_1'",
+              "ObjectName": "AbilityModule_CostItems'USD_InfernalRod:SpellModule_CostItems_1'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.1"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_InfernalRod:SpellModule_Cast_0'",
+              "ObjectName": "AbilityModule_Activate'USD_InfernalRod:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_ExpireAfterDuration'USD_InfernalRod:SpellModule_ExpireAfterDuration_0'",
+              "ObjectName": "AbilityModule_ExpireAfterDuration'USD_InfernalRod:SpellModule_ExpireAfterDuration_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_InfernalRod.2"
             }
           }

@@ -46,12 +46,42 @@
         "AssetPathName": "/Game/Art/Item/Resources/Cloths/SM_Silk_Cloth_01.SM_Silk_Cloth_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.164252,
+          "Y": -0.065683,
+          "Z": 15.6719
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -27.778406,
+          "Y": -24.203432,
+          "Z": -0.2623885
+        },
+        "Max": {
+          "X": 27.64704,
+          "Y": 24.531935,
+          "Z": 14.671901
+        },
+        "IsValid": 1
+      },
       "ItemFilterTags": [
         "ItemFilter.Type.Consumable.Pattern"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Scroll"
       },
+      "PersistenceID": "M3lV70TtklsLma-1TT8h2g",
       "InternalName": "pattern_armor_cape_bramblemead",
       "NativeClass": {
         "ObjectName": "BlueprintGeneratedClass'BP_Consumables_RecipeUnlocker2_C'",

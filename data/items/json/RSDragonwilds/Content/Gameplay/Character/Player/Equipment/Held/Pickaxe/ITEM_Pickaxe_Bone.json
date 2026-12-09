@@ -22,17 +22,17 @@
         "ObjectName": "AnimSequence'A_PlayerM_Idle_Pickaxe_Poses'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Pickaxe/A_PlayerM_Idle_Pickaxe_Poses.0"
       },
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerDamageNegation'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerDamageNegation.0"
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerDamageNegation'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerDamageNegation.0"
         },
         "RowName": "Tools"
       },
@@ -71,6 +71,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Skeleton/Weapons/Tool/Pickaxe_Bone_2H_01/SM_Pickaxe_Bone_2H_01.SM_Pickaxe_Bone_2H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.2291638,
+          "Y": 41.59597,
+          "Z": 9.943207
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -49.205208,
+          "Y": -9.06263,
+          "Z": -25.302624
+        },
+        "Max": {
+          "X": 46.74688,
+          "Y": 8.943207,
+          "Z": 108.49456
+        },
+        "IsValid": 1
       },
       "PowerLevel": 2,
       "Weight": 5.0,

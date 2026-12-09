@@ -45,7 +45,7 @@
         }
       ],
       "AudioTag": {
-        "TagName": "Audio.Metal.BladeLarge"
+        "TagName": "Audio.Metal.Blade"
       },
       "SkillUsedToCraft": {
         "ObjectName": "SkillData'SKILL_Artisan'",

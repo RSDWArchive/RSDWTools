@@ -55,6 +55,26 @@
         "AssetPathName": "/Game/Art/Skeleton/Armour/U_MED/Avas_Attractor_01/SM_Avas_Attractor_01.SM_Avas_Attractor_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.92043984,
+          "Y": 35.569744,
+          "Z": -105.744736
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -32.80957,
+          "Y": -57.78525,
+          "Z": 106.744736
+        },
+        "Max": {
+          "X": 30.968689,
+          "Y": -13.354237,
+          "Z": 172.88503
+        },
+        "IsValid": 1
+      },
       "Category": {
         "TagName": "ItemFilter.Type.Equipment.Cape"
       },

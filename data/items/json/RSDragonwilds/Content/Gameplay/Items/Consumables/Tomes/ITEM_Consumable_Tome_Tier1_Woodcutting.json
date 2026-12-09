@@ -40,6 +40,35 @@
         "AssetPathName": "/Game/Art/Env/Props/Gameplay_Props/Skill_Tomes/SM_Skill_Tome_Woodcutting.SM_Skill_Tome_Woodcutting",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.5091534,
+          "Y": 6.098337,
+          "Z": 14.358985
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.25468,
+          "Y": -19.614317,
+          "Z": -1.0606391
+        },
+        "Max": {
+          "X": 14.236374,
+          "Y": 31.810991,
+          "Z": 13.358984
+        },
+        "IsValid": 1
+      },
       "MaxStackSize": 99,
       "Weight": 2.0,
       "Category": {

@@ -47,14 +47,14 @@
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Bow/A_PlayerM_Attack_Bow_Hold.0"
       },
       "WindUpMaxMovementSpeedOverride": 150.0,
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Bows"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
         "RowName": "Unarmed"
       },
       "DamageMultiplier": 3.4,
@@ -102,6 +102,35 @@
       "StaticMesh": {
         "AssetPathName": "/DowdunReach/Art/Skeleton/Weapons/Ranged/Longbow_Maple_2H_01/SM_Longbow_Maple_2H_01.SM_Longbow_Maple_2H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 4.067714,
+          "Y": 1.0044403,
+          "Z": 6.0000205
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -10.932285,
+          "Y": -4.9999795,
+          "Z": -92.49556
+        },
+        "Max": {
+          "X": 19.067715,
+          "Y": 5.0000205,
+          "Z": 94.50444
+        },
+        "IsValid": 1
       },
       "PowerLevel": 6,
       "Weight": 15.0,

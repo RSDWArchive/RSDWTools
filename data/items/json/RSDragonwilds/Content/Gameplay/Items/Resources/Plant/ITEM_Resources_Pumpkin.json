@@ -25,6 +25,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Pumpkin/SM_Pumpkin_01v1.SM_Pumpkin_01v1",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.25899124,
+          "Y": 0.25522995,
+          "Z": 2.3471375
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -32.032898,
+          "Y": -29.654575,
+          "Z": -1.3471375
+        },
+        "Max": {
+          "X": 31.514915,
+          "Y": 29.144115,
+          "Z": 58.802174
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

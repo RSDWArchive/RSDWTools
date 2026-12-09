@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Shrimp/SM_Shrimp_Raw_01.SM_Shrimp_Raw_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.8542516,
+          "Y": 1.7309742,
+          "Z": 7.415565
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.904032,
+          "Y": -14.154606,
+          "Z": -1.6459062
+        },
+        "Max": {
+          "X": 17.612535,
+          "Y": 17.616554,
+          "Z": 6.415565
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

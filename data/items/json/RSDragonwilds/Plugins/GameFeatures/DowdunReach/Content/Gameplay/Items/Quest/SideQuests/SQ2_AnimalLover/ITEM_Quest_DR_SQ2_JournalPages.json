@@ -33,6 +33,35 @@
         "AssetPathName": "/DowdunReach/Art/Env/Props/Env_Props/Library/SM_DR_PaperStack_01.SM_DR_PaperStack_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 13.505859,
+          "Y": 18.421875,
+          "Z": 7.536133
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -22.15625,
+          "Y": -16.773438,
+          "Z": -1.9371972
+        },
+        "Max": {
+          "X": 59.0,
+          "Y": 43.785156,
+          "Z": 6.536133
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

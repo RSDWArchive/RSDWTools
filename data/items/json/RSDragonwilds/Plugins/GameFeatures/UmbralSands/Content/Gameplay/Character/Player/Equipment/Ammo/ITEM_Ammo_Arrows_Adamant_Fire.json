@@ -53,7 +53,13 @@
             "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Character/Player/Equipment/Ammo/ITEM_Ammo_Arrows_Adamant_Fire.0"
           }
         ],
-        "AdditionalDamageFraction": 4.2
+        "WeaponDamageCurveTableRowHandle": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+            "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
+          },
+          "RowName": "Ammo"
+        }
       },
       "AmmoCounterIcon": {
         "ObjectName": "Texture2D'T_HUD_Reticle_ArrowIcon'",
@@ -91,6 +97,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Arrow_Stack/SM_Arrow_Stack_01.SM_Arrow_Stack_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.6021367,
+          "Y": 1.279427,
+          "Z": 10.060591
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -45.42111,
+          "Y": -6.05055,
+          "Z": -1.7633661
+        },
+        "Max": {
+          "X": 47.97996,
+          "Y": 4.8462768,
+          "Z": 9.060591
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 999,
       "PowerLevel": 7,

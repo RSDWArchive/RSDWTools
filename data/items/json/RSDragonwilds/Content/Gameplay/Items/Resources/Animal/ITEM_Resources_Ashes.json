@@ -1,0 +1,117 @@
+[
+  {
+    "Type": "InterrableRemainsData",
+    "Name": "ITEM_Resources_Ashes",
+    "Class": "UScriptClass'InterrableRemainsData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "IntermentAbility": {
+        "ObjectName": "ModularAbilityData'DA_ScatterAshes'",
+        "ObjectPath": "/Prayer/Gameplay/Character/Player/Spells/DA_ScatterAshes"
+      },
+      "PrayerAltarOfferingXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T2_Bones&Ashes"
+      },
+      "InterrableRemainsTier": 2,
+      "UseVerb": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+        "Key": "UseVerbScatterAshes",
+        "SourceString": "Scatter",
+        "LocalizedString": "Scatter"
+      },
+      "ConsumeXpEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T2_Bones&Ashes"
+      },
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "Ashes.Name",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "FlavourText": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "Ashes.Description",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Ash.T_Icon_Ash",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/DowdunReach/Art/Item/Resources/Ash/SM_Ash_01.SM_Ash_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.67417866,
+          "Y": -0.8152838,
+          "Z": 11.824139
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -20.464033,
+          "Y": -22.732779,
+          "Z": -1.1809965
+        },
+        "Max": {
+          "X": 19.115675,
+          "Y": 21.102211,
+          "Z": 10.824139
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "MaxStackSize": 99,
+      "Weight": 0.1,
+      "Category": {
+        "TagName": "ItemFilter.Material.Ashes"
+      },
+      "ItemFilterTags": [
+        "Item.Farming.Compostable",
+        "ItemFilter.Material.BasicMaterial",
+        "ItemFilter.Material.Bone"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Bone.Light"
+      },
+      "PickupXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Pickup'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Pickup.0"
+        },
+        "RowName": "Pickup_Animal_Crafting_Resource"
+      },
+      "CompostAmount": 10,
+      "PersistenceID": "IOydQkcqBkgkm4GgyVm1jQ",
+      "InternalName": "res_ashes"
+    }
+  }
+]

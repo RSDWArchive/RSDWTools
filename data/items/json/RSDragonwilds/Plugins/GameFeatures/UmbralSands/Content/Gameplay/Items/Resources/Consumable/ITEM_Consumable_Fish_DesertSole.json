@@ -37,8 +37,8 @@
       "Name": {
         "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
         "Key": "CookedDesertSole",
-        "SourceString": "Sun Baked Sole",
-        "LocalizedString": "Sun Baked Sole"
+        "SourceString": "Sunbaked Desert Sole",
+        "LocalizedString": "Sunbaked Desert Sole"
       },
       "FlavourText": {
         "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
@@ -72,6 +72,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Wrapped_Leaf_Package/SM_Wrapped_Leaf_Package_01.SM_Wrapped_Leaf_Package_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.37682152,
+          "Y": 1.058897,
+          "Z": -0.37813658
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -18.134026,
+          "Y": -17.30878,
+          "Z": 1.3781366
+        },
+        "Max": {
+          "X": 18.887669,
+          "Y": 15.190986,
+          "Z": 27.640518
+        },
+        "IsValid": 1
+      },
       "MaxStackSize": 99,
       "PowerLevel": 4,
       "Weight": 1.0,
@@ -80,7 +100,7 @@
       },
       "ItemFilterTags": [
         "ItemFilter.Type.Consumable.Food",
-        "Item.Farming.CompostableUltra"
+        "Item.Farming.CompostableSuper"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Food.Meat"

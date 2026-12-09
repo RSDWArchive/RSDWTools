@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Dragon_Tooth/SM_Dragon_Tooth_01.SM_Dragon_Tooth_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -8.68486,
+          "Y": -0.111092195,
+          "Z": 10.795632
+        },
+        "Rotation": {
+          "X": 0.5,
+          "Y": -0.5,
+          "Z": 0.5,
+          "W": -0.5,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -24.491098,
+          "Y": -11.707918,
+          "Z": -5.297904
+        },
+        "Max": {
+          "X": 24.268915,
+          "Y": 9.795632,
+          "Z": 22.667625
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

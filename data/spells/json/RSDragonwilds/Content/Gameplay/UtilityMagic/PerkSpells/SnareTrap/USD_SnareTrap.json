@@ -1,12 +1,12 @@
 [
   {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_SnareTrap'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/SnareTrap/USD_SnareTrap.4"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Cast",
@@ -22,13 +22,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_SnareTrap'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/SnareTrap/USD_SnareTrap.4"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -61,19 +61,20 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_SnareTrap'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/SnareTrap/USD_SnareTrap.4"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Sorcery_Spellcast_Snare'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_Snare.0"
       },
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -81,13 +82,13 @@
     }
   },
   {
-    "Type": "SpellModule_UtilityMagic",
+    "Type": "AbilityModule_UtilityMagic",
     "Name": "SpellModule_UtilityMagic_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_SnareTrap'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/SnareTrap/USD_SnareTrap.4"
     },
-    "Class": "UScriptClass'SpellModule_UtilityMagic'",
+    "Class": "UScriptClass'AbilityModule_UtilityMagic'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "UtilitySpellClass": {
@@ -121,7 +122,6 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Ranged.T_Icon_Tag_Skill_Ranged",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
       "InstantSpellPlacementOffset": {
         "X": 50.0,
         "Y": 50.0,
@@ -138,7 +138,7 @@
         "ObjectName": "ForceFeedbackEffect'SpellPadColourYellow'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpellPadColourFeedback/SpellPadColourYellow.1"
       },
-      "SpecialRequirementsStrategy": {
+      "ActivationRequirementsStrategy": {
         "ObjectName": "BlueprintGeneratedClass'BP_USSRS_NotRunningAgilityCourse_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpecialRequirementsStrategies/BP_USSRS_NotRunningAgilityCourse.0"
       },
@@ -146,25 +146,25 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_SnareTrap:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_SnareTrap:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/SnareTrap/USD_SnareTrap.2"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_SnareTrap:SpellModule_Cast_0'",
+              "ObjectName": "AbilityModule_Activate'USD_SnareTrap:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/SnareTrap/USD_SnareTrap.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_UtilityMagic'USD_SnareTrap:SpellModule_UtilityMagic_0'",
+              "ObjectName": "AbilityModule_UtilityMagic'USD_SnareTrap:SpellModule_UtilityMagic_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/SnareTrap/USD_SnareTrap.3"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_SnareTrap:SpellModule_CostItems_0'",
+              "ObjectName": "AbilityModule_CostItems'USD_SnareTrap:SpellModule_CostItems_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/SnareTrap/USD_SnareTrap.1"
             }
           }

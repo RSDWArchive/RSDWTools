@@ -1,15 +1,15 @@
 [
   {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_DetectOreAlt'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/USD_DetectOreAlt.4"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CastXpEvent": {
+      "ActivationXpEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Spells'",
           "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Spells.0"
@@ -29,13 +29,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_DetectOreAlt'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/USD_DetectOreAlt.4"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -61,26 +61,26 @@
     }
   },
   {
-    "Type": "SpellModule_GameplayEffect",
+    "Type": "AbilityModule_GameplayEffect",
     "Name": "SpellModule_GameplayEffect_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_DetectOreAlt'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/USD_DetectOreAlt.4"
     },
-    "Class": "UScriptClass'SpellModule_GameplayEffect'",
+    "Class": "UScriptClass'AbilityModule_GameplayEffect'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "GameplayEffect": {
         "ObjectName": "BlueprintGeneratedClass'GE_DetectOreAlt_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/GE_DetectOreAlt.0"
       },
-      "GameplayEffectSpellTarget": "EGameplayEffectSpellTarget::SpellOwner",
+      "GameplayEffectAbilityTarget": "EGameplayEffectAbilityTarget::AbilityOwner",
       "bSkipCanBeDamagedCheck": true,
       "bRemoveEffectsWithSameDataBeforeApplying": true,
       "ModuleName": "GameplayEffect",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "PlayMontageRef": {
           "ModuleName": "PlayMontage"
         },
@@ -92,13 +92,13 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_DetectOreAlt'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/USD_DetectOreAlt.4"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
@@ -106,6 +106,7 @@
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_DetectOre.0"
       },
       "bShouldRotateToCameraForward": false,
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -129,7 +130,6 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Unlock/Mining/T_Skill_Mining_Detect_Ore.T_Skill_Mining_Detect_Ore",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
       "TraceProfile": {
         "Name": "NoCollision"
       },
@@ -141,25 +141,25 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_DetectOreAlt:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_DetectOreAlt:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/USD_DetectOreAlt.3"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_DetectOreAlt:SpellModule_Cast_0'",
+              "ObjectName": "AbilityModule_Activate'USD_DetectOreAlt:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/USD_DetectOreAlt.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_GameplayEffect'USD_DetectOreAlt:SpellModule_GameplayEffect_0'",
+              "ObjectName": "AbilityModule_GameplayEffect'USD_DetectOreAlt:SpellModule_GameplayEffect_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/USD_DetectOreAlt.2"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_DetectOreAlt:SpellModule_CostItems_0'",
+              "ObjectName": "AbilityModule_CostItems'USD_DetectOreAlt:SpellModule_CostItems_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectOre/AlternativeRadar/USD_DetectOreAlt.1"
             }
           }

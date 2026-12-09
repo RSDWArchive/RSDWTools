@@ -41,7 +41,7 @@
         "Count": 1
       },
       "AudioTag": {
-        "TagName": "Audio.Food.Water"
+        "TagName": "Audio.Potion"
       },
       "SkillUsedToCraft": {
         "ObjectName": "SkillData'SKILL_Cooking'",

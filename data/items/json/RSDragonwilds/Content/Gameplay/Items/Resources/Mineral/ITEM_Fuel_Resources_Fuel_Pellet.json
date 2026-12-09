@@ -30,6 +30,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Stone_Blocks/SM_Block_FuelPellet.SM_Block_FuelPellet",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -0.06315613,
+          "Z": 2.437376
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.826265,
+          "Y": -13.49116,
+          "Z": -1.437376
+        },
+        "Max": {
+          "X": 13.826265,
+          "Y": 13.617473,
+          "Z": 26.378822
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

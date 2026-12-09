@@ -33,6 +33,26 @@
         "AssetPathName": "/Game/Art/Env/Props/Narrative_Props/Fenkenstrain/SM_Fenkenstrain_Head.SM_Fenkenstrain_Head",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.10622358,
+          "Y": -0.3319273,
+          "Z": 2.3064084
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -12.642357,
+          "Y": -14.877867,
+          "Z": -1.3064084
+        },
+        "Max": {
+          "X": 12.854804,
+          "Y": 15.541721,
+          "Z": 26.375074
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

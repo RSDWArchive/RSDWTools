@@ -16,6 +16,10 @@
               "AssetPathName": "/Agility/Gameplay/Items/Resources/Agility/ITEM_Resources_Agility_Silver_Leaf.ITEM_Resources_Agility_Silver_Leaf",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 5,
             "MaximumGrouping": 5,
@@ -33,6 +37,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Agility/Gameplay/Items/Resources/Agility/ITEM_Resources_Agility_Bronze_Leaf.ITEM_Resources_Agility_Bronze_Leaf",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -54,6 +62,10 @@
               "AssetPathName": "/Agility/Gameplay/Items/Resources/Agility/ITEM_Resources_Agility_Warped_Feathers.ITEM_Resources_Agility_Warped_Feathers",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 1,
             "MaximumGrouping": 1,
@@ -71,6 +83,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/Gem/ITEM_Resources_Opal.ITEM_Resources_Opal",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -92,6 +108,10 @@
               "AssetPathName": "/Fishing/Gameplay/Character/Player/Equipment/Held/FishingRod/Baits/ITEM_FishBait_Boilies.ITEM_FishBait_Boilies",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 3,
             "MaximumGrouping": 3,
@@ -109,6 +129,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Fishing/Gameplay/Character/Player/Equipment/Held/FishingRod/Baits/ITEM_FishBait_AnimatedFeather.ITEM_FishBait_AnimatedFeather",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -130,6 +154,10 @@
               "AssetPathName": "/Game/Gameplay/Items/Resources/Gem/ITEM_Resources_Jade.ITEM_Resources_Jade",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 1,
             "MaximumGrouping": 1,
@@ -146,7 +174,11 @@
           },
           {
             "ItemDataClass": {
-              "AssetPathName": "/UmbralSands/Gameplay/Items/Resources/Misc/ITEM_Resources_T6_Upgrade_Shard.ITEM_Resources_T6_Upgrade_Shard",
+              "AssetPathName": "/Game/Gameplay/Items/Resources/Magic/ITEM_Resources_T6_Upgrade_Shard.ITEM_Resources_T6_Upgrade_Shard",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -168,6 +200,10 @@
               "AssetPathName": "/Game/Gameplay/Items/Resources/Gem/ITEM_Resources_Red_Topaz.ITEM_Resources_Red_Topaz",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 1,
             "MaximumGrouping": 1,
@@ -185,6 +221,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/Gem/ITEM_Resources_Sapphire.ITEM_Resources_Sapphire",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -206,6 +246,10 @@
               "AssetPathName": "/Game/Gameplay/Items/Resources/Magic/ITEM_Rune_Astral.ITEM_Rune_Astral",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 15,
             "MaximumGrouping": 15,
@@ -223,6 +267,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/Magic/ITEM_Rune_Fire.ITEM_Rune_Fire",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -244,6 +292,10 @@
               "AssetPathName": "/Game/Gameplay/Items/Resources/Magic/ITEM_Rune_Air.ITEM_Rune_Air",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 15,
             "MaximumGrouping": 15,
@@ -261,6 +313,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/Magic/ITEM_Rune_Earth.ITEM_Rune_Earth",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -282,6 +338,10 @@
               "AssetPathName": "/Game/Gameplay/Items/Resources/Magic/ITEM_Rune_Water.ITEM_Rune_Water",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 15,
             "MaximumGrouping": 15,
@@ -299,6 +359,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Agility/Gameplay/Items/Resources/Agility/ITEM_Resources_Agility_Amylase_Crystal.ITEM_Resources_Agility_Amylase_Crystal",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -320,6 +384,10 @@
               "AssetPathName": "/Game/Gameplay/Items/Resources/ITEM_Resources_Currency_DreamShard.ITEM_Resources_Currency_DreamShard",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 20,
             "MaximumGrouping": 20,
@@ -337,6 +405,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/Gem/ITEM_Resources_Ruby.ITEM_Resources_Ruby",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -379,6 +451,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Napsack/SM_Agility_Silver_Napsack_01.SM_Agility_Silver_Napsack_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.07684803,
+          "Y": -1.000639,
+          "Z": 1.6672428
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.52168,
+          "Y": -14.434641,
+          "Z": -0.66724235
+        },
+        "Max": {
+          "X": 11.367984,
+          "Y": 16.435919,
+          "Z": 36.412514
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 99,
       "Weight": 1.0,

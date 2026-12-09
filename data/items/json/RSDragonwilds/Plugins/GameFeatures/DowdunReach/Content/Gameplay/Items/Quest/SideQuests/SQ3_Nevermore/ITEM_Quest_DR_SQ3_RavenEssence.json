@@ -33,6 +33,26 @@
         "AssetPathName": "/DowdunReach/Art/Env/Props/Env_Props/PlagueMud/SM_DR_PlagueMud_Drop.SM_DR_PlagueMud_Drop",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.9613724,
+          "Y": -0.3043034,
+          "Z": 11.970991
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -7.3742695,
+          "Y": -8.073616,
+          "Z": -10.970991
+        },
+        "Max": {
+          "X": 9.297014,
+          "Y": 8.682222,
+          "Z": 19.109644
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

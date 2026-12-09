@@ -11,7 +11,7 @@
       },
       "PrimaryActionClass": {
         "ObjectName": "BlueprintGeneratedClass'PA_Attack_TEST_Burning_C'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Attacks/Test/PA_Attack_TEST_Burning.0"
+        "ObjectPath": "/Game/Gameplay/Character/Player/Attacks/Test/PA_Attack_TEST_Burning"
       },
       "SecondaryActionClass": {
         "ObjectName": "BlueprintGeneratedClass'PA_Block_Dagger_C'",
@@ -22,17 +22,17 @@
         "ObjectName": "AnimSequence'A_PlayerM_Idle_Dagger_Poses'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Dagger/A_PlayerM_Idle_Dagger_Poses.0"
       },
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerDamageNegation'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerDamageNegation.0"
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerDamageNegation'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerDamageNegation.0"
         },
         "RowName": "Dagger"
       },
@@ -68,6 +68,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Skeleton/Weapons/Melee/Dagger_Bronze_1H_01/SM_Dagger_Bronze_1H_01.SM_Dagger_Bronze_1H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.3602773,
+          "Y": 15.5,
+          "Z": 6.0213957
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -9.139722,
+          "Y": -4.9786043,
+          "Z": -14.0
+        },
+        "Max": {
+          "X": 11.860277,
+          "Y": 5.0213957,
+          "Z": 45.0
+        },
+        "IsValid": 1
       },
       "PowerLevel": 3,
       "Weight": 3.5,

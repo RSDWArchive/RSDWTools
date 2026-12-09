@@ -33,6 +33,26 @@
         "AssetPathName": "/FutureMajorVersion/Art/Skeleton/Weapons/Tool/Bucket_Placeholder/SM_Bucket_01.SM_Bucket_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.12769318,
+          "Y": 0.061585426,
+          "Z": 48.98435
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -22.288494,
+          "Y": -19.66325,
+          "Z": -47.98435
+        },
+        "Max": {
+          "X": 22.033108,
+          "Y": 19.54008,
+          "Z": 4.6860666
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

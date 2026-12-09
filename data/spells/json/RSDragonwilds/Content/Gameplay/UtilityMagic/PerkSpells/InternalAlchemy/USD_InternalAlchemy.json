@@ -1,15 +1,15 @@
 [
   {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InternalAlchemy'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/InternalAlchemy/USD_InternalAlchemy.4"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CastXpEvent": {
+      "ActivationXpEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Spells'",
           "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Spells.0"
@@ -29,13 +29,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InternalAlchemy'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/InternalAlchemy/USD_InternalAlchemy.4"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -61,13 +61,13 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InternalAlchemy'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/InternalAlchemy/USD_InternalAlchemy.4"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
@@ -76,6 +76,7 @@
       },
       "bShouldRotateToCameraForward": false,
       "MaxAnimationParam": 2,
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -83,13 +84,13 @@
     }
   },
   {
-    "Type": "SpellModule_Uneat",
+    "Type": "AbilityModule_Uneat",
     "Name": "SpellModule_Uneat_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_InternalAlchemy'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/InternalAlchemy/USD_InternalAlchemy.4"
     },
-    "Class": "UScriptClass'SpellModule_Uneat'",
+    "Class": "UScriptClass'AbilityModule_Uneat'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Uneat",
@@ -125,7 +126,6 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Cooking.T_Icon_Tag_Skill_Cooking",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
       "TraceProfile": {
         "Name": "NoCollision"
       },
@@ -141,25 +141,25 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_InternalAlchemy:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_InternalAlchemy:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/InternalAlchemy/USD_InternalAlchemy.2"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_InternalAlchemy:SpellModule_CostItems_0'",
+              "ObjectName": "AbilityModule_CostItems'USD_InternalAlchemy:SpellModule_CostItems_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/InternalAlchemy/USD_InternalAlchemy.1"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_InternalAlchemy:SpellModule_Cast_0'",
+              "ObjectName": "AbilityModule_Activate'USD_InternalAlchemy:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/InternalAlchemy/USD_InternalAlchemy.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Uneat'USD_InternalAlchemy:SpellModule_Uneat_0'",
+              "ObjectName": "AbilityModule_Uneat'USD_InternalAlchemy:SpellModule_Uneat_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/InternalAlchemy/USD_InternalAlchemy.3"
             }
           }

@@ -1,0 +1,97 @@
+[
+  {
+    "Type": "EnsouledItemData",
+    "Name": "ITEM_Resources_Ensouled_Bones_Dragon_Red",
+    "Class": "UScriptClass'EnsouledItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "AIClass": {
+        "AssetPathName": "/Game/Gameplay/AI/Ensouled/DragonRed/BP_AI_DragonHatchlingRed_Ensouled_Character.BP_AI_DragonHatchlingRed_Ensouled_Character_C",
+        "SubPathString": ""
+      },
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "EnsouledDragonRedBone.Name",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "FlavourText": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "EnsouledDragonRedBone.Desc",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Ensouled_DragonBone.T_Icon_Ensouled_DragonBone",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Prayer/Art/Env/Decorations/Props/SM_DragonBoneDrop_01_Ensouled.SM_DragonBoneDrop_01_Ensouled",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 3.7746162,
+          "Y": 8.365236,
+          "Z": 21.54663
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -42.26957,
+          "Y": -37.225197,
+          "Z": -2.4734454
+        },
+        "Max": {
+          "X": 34.720337,
+          "Y": 53.955666,
+          "Z": 20.54663
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "MaxStackSize": 99,
+      "PowerLevel": 7,
+      "Weight": 0.1,
+      "Category": {
+        "TagName": "ItemFilter.Type.Consumable.Ensouled"
+      },
+      "ItemFilterTags": [
+        "Item.Farming.Compostable",
+        "ItemFilter.Material.BasicMaterial",
+        "ItemFilter.Type.Consumable.Ensouled"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Bone.Ensouled"
+      },
+      "PickupXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Pickup'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Pickup.0"
+        },
+        "RowName": "Pickup_Animal_Crafting_Resource"
+      },
+      "CompostAmount": 10,
+      "PersistenceID": "n489XkGkHYQBCperFilRxQ",
+      "InternalName": "res_ensouled_bones_dragon_red"
+    }
+  }
+]

@@ -36,6 +36,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Jewelers_Box/SM_Jewelers_Box_01.SM_Jewelers_Box_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -1.2523022,
+          "Z": 2.44554
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -24.112701,
+          "Y": -16.874136,
+          "Z": -1.44554
+        },
+        "Max": {
+          "X": 24.112701,
+          "Y": 19.37874,
+          "Z": 28.042828
+        },
+        "IsValid": 1
+      },
       "Weight": 1.0,
       "Category": {
         "TagName": "Item.Equipment.Trinket"

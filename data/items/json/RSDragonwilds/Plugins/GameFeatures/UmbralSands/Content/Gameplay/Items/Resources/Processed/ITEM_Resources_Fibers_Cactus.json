@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Corpse_Cotton/SM_Corpse_Cotton.SM_Corpse_Cotton",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.10265255,
+          "Y": 0.13780594,
+          "Z": -2.2919385
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -15.327697,
+          "Y": -14.2175455,
+          "Z": 3.2919385
+        },
+        "Max": {
+          "X": 15.533002,
+          "Y": 13.941934,
+          "Z": 32.109123
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
@@ -38,7 +58,8 @@
       },
       "ItemFilterTags": [
         "ItemFilter.Material.ProcessedMaterial",
-        "Item.Farming.CompostableUltra"
+        "Item.Farming.CompostableUltra",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Leather"

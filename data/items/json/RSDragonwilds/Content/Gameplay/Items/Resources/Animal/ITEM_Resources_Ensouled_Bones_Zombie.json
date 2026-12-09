@@ -1,0 +1,97 @@
+[
+  {
+    "Type": "EnsouledItemData",
+    "Name": "ITEM_Resources_Ensouled_Bones_Zombie",
+    "Class": "UScriptClass'EnsouledItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "AIClass": {
+        "AssetPathName": "/Game/Gameplay/AI/Ensouled/Zombie/BP_AI_Zombie_Ensouled_Character.BP_AI_Zombie_Ensouled_Character_C",
+        "SubPathString": ""
+      },
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "EnsouledZombieBone.Name",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "FlavourText": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "EnsouledZombieBone.Desc",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Ensouled_BoneUndead.T_Icon_Ensouled_BoneUndead",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Prayer/Art/Env/Decorations/Props/SM_BoneDrop_Undead_Ensouled.SM_BoneDrop_Undead_Ensouled",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.022909164,
+          "Y": 3.0932512,
+          "Z": 14.929899
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -26.633974,
+          "Y": -24.18526,
+          "Z": -1.3367968
+        },
+        "Max": {
+          "X": 26.679792,
+          "Y": 30.371761,
+          "Z": 13.929899
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "MaxStackSize": 99,
+      "PowerLevel": 5,
+      "Weight": 0.1,
+      "Category": {
+        "TagName": "ItemFilter.Type.Consumable.Ensouled"
+      },
+      "ItemFilterTags": [
+        "Item.Farming.Compostable",
+        "ItemFilter.Material.BasicMaterial",
+        "ItemFilter.Type.Consumable.Ensouled"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Bone.Ensouled"
+      },
+      "PickupXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Pickup'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Pickup.0"
+        },
+        "RowName": "Pickup_Animal_Crafting_Resource"
+      },
+      "CompostAmount": 10,
+      "PersistenceID": "xeqTL0CB0N2zAuWeYzTxHw",
+      "InternalName": "res_ensouled_bones_zombie"
+    }
+  }
+]

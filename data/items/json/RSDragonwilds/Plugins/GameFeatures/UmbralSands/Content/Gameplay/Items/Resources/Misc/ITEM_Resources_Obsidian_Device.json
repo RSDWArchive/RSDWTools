@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Crystal_01/SM_Crystal_01.SM_Crystal_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.07926035,
+          "Y": 0.5597496,
+          "Z": 0.04065813
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -10.54776,
+          "Y": -9.856102,
+          "Z": 0.9593419
+        },
+        "Max": {
+          "X": 10.706282,
+          "Y": 8.736603,
+          "Z": 19.701231
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

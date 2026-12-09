@@ -1,15 +1,15 @@
 [
   {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_EnchantChefsTools'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/EnchantChefsTools/USD_EnchantChefsTools.3"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CastXpEvent": {
+      "ActivationXpEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Spells'",
           "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Spells.0"
@@ -29,19 +29,20 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_EnchantChefsTools'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/EnchantChefsTools/USD_EnchantChefsTools.3"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Attack_Magic_Fire_02'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Staff/AM_PlayerM_Attack_Magic_Fire_02.0"
       },
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -49,13 +50,13 @@
     }
   },
   {
-    "Type": "SpellModule_UtilityMagic",
+    "Type": "AbilityModule_UtilityMagic",
     "Name": "SpellModule_UtilityMagic_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_EnchantChefsTools'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/EnchantChefsTools/USD_EnchantChefsTools.3"
     },
-    "Class": "UScriptClass'SpellModule_UtilityMagic'",
+    "Class": "UScriptClass'AbilityModule_UtilityMagic'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "UtilitySpellClass": {
@@ -88,7 +89,7 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Unlock/Placeholder/T_Skill_Placeholder_Active_Spells.T_Skill_Placeholder_Active_Spells",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
+      "PlacementAnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "CastType": "EUtilitySpellCastType::Placed",
       "SpellPlacementMontage": {
         "ObjectName": "AnimMontage'AM_PlayerM_SpellCastMode_Targeting'",
@@ -109,19 +110,19 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_EnchantChefsTools:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_EnchantChefsTools:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/EnchantChefsTools/USD_EnchantChefsTools.1"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_EnchantChefsTools:SpellModule_Cast_0'",
+              "ObjectName": "AbilityModule_Activate'USD_EnchantChefsTools:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/EnchantChefsTools/USD_EnchantChefsTools.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_UtilityMagic'USD_EnchantChefsTools:SpellModule_UtilityMagic_0'",
+              "ObjectName": "AbilityModule_UtilityMagic'USD_EnchantChefsTools:SpellModule_UtilityMagic_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/EnchantChefsTools/USD_EnchantChefsTools.2"
             }
           }

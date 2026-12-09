@@ -29,6 +29,26 @@
         "AssetPathName": "/DowdunReach/Art/Item/Resources/Limestone/SM_Limestone_Rock_01.SM_Limestone_Rock_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.34610462,
+          "Y": 0.3298149,
+          "Z": -0.17065352
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -10.168975,
+          "Y": -16.111992,
+          "Z": 1.1706531
+        },
+        "Max": {
+          "X": 10.861184,
+          "Y": 15.452361,
+          "Z": 18.278534
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -29,6 +29,35 @@
         "AssetPathName": "/Fishing/Art/Item/Resources/Anchovy/SM_Anchovy_Raw_01.SM_Anchovy_Raw_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.0,
+          "Y": 0.28263474,
+          "Z": 5.74131
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -16.3122,
+          "Y": -16.058144,
+          "Z": -2.2586899
+        },
+        "Max": {
+          "X": 14.312201,
+          "Y": 16.623413,
+          "Z": 4.74131
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -1,0 +1,129 @@
+[
+  {
+    "Type": "HeldTreeSeedData",
+    "Name": "ITEM_Farming_TreeSeed_Pine",
+    "Class": "UScriptClass'HeldTreeSeedData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "TreeGrowStagesData": {
+        "ObjectName": "TreeGrowStagesDataAsset'DA_Farming_GrowingTree_Ash_GrowStages'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Farming/Trees/Ash/DA_Farming_GrowingTree_Ash_GrowStages.0"
+      },
+      "ValidPlantingRegions": [
+        "Location.Region.Brynmoor",
+        "Location.Region.Fellhollow",
+        "Location.Region.DowdunReach",
+        "Location.Region.Ghornfell"
+      ],
+      "HeldEquipmentActorClass": {
+        "AssetPathName": "/Game/Gameplay/Character/Player/Equipment/Held/Farming/TreePlanting/BP_Farming_TreeSeed_Ash.BP_Farming_TreeSeed_Ash_C",
+        "SubPathString": ""
+      },
+      "PrimaryActionClass": {
+        "ObjectName": "BlueprintGeneratedClass'PA_Farming_TreePlanting_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Spells/Farming/TreePlanting/PA_Farming_TreePlanting.0"
+      },
+      "SecondaryActionClass": {
+        "ObjectName": "Class'PlayerAction'",
+        "ObjectPath": "/Script/Dominion"
+      },
+      "AnimationPoseType": "EAnimationPoseType::Default",
+      "AnimationPosesSequence": {
+        "ObjectName": "AnimSequence'A_PlayerM_Farming_Seedbag_pose'",
+        "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Farming/A_PlayerM_Farming_Seedbag_pose.0"
+      },
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
+        },
+        "RowName": "Weapons"
+      },
+      "DamageMultiplier": 0.0,
+      "Slot": "ELoadoutSlotStrategy::HeldOnlyRight",
+      "HandPreference": "EHandPreference::Right",
+      "Tier": 1,
+      "AssociatedSkill": {
+        "ObjectName": "SkillData'SKILL_Farming'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Farming.1"
+      },
+      "SkillPerkRequiredToEquip": {
+        "ObjectName": "SkillPerkData'PerkV2_Farming_TreeFarming'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/PerksV2/Farming/PerkV2_Farming_TreeFarming.0"
+      },
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_Farming.ST_Farming",
+        "Key": "Name_Seed_Tree_Ash",
+        "SourceString": "Ash Tree Seed",
+        "LocalizedString": "Ash Tree Seed"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_Farming.ST_Farming",
+        "Key": "FlavourText_Seed_Tree_Ash",
+        "SourceString": "Plant this directly into the ground to grow your own tree!",
+        "LocalizedString": "Plant this directly into the ground to grow your own tree!"
+      },
+      "Icon": {
+        "AssetPathName": "/Game/Art/UI/Icons/Seeds/T_Icon_Ash_Tree_Seed.T_Icon_Ash_Tree_Seed",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Farming.T_Icon_Tag_Skill_Farming",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Skeleton/Weapons/Tool/SeedBag_1H_01/SM_SeedBag_1H_01_Drop.SM_SeedBag_1H_01_Drop",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 4.4975953,
+          "Y": -2.875,
+          "Z": 6.4150486
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -6.75,
+          "Y": -5.0,
+          "Z": -17.24519
+        },
+        "Max": {
+          "X": 15.745191,
+          "Y": 5.4150486,
+          "Z": 11.495191
+        },
+        "IsValid": 1
+      },
+      "MaxStackSize": 999,
+      "Category": {
+        "TagName": "ItemFilter.Material.Seed"
+      },
+      "ItemFilterTags": [
+        "Item.Farming.CanBeSummonedByHarvestSpell",
+        "Item.Farming.ShowProgress",
+        "ItemFilter.Material.Seed"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Farming.Seed"
+      },
+      "MaxDrawDistance": 4000.0,
+      "RepairCostRatios": [],
+      "DropQuantityModifierAttribute": {
+        "ObjectName": "Class'WoodcuttingDropAmountAttribute'",
+        "ObjectPath": "/Script/Dominion"
+      },
+      "PersistenceID": "Dqyg8089fY-CKreZQ-2pbg",
+      "InternalName": "farming_treeseed_pine"
+    }
+  }
+]

@@ -1,46 +1,12 @@
 [
   {
-    "Type": "DominionShape_Box",
-    "Name": "DominionShape_Box_0",
-    "Outer": {
-      "ObjectName": "SpellModule_Shape'USD_AxtralProjection:SpellModule_Shape_0'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.21"
-    },
-    "Class": "UScriptClass'DominionShape_Box'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Extents": {
-        "X": 135.0,
-        "Y": 135.0,
-        "Z": 10.0
-      }
-    }
-  },
-  {
-    "Type": "DominionShape_Box",
-    "Name": "DominionShape_Box_1",
-    "Outer": {
-      "ObjectName": "SpellModule_Shape'USD_AxtralProjection:SpellModule_Shape_0'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.21"
-    },
-    "Class": "UScriptClass'DominionShape_Box'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Extents": {
-        "X": 200.0,
-        "Y": 200.0,
-        "Z": 10.0
-      }
-    }
-  },
-  {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Cast",
@@ -56,16 +22,16 @@
     }
   },
   {
-    "Type": "SpellModule_Collision",
+    "Type": "AbilityModule_Collision",
     "Name": "SpellModule_Collision_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Collision'",
+    "Class": "UScriptClass'AbilityModule_Collision'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CollisionType": "ESpellCollisionType::Channel",
+      "CollisionType": "EAbilityCollisionType::Channel",
       "Profile": {
         "Name": "BlockAllDynamic"
       },
@@ -94,7 +60,7 @@
       "ModuleName": "CollisionAxeUpgraded_2",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "RequiredPerk": {
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -103,16 +69,16 @@
     }
   },
   {
-    "Type": "SpellModule_Collision",
+    "Type": "AbilityModule_Collision",
     "Name": "SpellModule_Collision_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Collision'",
+    "Class": "UScriptClass'AbilityModule_Collision'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CollisionType": "ESpellCollisionType::Channel",
+      "CollisionType": "EAbilityCollisionType::Channel",
       "Profile": {
         "Name": "BlockAllDynamic"
       },
@@ -141,21 +107,21 @@
       "ModuleName": "Collision",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_Collision",
+    "Type": "AbilityModule_Collision",
     "Name": "SpellModule_Collision_2",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Collision'",
+    "Class": "UScriptClass'AbilityModule_Collision'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CollisionType": "ESpellCollisionType::Channel",
+      "CollisionType": "EAbilityCollisionType::Channel",
       "Profile": {
         "Name": "BlockAllDynamic"
       },
@@ -184,7 +150,7 @@
       "ModuleName": "CollisionAxeUpgraded_1",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "RequiredPerk": {
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -193,13 +159,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -232,13 +198,13 @@
     }
   },
   {
-    "Type": "SpellModule_DamageByEquipment",
+    "Type": "AbilityModule_DamageByEquipment",
     "Name": "SpellModule_DamageByEquipment_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_DamageByEquipment'",
+    "Class": "UScriptClass'AbilityModule_DamageByEquipment'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "EquipmentCategory": {
@@ -266,13 +232,13 @@
     }
   },
   {
-    "Type": "SpellModule_DamageByEquipment",
+    "Type": "AbilityModule_DamageByEquipment",
     "Name": "SpellModule_DamageByEquipment_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_DamageByEquipment'",
+    "Class": "UScriptClass'AbilityModule_DamageByEquipment'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "EquipmentCategory": {
@@ -296,13 +262,13 @@
     }
   },
   {
-    "Type": "SpellModule_DamageByEquipment",
+    "Type": "AbilityModule_DamageByEquipment",
     "Name": "SpellModule_DamageByEquipment_2",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_DamageByEquipment'",
+    "Class": "UScriptClass'AbilityModule_DamageByEquipment'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "EquipmentCategory": {
@@ -330,16 +296,16 @@
     }
   },
   {
-    "Type": "SpellModule_DestroyActor",
+    "Type": "AbilityModule_DestroyActor",
     "Name": "SpellModule_DestroyActor_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_DestroyActor'",
+    "Class": "UScriptClass'AbilityModule_DestroyActor'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "bStartExpiringSpellWhenTriggered": false,
+      "bStartEndingAbilityWhenTriggered": false,
       "SpawnActorModule": {
         "ModuleName": "SpawnActor"
       },
@@ -356,16 +322,16 @@
     }
   },
   {
-    "Type": "SpellModule_DestroyActor",
+    "Type": "AbilityModule_DestroyActor",
     "Name": "SpellModule_DestroyActor_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_DestroyActor'",
+    "Class": "UScriptClass'AbilityModule_DestroyActor'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "bStartExpiringSpellWhenTriggered": false,
+      "bStartEndingAbilityWhenTriggered": false,
       "SpawnActorModule": {
         "ModuleName": "SpawnAxeUpgraded_1"
       },
@@ -386,16 +352,16 @@
     }
   },
   {
-    "Type": "SpellModule_DestroyActor",
+    "Type": "AbilityModule_DestroyActor",
     "Name": "SpellModule_DestroyActor_2",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_DestroyActor'",
+    "Class": "UScriptClass'AbilityModule_DestroyActor'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "bStartExpiringSpellWhenTriggered": false,
+      "bStartEndingAbilityWhenTriggered": false,
       "SpawnActorModule": {
         "ModuleName": "SpawnAxeUpgraded_2"
       },
@@ -416,13 +382,13 @@
     }
   },
   {
-    "Type": "SpellModule_ExpireAfterDistance",
+    "Type": "AbilityModule_ExpireAfterDistance",
     "Name": "SpellModule_ExpireAfterDistance_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_ExpireAfterDistance'",
+    "Class": "UScriptClass'AbilityModule_ExpireAfterDistance'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Distance": 2000.0,
@@ -446,13 +412,13 @@
     }
   },
   {
-    "Type": "SpellModule_ExpireAfterDistance",
+    "Type": "AbilityModule_ExpireAfterDistance",
     "Name": "SpellModule_ExpireAfterDistance_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_ExpireAfterDistance'",
+    "Class": "UScriptClass'AbilityModule_ExpireAfterDistance'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Distance": 2000.0,
@@ -476,13 +442,13 @@
     }
   },
   {
-    "Type": "SpellModule_ExpireAfterDistance",
+    "Type": "AbilityModule_ExpireAfterDistance",
     "Name": "SpellModule_ExpireAfterDistance_2",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_ExpireAfterDistance'",
+    "Class": "UScriptClass'AbilityModule_ExpireAfterDistance'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Distance": 2000.0,
@@ -506,34 +472,34 @@
     }
   },
   {
-    "Type": "SpellModule_ExpireAfterDuration",
+    "Type": "AbilityModule_ExpireAfterDuration",
     "Name": "SpellModule_ExpireAfterDuration_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_ExpireAfterDuration'",
+    "Class": "UScriptClass'AbilityModule_ExpireAfterDuration'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Duration": 6.0,
       "ModuleName": "ExpireAfterDuration",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_Movement",
+    "Type": "AbilityModule_Movement",
     "Name": "SpellModule_Movement_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Movement'",
+    "Class": "UScriptClass'AbilityModule_Movement'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "bShouldUseSpellTargetDirection": true,
+      "bShouldUseAbilityTargetDirection": true,
       "Speed": 1000.0,
       "PitchRelativeSpace": "ERelativeSpace::TracedPlayerCameraForward",
       "TraceProfile": {
@@ -545,7 +511,7 @@
       "ModuleName": "MovementAxeUpgraded_1",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "RequiredPerk": {
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -554,16 +520,16 @@
     }
   },
   {
-    "Type": "SpellModule_Movement",
+    "Type": "AbilityModule_Movement",
     "Name": "SpellModule_Movement_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Movement'",
+    "Class": "UScriptClass'AbilityModule_Movement'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "bShouldUseSpellTargetDirection": true,
+      "bShouldUseAbilityTargetDirection": true,
       "Speed": 1000.0,
       "PitchRelativeSpace": "ERelativeSpace::TracedPlayerCameraForward",
       "TraceProfile": {
@@ -575,21 +541,21 @@
       "ModuleName": "Movement",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_Movement",
+    "Type": "AbilityModule_Movement",
     "Name": "SpellModule_Movement_2",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Movement'",
+    "Class": "UScriptClass'AbilityModule_Movement'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "bShouldUseSpellTargetDirection": true,
+      "bShouldUseAbilityTargetDirection": true,
       "Speed": 1000.0,
       "PitchRelativeSpace": "ERelativeSpace::TracedPlayerCameraForward",
       "TraceProfile": {
@@ -601,7 +567,7 @@
       "ModuleName": "MovementAxeUpgraded_2",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "RequiredPerk": {
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -610,19 +576,20 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Sorcery_Spellcast_AxtralProjection'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_AxtralProjection.0"
       },
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "SkillPerkRequiredForAlternativeMontage": {
         "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
         "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -635,18 +602,18 @@
     }
   },
   {
-    "Type": "SpellModule_Shape",
+    "Type": "AbilityModule_Shape",
     "Name": "SpellModule_Shape_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Shape'",
+    "Class": "UScriptClass'AbilityModule_Shape'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Shape": {
         "ObjectName": "DominionShape_Box'USD_AxtralProjection:SpellModule_Shape_0.DominionShape_Box_0'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.0"
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.32"
       },
       "PerkForUpgradedShape": {
         "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
@@ -654,23 +621,23 @@
       },
       "UpgradedShape": {
         "ObjectName": "DominionShape_Box'USD_AxtralProjection:SpellModule_Shape_0.DominionShape_Box_1'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.1"
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.33"
       },
       "ModuleName": "Shape",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_SpawnActor",
+    "Type": "AbilityModule_SpawnActor",
     "Name": "SpellModule_SpawnActor_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnActor'",
+    "Class": "UScriptClass'AbilityModule_SpawnActor'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ActorClass": {
@@ -678,22 +645,22 @@
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_Spell_AxtralProjection.0"
       },
       "SpawnMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
-      "bUseSpellTargetTransform": true,
+      "bUseAbilityTargetTransform": true,
       "ModuleName": "SpawnActor",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_SpawnActor",
+    "Type": "AbilityModule_SpawnActor",
     "Name": "SpellModule_SpawnActor_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnActor'",
+    "Class": "UScriptClass'AbilityModule_SpawnActor'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ActorClass": {
@@ -701,14 +668,14 @@
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_Spell_AxtralProjection.0"
       },
       "SpawnMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
-      "bUseSpellTargetTransform": true,
+      "bUseAbilityTargetTransform": true,
       "OptionalTransformModule": {
         "ModuleName": "TransformAxeUpgraded_1"
       },
       "ModuleName": "SpawnAxeUpgraded_1",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "RequiredPerk": {
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -717,13 +684,13 @@
     }
   },
   {
-    "Type": "SpellModule_SpawnActor",
+    "Type": "AbilityModule_SpawnActor",
     "Name": "SpellModule_SpawnActor_2",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnActor'",
+    "Class": "UScriptClass'AbilityModule_SpawnActor'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ActorClass": {
@@ -731,14 +698,14 @@
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_Spell_AxtralProjection.0"
       },
       "SpawnMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
-      "bUseSpellTargetTransform": true,
+      "bUseAbilityTargetTransform": true,
       "OptionalTransformModule": {
         "ModuleName": "TransformAxeUpgraded_2"
       },
       "ModuleName": "SpawnAxeUpgraded_2",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "RequiredPerk": {
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -747,16 +714,16 @@
     }
   },
   {
-    "Type": "SpellModule_SpawnVFX",
+    "Type": "AbilityModule_SpawnVFX",
     "Name": "SpellModule_SpawnVFX_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnVFX'",
+    "Class": "UScriptClass'AbilityModule_SpawnVFX'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "SpellVFXActorClass": {
+      "ModularAbilityVFXActorClass": {
         "ObjectName": "BlueprintGeneratedClass'BP_SpectralAxe_Collision_VFX_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_SpectralAxe_Collision_VFX.0"
       },
@@ -777,16 +744,16 @@
     }
   },
   {
-    "Type": "SpellModule_SpawnVFX",
+    "Type": "AbilityModule_SpawnVFX",
     "Name": "SpellModule_SpawnVFX_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnVFX'",
+    "Class": "UScriptClass'AbilityModule_SpawnVFX'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "SpellVFXActorClass": {
+      "ModularAbilityVFXActorClass": {
         "ObjectName": "BlueprintGeneratedClass'BP_AxtralProjection_Projectile_Trail_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_AxtralProjection_Projectile_Trail.0"
       },
@@ -799,21 +766,21 @@
       "ModuleName": "SpawnVFX_1",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_SpawnVFX",
+    "Type": "AbilityModule_SpawnVFX",
     "Name": "SpellModule_SpawnVFX_2",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnVFX'",
+    "Class": "UScriptClass'AbilityModule_SpawnVFX'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "SpellVFXActorClass": {
+      "ModularAbilityVFXActorClass": {
         "ObjectName": "BlueprintGeneratedClass'BP_SpectralAxe_Collision_VFX_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_SpectralAxe_Collision_VFX.0"
       },
@@ -830,16 +797,16 @@
     }
   },
   {
-    "Type": "SpellModule_SpawnVFX",
+    "Type": "AbilityModule_SpawnVFX",
     "Name": "SpellModule_SpawnVFX_3",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnVFX'",
+    "Class": "UScriptClass'AbilityModule_SpawnVFX'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "SpellVFXActorClass": {
+      "ModularAbilityVFXActorClass": {
         "ObjectName": "BlueprintGeneratedClass'BP_SpectralAxe_Collision_VFX_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_SpectralAxe_Collision_VFX.0"
       },
@@ -860,16 +827,16 @@
     }
   },
   {
-    "Type": "SpellModule_SpawnVFX",
+    "Type": "AbilityModule_SpawnVFX",
     "Name": "SpellModule_SpawnVFX_4",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnVFX'",
+    "Class": "UScriptClass'AbilityModule_SpawnVFX'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "SpellVFXActorClass": {
+      "ModularAbilityVFXActorClass": {
         "ObjectName": "BlueprintGeneratedClass'BP_AxtralProjection_Projectile_Trail_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_AxtralProjection_Projectile_Trail.0"
       },
@@ -882,7 +849,7 @@
       "ModuleName": "SpawnVFXTrailAxeUpgraded_2",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "RequiredPerk": {
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -891,16 +858,16 @@
     }
   },
   {
-    "Type": "SpellModule_SpawnVFX",
+    "Type": "AbilityModule_SpawnVFX",
     "Name": "SpellModule_SpawnVFX_5",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_SpawnVFX'",
+    "Class": "UScriptClass'AbilityModule_SpawnVFX'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "SpellVFXActorClass": {
+      "ModularAbilityVFXActorClass": {
         "ObjectName": "BlueprintGeneratedClass'BP_AxtralProjection_Projectile_Trail_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/BP_AxtralProjection_Projectile_Trail.0"
       },
@@ -913,7 +880,7 @@
       "ModuleName": "SpawnVFXTrailAxeUpgraded_1",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "RequiredPerk": {
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
@@ -922,13 +889,13 @@
     }
   },
   {
-    "Type": "SpellModule_TrackDamageForAchievement",
+    "Type": "AbilityModule_TrackDamageForAchievement",
     "Name": "SpellModule_TrackDamageForAchievement_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_TrackDamageForAchievement'",
+    "Class": "UScriptClass'AbilityModule_TrackDamageForAchievement'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "AchievementName": "WoodcuttingVeteran",
@@ -943,13 +910,13 @@
     }
   },
   {
-    "Type": "SpellModule_Transform",
+    "Type": "AbilityModule_Transform",
     "Name": "SpellModule_Transform_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Transform'",
+    "Class": "UScriptClass'AbilityModule_Transform'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "PositionOffset": {
@@ -971,13 +938,13 @@
     }
   },
   {
-    "Type": "SpellModule_Transform",
+    "Type": "AbilityModule_Transform",
     "Name": "SpellModule_Transform_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AxtralProjection'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.34"
     },
-    "Class": "UScriptClass'SpellModule_Transform'",
+    "Class": "UScriptClass'AbilityModule_Transform'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "PositionOffset": {
@@ -995,6 +962,40 @@
           "ObjectName": "SkillPerkData'PerkV2_Woodcutting_AxtralProjectionUpgrade'",
           "ObjectPath": "/Game/Gameplay/Character/Player/PerksV2/Woodcutting/PerkV2_Woodcutting_AxtralProjectionUpgrade"
         }
+      }
+    }
+  },
+  {
+    "Type": "DominionShape_Box",
+    "Name": "DominionShape_Box_0",
+    "Outer": {
+      "ObjectName": "AbilityModule_Shape'USD_AxtralProjection:SpellModule_Shape_0'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.19"
+    },
+    "Class": "UScriptClass'DominionShape_Box'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Extents": {
+        "X": 135.0,
+        "Y": 135.0,
+        "Z": 10.0
+      }
+    }
+  },
+  {
+    "Type": "DominionShape_Box",
+    "Name": "DominionShape_Box_1",
+    "Outer": {
+      "ObjectName": "AbilityModule_Shape'USD_AxtralProjection:SpellModule_Shape_0'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.19"
+    },
+    "Class": "UScriptClass'DominionShape_Box'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Extents": {
+        "X": 200.0,
+        "Y": 200.0,
+        "Z": 10.0
       }
     }
   },
@@ -1028,7 +1029,7 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Woodcutting.T_Icon_Tag_Skill_Woodcutting",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
+      "PlacementAnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "CastType": "EUtilitySpellCastType::Aimed",
       "SpellPlacementMontage": {
         "ObjectName": "AnimMontage'AM_PlayerM_AxtralProjection_SpellCastMode_Targeting'",
@@ -1063,7 +1064,7 @@
         "ObjectName": "ForceFeedbackEffect'SpellPadColourPink'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpellPadColourFeedback/SpellPadColourPink.1"
       },
-      "SpecialRequirementsStrategy": {
+      "ActivationRequirementsStrategy": {
         "ObjectName": "BlueprintGeneratedClass'BP_USSRS_RequiresLoggingAxe_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpecialRequirementsStrategies/BP_USSRS_RequiresLoggingAxe.0"
       },
@@ -1071,194 +1072,194 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_AxtralProjection:SpellModule_PlayMontage_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.20"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Cast'USD_AxtralProjection:SpellModule_Cast_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.2"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnActor'USD_AxtralProjection:SpellModule_SpawnActor_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.22"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Collision'USD_AxtralProjection:SpellModule_Collision_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.4"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Shape'USD_AxtralProjection:SpellModule_Shape_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.21"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Movement'USD_AxtralProjection:SpellModule_Movement_1'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_AxtralProjection:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.18"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_ExpireAfterDistance'USD_AxtralProjection:SpellModule_ExpireAfterDistance_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.13"
+              "ObjectName": "AbilityModule_Activate'USD_AxtralProjection:SpellModule_Cast_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_DamageByEquipment'USD_AxtralProjection:SpellModule_DamageByEquipment_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.8"
+              "ObjectName": "AbilityModule_SpawnActor'USD_AxtralProjection:SpellModule_SpawnActor_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.20"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_2'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.27"
+              "ObjectName": "AbilityModule_Collision'USD_AxtralProjection:SpellModule_Collision_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.2"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_DestroyActor'USD_AxtralProjection:SpellModule_DestroyActor_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.10"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_AxtralProjection:SpellModule_CostItems_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.6"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.26"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_TrackDamageForAchievement'USD_AxtralProjection:SpellModule_TrackDamageForAchievement_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.31"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnActor'USD_AxtralProjection:SpellModule_SpawnActor_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.23"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnActor'USD_AxtralProjection:SpellModule_SpawnActor_2'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.24"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Movement'USD_AxtralProjection:SpellModule_Movement_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.17"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Movement'USD_AxtralProjection:SpellModule_Movement_2'",
+              "ObjectName": "AbilityModule_Shape'USD_AxtralProjection:SpellModule_Shape_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.19"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_DestroyActor'USD_AxtralProjection:SpellModule_DestroyActor_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.11"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_DestroyActor'USD_AxtralProjection:SpellModule_DestroyActor_2'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.12"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Collision'USD_AxtralProjection:SpellModule_Collision_2'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.5"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Collision'USD_AxtralProjection:SpellModule_Collision_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.3"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_3'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.28"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.25"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_5'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.30"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_4'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.29"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_DamageByEquipment'USD_AxtralProjection:SpellModule_DamageByEquipment_2'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.9"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_DamageByEquipment'USD_AxtralProjection:SpellModule_DamageByEquipment_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.7"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Transform'USD_AxtralProjection:SpellModule_Transform_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.32"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Transform'USD_AxtralProjection:SpellModule_Transform_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.33"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_ExpireAfterDuration'USD_AxtralProjection:SpellModule_ExpireAfterDuration_0'",
+              "ObjectName": "AbilityModule_Movement'USD_AxtralProjection:SpellModule_Movement_1'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.16"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_ExpireAfterDistance'USD_AxtralProjection:SpellModule_ExpireAfterDistance_2'",
+              "ObjectName": "AbilityModule_ExpireAfterDistance'USD_AxtralProjection:SpellModule_ExpireAfterDistance_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.11"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_DamageByEquipment'USD_AxtralProjection:SpellModule_DamageByEquipment_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.6"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_2'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.25"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_DestroyActor'USD_AxtralProjection:SpellModule_DestroyActor_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.8"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_CostItems'USD_AxtralProjection:SpellModule_CostItems_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.4"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.24"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_TrackDamageForAchievement'USD_AxtralProjection:SpellModule_TrackDamageForAchievement_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.29"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnActor'USD_AxtralProjection:SpellModule_SpawnActor_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.21"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnActor'USD_AxtralProjection:SpellModule_SpawnActor_2'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.22"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Movement'USD_AxtralProjection:SpellModule_Movement_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.15"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_ExpireAfterDistance'USD_AxtralProjection:SpellModule_ExpireAfterDistance_1'",
+              "ObjectName": "AbilityModule_Movement'USD_AxtralProjection:SpellModule_Movement_2'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.17"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_DestroyActor'USD_AxtralProjection:SpellModule_DestroyActor_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.9"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_DestroyActor'USD_AxtralProjection:SpellModule_DestroyActor_2'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.10"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Collision'USD_AxtralProjection:SpellModule_Collision_2'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.3"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Collision'USD_AxtralProjection:SpellModule_Collision_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.1"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_3'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.26"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.23"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_5'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.28"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnVFX'USD_AxtralProjection:SpellModule_SpawnVFX_4'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.27"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_DamageByEquipment'USD_AxtralProjection:SpellModule_DamageByEquipment_2'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.7"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_DamageByEquipment'USD_AxtralProjection:SpellModule_DamageByEquipment_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.5"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Transform'USD_AxtralProjection:SpellModule_Transform_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.30"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Transform'USD_AxtralProjection:SpellModule_Transform_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.31"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_ExpireAfterDuration'USD_AxtralProjection:SpellModule_ExpireAfterDuration_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.14"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_ExpireAfterDistance'USD_AxtralProjection:SpellModule_ExpireAfterDistance_2'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.13"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_ExpireAfterDistance'USD_AxtralProjection:SpellModule_ExpireAfterDistance_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AxtralProjection/USD_AxtralProjection.12"
             }
           }
         ]

@@ -30,6 +30,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Anima_Wild/SM_Anima_Wild_01.SM_Anima_Wild_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.10425186,
+          "Y": 1.7892799,
+          "Z": 22.120337
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -19.620916,
+          "Y": -21.0508,
+          "Z": -21.120337
+        },
+        "Max": {
+          "X": 19.412413,
+          "Y": 17.47224,
+          "Z": 21.22122
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

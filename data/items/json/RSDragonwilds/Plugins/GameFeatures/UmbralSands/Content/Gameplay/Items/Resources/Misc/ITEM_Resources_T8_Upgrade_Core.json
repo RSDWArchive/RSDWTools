@@ -11,9 +11,9 @@
       },
       "Name": {
         "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
-        "Key": "AscensionCore",
-        "SourceString": "Ascension Core",
-        "LocalizedString": "Ascension Core"
+        "Key": "AscensionCore8",
+        "SourceString": "Ascension Core 8",
+        "LocalizedString": "Ascension Core 8"
       },
       "FlavourText": {
         "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
@@ -28,6 +28,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Upgrade_Core_01/SM_Upgrade_Core_01.SM_Upgrade_Core_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 1.9073486E-06,
+          "Z": 2.0534906
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.383425,
+          "Y": -17.383427,
+          "Z": -1.0534916
+        },
+        "Max": {
+          "X": 17.383425,
+          "Y": 17.383423,
+          "Z": 33.713356
+        },
+        "IsValid": 1
       },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,

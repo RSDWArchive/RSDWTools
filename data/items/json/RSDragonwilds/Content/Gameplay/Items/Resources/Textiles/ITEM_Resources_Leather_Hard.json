@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Leather/SM_Hard_Leather_01.SM_Hard_Leather_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.1861763,
+          "Y": 1.0245228,
+          "Z": 7.5084443
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -29.03775,
+          "Y": -36.6791,
+          "Z": 0.09249729
+        },
+        "Max": {
+          "X": 31.410103,
+          "Y": 38.72814,
+          "Z": 6.508445
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
@@ -37,7 +66,8 @@
         "TagName": "ItemFilter.Material.ProcessedMaterial"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.ProcessedMaterial"
+        "ItemFilter.Material.ProcessedMaterial",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Leather"

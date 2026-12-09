@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Anima_Infused_Bark/SM_Anima_Infused_Bark_01.SM_Anima_Infused_Bark_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 5.387543,
+          "Y": -2.8408046,
+          "Z": 0.9237061
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -31.689636,
+          "Y": -14.999639,
+          "Z": 0.076293856
+        },
+        "Max": {
+          "X": 20.914549,
+          "Y": 20.681248,
+          "Z": 28.101002
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

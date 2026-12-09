@@ -33,6 +33,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Challenge_Horn/SM_ChallengeHorn.SM_ChallengeHorn",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.32716465,
+          "Y": -6.7785006,
+          "Z": 45.027664
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -32.672836,
+          "Y": -26.2215,
+          "Z": -44.027664
+        },
+        "Max": {
+          "X": 33.327164,
+          "Y": 39.7785,
+          "Z": 86.41835
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

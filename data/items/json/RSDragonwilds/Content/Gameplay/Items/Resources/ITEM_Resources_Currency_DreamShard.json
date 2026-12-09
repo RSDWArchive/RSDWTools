@@ -29,6 +29,35 @@
         "AssetPathName": "/DowdunReach/Art/Item/Resources/Infernal_Fragments/SM_Infernal_Fragments_01.SM_Infernal_Fragments_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.046029568,
+          "Y": 0.059259415,
+          "Z": 6.8895593
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -16.277279,
+          "Y": -24.95376,
+          "Z": -1.8608346
+        },
+        "Max": {
+          "X": 16.185219,
+          "Y": 25.072279,
+          "Z": 5.8895593
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 9999,

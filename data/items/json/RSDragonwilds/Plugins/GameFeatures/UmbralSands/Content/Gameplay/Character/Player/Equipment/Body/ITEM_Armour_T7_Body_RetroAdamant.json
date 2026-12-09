@@ -1,0 +1,93 @@
+[
+  {
+    "Type": "WearableEquipmentData",
+    "Name": "ITEM_Armour_T7_Body_RetroAdamant",
+    "Class": "UScriptClass'WearableEquipmentData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "MaleMeshData": {
+        "ObjectName": "WearableEquipmentMeshData'ITEM_Armour_Body_RetroAdamant_MeshData_Male'",
+        "ObjectPath": "/UmbralSands/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_Body_RetroAdamant_MeshData_Male"
+      },
+      "FemaleMeshData": {
+        "ObjectName": "WearableEquipmentMeshData'ITEM_Armour_Body_RetroAdamant_MeshData_Female'",
+        "ObjectPath": "/UmbralSands/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_Body_RetroAdamant_MeshData_Female"
+      },
+      "WearableEquipmentDataTableRowHandle": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_WearableEquipment'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_WearableEquipment.0"
+        },
+        "RowName": "T07_Armour_Body_Heavy"
+      },
+      "ArmorWeight": "EArmorWeight::Heavy",
+      "Slot": "ELoadoutSlotStrategy::Body",
+      "EntitlementRequiredToEquip": {
+        "ObjectName": "EntitlementData'ED_DeluxeEdition2'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Entitlements/ED_DeluxeEdition2.0"
+      },
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "RetroAdamantPlatebody",
+        "SourceString": "Retro Adamant Platebody",
+        "LocalizedString": "Retro Adamant Platebody"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "AdamantPlateBody",
+        "SourceString": "A sturdy set of adamant chest armour, forged for the strongest of warriors.",
+        "LocalizedString": "A sturdy set of adamant chest armour, forged for the strongest of warriors."
+      },
+      "Icon": {
+        "AssetPathName": "/Game/Art/UI/Icons/Luminance/Icons/T_Icon_Osrs_Adamant_Body.T_Icon_Osrs_Adamant_Body",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Napsack/SM_Human_Napsack_01.SM_Human_Napsack_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.07684803,
+          "Y": -1.000639,
+          "Z": 1.6672428
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.52168,
+          "Y": -14.434641,
+          "Z": -0.66724235
+        },
+        "Max": {
+          "X": 11.367984,
+          "Y": 16.435919,
+          "Z": 36.412514
+        },
+        "IsValid": 1
+      },
+      "PowerLevel": 7,
+      "Weight": 16.0,
+      "Category": {
+        "TagName": "ItemFilter.Type.Equipment.Armour.Heavy"
+      },
+      "ItemFilterTags": [
+        "ItemFilter.Type.Equipment.Armour.Heavy"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Metal.Armour"
+      },
+      "BaseDurability": 1500,
+      "OnBreakSound": {
+        "ObjectName": "DominionMetaSoundSource'MSS_UI_Nt_Pl_WeaponBreak'",
+        "ObjectPath": "RSDragonwilds/Content/Audio/MetasoundSources/UI/Notifies/GameplayNotifies/MSS_UI_Nt_Pl_WeaponBreak.0"
+      },
+      "PersistenceID": "7d1DGkTu6jllpI6_bPpB8g",
+      "InternalName": "armour_body_retroadamant"
+    }
+  }
+]

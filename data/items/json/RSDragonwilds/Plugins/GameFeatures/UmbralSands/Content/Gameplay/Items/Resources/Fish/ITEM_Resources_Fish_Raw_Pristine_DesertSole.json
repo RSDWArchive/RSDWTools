@@ -29,10 +29,39 @@
         "AssetPathName": "/UmbralSands/Art/Skeleton/NPC/Aquatic/Fish_DesertSole_01/SM_Fish_DesertSole_01.SM_Fish_DesertSole_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 2.255849,
+          "Y": -25.601044,
+          "Z": 7.035226
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": 0.0,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -6.035226,
+          "Y": -53.050137,
+          "Z": -8.46468
+        },
+        "Max": {
+          "X": 6.035226,
+          "Y": 1.848047,
+          "Z": 12.9763775
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
-      "PowerLevel": 7,
+      "PowerLevel": 4,
       "Weight": 5.0,
       "Category": {
         "TagName": "ItemFilter.Material.PristineFish"

@@ -6,20 +6,7 @@
     "cooldown": 5.0,
     "spell_icon": "T_Skill_Construction_Access_Personal_Chest.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Construction.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Law",
-        "count": 20,
-        "display_name": "Law Rune",
-        "icon": "T_Icon_Rune_Law.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 15,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_accesspersonalchest"
   },
   {
@@ -29,20 +16,7 @@
     "cooldown": 45.0,
     "spell_icon": "T_Skill_Woodcutting_Axtral_Projection.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Woodcutting.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 10,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_axtralprojection"
   },
   {
@@ -52,20 +26,7 @@
     "cooldown": 3.0,
     "spell_icon": "T_Skill_Cooking_Spell_BonesToPeaches.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Cooking.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 10,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 5,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_bonestopeaches"
   },
   {
@@ -85,14 +46,7 @@
     "cooldown": 120.0,
     "spell_icon": "T_Skill_Magic_Spell_Confuse.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Magic.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 25,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_confuse"
   },
   {
@@ -102,20 +56,7 @@
     "cooldown": 300.0,
     "spell_icon": "T_Skill_Ranged_Spell_SpectralArrows.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Ranged.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 15,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 5,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_corruptionarrows"
   },
   {
@@ -125,20 +66,7 @@
     "cooldown": null,
     "spell_icon": "T_Skill_Runecrafting_Spell_DetectAnimaVent.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Runecrafting.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 5,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_detectanimavents"
   },
   {
@@ -148,14 +76,7 @@
     "cooldown": 30.0,
     "spell_icon": "T_Skill_Mining_Detect_Ore.png",
     "spell_tag_icon": "",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Fire",
-        "count": 5,
-        "display_name": "Fire Rune",
-        "icon": "T_Icon_Rune_Fire.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_detectore_alt"
   },
   {
@@ -165,20 +86,7 @@
     "cooldown": null,
     "spell_icon": "T_Skill_Mining_Detect_Ore.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Mining.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 5,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_detectore"
   },
   {
@@ -188,20 +96,7 @@
     "cooldown": 1800.0,
     "spell_icon": "T_Skill_Mining_Spell_DivineRock.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Mining.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 100,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 100,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_divinerock"
   },
   {
@@ -217,93 +112,41 @@
   {
     "persistence_id": "fbCzak5hRwXSmGyhG4N0eg",
     "display_name": "Enchant Weapon: Air",
-    "requirements": "A held melee weapon ",
+    "requirements": "A held melee weapon",
     "cooldown": 300.0,
     "spell_icon": "T_Skill_Attack_Spell_Enchantweapon_Air.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Attack.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 15,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_enchantweapon_air"
   },
   {
     "persistence_id": "9K9d1kMeBPZvWeCGQ8sxFQ",
     "display_name": "Enchant Weapon: Earth",
-    "requirements": "A held melee weapon ",
+    "requirements": "A held melee weapon",
     "cooldown": 300.0,
     "spell_icon": "T_Skill_Attack_Spell_Enchantweapon_Earth.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Attack.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 15,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_enchantweapon_earth"
   },
   {
     "persistence_id": "2Cqf50lVo8GHBZ2CsgCtlQ",
     "display_name": "Enchant Weapon: Fire",
-    "requirements": "A held melee weapon ",
+    "requirements": "A held melee weapon",
     "cooldown": 300.0,
     "spell_icon": "T_Skill_Attack_Spell_Enchantweapon_Fire.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Attack.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Fire",
-        "count": 15,
-        "display_name": "Fire Rune",
-        "icon": "T_Icon_Rune_Fire.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_enchantweapon_fire"
   },
   {
     "persistence_id": "JtSIn0ix3zvWZlOaFgpvDw",
     "display_name": "Enchant Weapon: Water",
-    "requirements": "A held melee weapon ",
+    "requirements": "A held melee weapon",
     "cooldown": 300.0,
     "spell_icon": "T_Skill_Attack_Spell_Enchantweapon_Water.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Attack.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Water",
-        "count": 15,
-        "display_name": "Water Rune",
-        "icon": "T_Icon_Rune_Water.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_enchantweapon_water"
   },
   {
@@ -313,20 +156,7 @@
     "cooldown": 75.0,
     "spell_icon": "T_Skill_Magic_Spell_Enfeeble.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Magic.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 20,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Water",
-        "count": 20,
-        "display_name": "Water Rune",
-        "icon": "T_Icon_Rune_Water.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_enfeeble"
   },
   {
@@ -336,14 +166,7 @@
     "cooldown": 3.0,
     "spell_icon": "T_Skill_Construction_Eye_Of_Oculus.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Construction.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 3,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_eyeofoculus"
   },
   {
@@ -353,20 +176,7 @@
     "cooldown": 45.0,
     "spell_icon": "T_Skill_Farming_Humidity.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Farming.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Water",
-        "count": 15,
-        "display_name": "Water Rune",
-        "icon": "T_Icon_Rune_Water.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 10,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_humidify"
   },
   {
@@ -376,20 +186,7 @@
     "cooldown": 5.0,
     "spell_icon": "T_Skill_Farming_Uproot.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Farming.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 10,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 10,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_harvest"
   },
   {
@@ -399,20 +196,7 @@
     "cooldown": null,
     "spell_icon": "T_Skill_Artisan_Ferocious_Furnace.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Artisan.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Fire",
-        "count": 15,
-        "display_name": "Fire Rune",
-        "icon": "T_Icon_Rune_Fire.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 5,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_ferociousfurnace"
   },
   {
@@ -422,14 +206,7 @@
     "cooldown": 3.0,
     "spell_icon": "T_Skill_Artisan_Fire_Spirit.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Runecrafting.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Fire",
-        "count": 10,
-        "display_name": "Fire Rune",
-        "icon": "T_Icon_Rune_Fire.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_firespirit"
   },
   {
@@ -439,14 +216,7 @@
     "cooldown": 900.0,
     "spell_icon": "T_Skill_Runecrafting_Spell_HomeTeleport.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Runecrafting.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Law",
-        "count": 15,
-        "display_name": "Law Rune",
-        "icon": "T_Icon_Rune_Law.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_hometeleport"
   },
   {
@@ -456,14 +226,7 @@
     "cooldown": 210.0,
     "spell_icon": "T_Skill_Cooking_Spell_InternalAlchemy.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Cooking.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 10,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_internalalchemy"
   },
   {
@@ -473,31 +236,8 @@
     "cooldown": 60.0,
     "spell_icon": "T_Skill_Artisan_Magical_Mending.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Artisan.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 10,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 20,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      }
-    ],
-    "internal_name": "spell_magicalmending"
-  },
-  {
-    "persistence_id": "hEHOdkiaq6a7BlePtC1iPQ",
-    "display_name": "Magic Focus",
-    "requirements": "",
-    "cooldown": 0.0,
-    "spell_icon": "T_Skill_Placeholder_Active_Spells.png",
-    "spell_tag_icon": "",
     "costs": [],
-    "internal_name": "spell_magicfocus"
+    "internal_name": "spell_magicalmending"
   },
   {
     "persistence_id": "Pi5kU0qnNabvHWOLZ74LVQ",
@@ -506,20 +246,7 @@
     "cooldown": 180.0,
     "spell_icon": "T_Skill_Woodcutting_Spell_PileEmUp.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Woodcutting.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 30,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Law",
-        "count": 10,
-        "display_name": "Law Rune",
-        "icon": "T_Icon_Rune_Law.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_pileemup"
   },
   {
@@ -539,20 +266,7 @@
     "cooldown": 60.0,
     "spell_icon": "T_Skill_Mining_Rocksplosian.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Mining.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 30,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Fire",
-        "count": 15,
-        "display_name": "Fire Rune",
-        "icon": "T_Icon_Rune_Fire.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_rocksplosion"
   },
   {
@@ -562,20 +276,7 @@
     "cooldown": 3.0,
     "spell_icon": "T_Skill_Runecrafting_Spell_RuneToRuneEssence.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Runecrafting.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Water",
-        "count": 5,
-        "display_name": "Water Rune",
-        "icon": "T_Icon_Rune_Water.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_runestoruneessence"
   },
   {
@@ -585,14 +286,7 @@
     "cooldown": 3.0,
     "spell_icon": "T_Skill_Placeholder_Active_Spells.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Ranged.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 20,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_shadowveil"
   },
   {
@@ -602,20 +296,7 @@
     "cooldown": 45.0,
     "spell_icon": "T_Skill_Ranged_Spell_Snare.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Ranged.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 15,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 10,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_snaretrap"
   },
   {
@@ -625,20 +306,7 @@
     "cooldown": null,
     "spell_icon": "T_Skill_Artisan_Spell_SpeedUp.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Artisan.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 15,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Water",
-        "count": 5,
-        "display_name": "Water Rune",
-        "icon": "T_Icon_Rune_Water.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_speedupstation"
   },
   {
@@ -648,20 +316,7 @@
     "cooldown": 45.0,
     "spell_icon": "T_Skill_Woodcutting_Splinter.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Woodcutting.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 5,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 10,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_splinter"
   },
   {
@@ -671,20 +326,7 @@
     "cooldown": 15.0,
     "spell_icon": "T_Skill_Construction_Summon_Shelter.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Construction.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 10,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 10,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_summonshelter"
   },
   {
@@ -694,20 +336,7 @@
     "cooldown": 45.0,
     "spell_icon": "T_Skill_Magic_Spell_Surge.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Magic.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Law",
-        "count": 10,
-        "display_name": "Law Rune",
-        "icon": "T_Icon_Rune_Law.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 10,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_surge"
   },
   {
@@ -717,14 +346,7 @@
     "cooldown": 45.0,
     "spell_icon": "T_Skill_Attack_Spell_Tempestshield.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Attack.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 15,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_tempestshield"
   },
   {
@@ -734,20 +356,7 @@
     "cooldown": 300.0,
     "spell_icon": "T_Skill_Artisan_Treequipment.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Artisan.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 10,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 10,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_barktobones"
   },
   {
@@ -757,51 +366,8 @@
     "cooldown": 60.0,
     "spell_icon": "T_Skill_Magic_Spell_Vengence.png",
     "spell_tag_icon": "T_Notification_Skill_Magic.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 20,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 10,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_vengeance"
-  },
-  {
-    "persistence_id": "cg4l50WO4NBxlbKWqlvKRg",
-    "display_name": "Weapon Barbs",
-    "requirements": "",
-    "cooldown": 0.0,
-    "spell_icon": "T_Skill_Placeholder_Active_Spells.png",
-    "spell_tag_icon": "",
-    "costs": [],
-    "internal_name": "spell_weaponbarbs"
-  },
-  {
-    "persistence_id": "wqneg0hPWkksXvuHwmKHDw",
-    "display_name": "Weapon Poison",
-    "requirements": "",
-    "cooldown": 0.0,
-    "spell_icon": "T_Skill_Placeholder_Active_Spells.png",
-    "spell_tag_icon": "",
-    "costs": [],
-    "internal_name": "spell_weaponpoison"
-  },
-  {
-    "persistence_id": "NejB6kiCxneFTLCV74PdyA",
-    "display_name": "Whetstone",
-    "requirements": "",
-    "cooldown": 0.0,
-    "spell_icon": "T_Skill_Placeholder_Active_Spells.png",
-    "spell_tag_icon": "",
-    "costs": [],
-    "internal_name": "spell_whetstone"
   },
   {
     "persistence_id": "dXCEyUWjMTCSI-u8rVpJNg",
@@ -810,45 +376,8 @@
     "cooldown": 3.0,
     "spell_icon": "T_Skill_Runecrafting_Spell_Windstep.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Agility.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 5,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_windstep"
-  },
-  {
-    "persistence_id": "FVQYBUF_XKesgUiJkT5lpQ",
-    "display_name": "USD_GetWaterFromWaterSource",
-    "requirements": "",
-    "cooldown": 0.0,
-    "spell_icon": "T_Skill_Placeholder_Active_Spells.png",
-    "spell_tag_icon": "",
-    "costs": [],
-    "internal_name": "spell_GetWaterFromWaterSource"
-  },
-  {
-    "persistence_id": "LLAqZEOVKisTjX6yO5sDPA",
-    "display_name": "USD_SiphonAnimaCharge",
-    "requirements": "",
-    "cooldown": 0.0,
-    "spell_icon": "T_Skill_Placeholder_Active_Spells.png",
-    "spell_tag_icon": "",
-    "costs": [],
-    "internal_name": "spell_RetrieveAnimaCharge"
-  },
-  {
-    "persistence_id": "XbLZDUaQ2Q3Z-oKlsq4RVw",
-    "display_name": "USD_SiphonRunes",
-    "requirements": "",
-    "cooldown": 0.0,
-    "spell_icon": "T_Skill_Placeholder_Active_Spells.png",
-    "spell_tag_icon": "",
-    "costs": [],
-    "internal_name": "spell_RetrieveAnima"
   },
   {
     "persistence_id": "r7jgSkvRMo9RL0uHQ5Yekg",
@@ -857,20 +386,7 @@
     "cooldown": 45.0,
     "spell_icon": "T_Skill_Agility_Spell_EnchantedSpirit_PhaseDash.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Magic.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 20,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 10,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_phase_dash"
   },
   {
@@ -880,20 +396,7 @@
     "cooldown": 45.0,
     "spell_icon": "T_Skill_Farming_LivingComposter.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Farming.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 20,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 15,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_farming_compost"
   },
   {
@@ -903,20 +406,7 @@
     "cooldown": 1500.0,
     "spell_icon": "T_Skill_Farming_RapidGrowth.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Farming.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Earth",
-        "count": 30,
-        "display_name": "Earth Rune",
-        "icon": "T_Icon_Rune_Earth.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 30,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_farming_rapidgrowth"
   },
   {
@@ -926,20 +416,7 @@
     "cooldown": 75.0,
     "spell_icon": "T_Skill_Agility_Spell_Recall.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Agility.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 30,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Law",
-        "count": 15,
-        "display_name": "Law Rune",
-        "icon": "T_Icon_Rune_Law.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_recall"
   },
   {
@@ -949,20 +426,7 @@
     "cooldown": 300.0,
     "spell_icon": "T_Skill_Fishing_Spell_FishCyclone.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Fishing.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Air",
-        "count": 15,
-        "display_name": "Air Rune",
-        "icon": "T_Icon_Rune_Air.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Nature",
-        "count": 5,
-        "display_name": "Nature Rune",
-        "icon": "T_Icon_Rune_Nature.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_fishcyclone"
   },
   {
@@ -972,20 +436,7 @@
     "cooldown": 300.0,
     "spell_icon": "T_Skill_Fishing_Spell_FishingFrenzy.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Fishing.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Water",
-        "count": 15,
-        "display_name": "Water Rune",
-        "icon": "T_Icon_Rune_Water.png"
-      },
-      {
-        "item_id": "ITEM_Rune_Astral",
-        "count": 5,
-        "display_name": "Astral Rune",
-        "icon": "T_Icon_Rune_Astral.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_fishingfrenzy"
   },
   {
@@ -995,14 +446,17 @@
     "cooldown": 180.0,
     "spell_icon": "T_Skill_Fishing_Spell_InfernalRod.png",
     "spell_tag_icon": "T_Icon_Tag_Skill_Fishing.png",
-    "costs": [
-      {
-        "item_id": "ITEM_Rune_Fire",
-        "count": 50,
-        "display_name": "Fire Rune",
-        "icon": "T_Icon_Rune_Fire.png"
-      }
-    ],
+    "costs": [],
     "internal_name": "spell_infernalrod"
+  },
+  {
+    "persistence_id": "PFjPXEnvzfgriVySWiOAFg",
+    "display_name": "USD_RetrieveGravestone",
+    "requirements": "",
+    "cooldown": 180.0,
+    "spell_icon": "T_Skill_Prayer_RetrieveGravestone.png",
+    "spell_tag_icon": "T_Notification_Skill_Prayer.png",
+    "costs": [],
+    "internal_name": "spell_summongravestone"
   }
 ]

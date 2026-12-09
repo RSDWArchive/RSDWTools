@@ -45,7 +45,7 @@
         }
       ],
       "AudioTag": {
-        "TagName": "Audio.Metal.ChopperLarge"
+        "TagName": "Audio.Metal.Chopper"
       },
       "SkillUsedToCraft": {
         "ObjectName": "SkillData'SKILL_Artisan'",

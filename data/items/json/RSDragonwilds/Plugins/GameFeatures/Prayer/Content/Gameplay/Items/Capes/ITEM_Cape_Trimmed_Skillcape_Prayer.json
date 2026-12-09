@@ -1,0 +1,117 @@
+[
+  {
+    "Type": "WearableEquipmentData",
+    "Name": "ITEM_Cape_Trimmed_Skillcape_Prayer",
+    "Class": "UScriptClass'WearableEquipmentData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "MaleMeshData": {
+        "ObjectName": "WearableEquipmentMeshData'ITEM_Cape_Trimmed_Skillcape_Prayer_MeshData_Male'",
+        "ObjectPath": "/Prayer/Gameplay/Items/Capes/ITEM_Cape_Trimmed_Skillcape_Prayer_MeshData_Male"
+      },
+      "FemaleMeshData": {
+        "ObjectName": "WearableEquipmentMeshData'ITEM_Cape_Trimmed_Skillcape_Prayer_MeshData_Female'",
+        "ObjectPath": "/Prayer/Gameplay/Items/Capes/ITEM_Cape_Trimmed_Skillcape_Prayer_MeshData_Female"
+      },
+      "WearableEquipmentDataTableRowHandle": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_WearableEquipment'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_WearableEquipment.0"
+        },
+        "RowName": "Cape_Adventurers_Black"
+      },
+      "Slot": "ELoadoutSlotStrategy::Cape",
+      "GrantedEffects": [
+        {
+          "ObjectName": "BlueprintGeneratedClass'GE_Skillcape_Prayer_C'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/GameplayEffects/Equipment/SkillCapes/GE_Skillcape_Prayer.0"
+        }
+      ],
+      "SkillPerkRequiredToEquip": {
+        "ObjectName": "SkillPerkData'PerkV2_Prayer_SkillCape'",
+        "ObjectPath": "/Prayer/Gameplay/Character/Player/PerksV2/PerkV2_Prayer_SkillCape"
+      },
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "PrayerCapeTrimmed",
+        "SourceString": "Prayer Cape (Trimmed)",
+        "LocalizedString": "Prayer Cape (Trimmed)"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "PrayerCape",
+        "SourceString": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride.",
+        "LocalizedString": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride."
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Cape_Skill_Prayer_Master.T_Icon_Cape_Skill_Prayer_Master",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Napsack/SM_Human_Napsack_01.SM_Human_Napsack_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.07684803,
+          "Y": -1.000639,
+          "Z": 1.6672428
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.52168,
+          "Y": -14.434641,
+          "Z": -0.66724235
+        },
+        "Max": {
+          "X": 11.367984,
+          "Y": 16.435919,
+          "Z": 36.412514
+        },
+        "IsValid": 1
+      },
+      "Category": {
+        "TagName": "ItemFilter.Type.Equipment.Cape"
+      },
+      "ItemFilterTags": [
+        "ItemFilter.Type.Equipment.Armour",
+        "ItemFilter.Type.Equipment.Cape"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Cloth"
+      },
+      "bDropOnDeath": false,
+      "OnBreakSound": {
+        "ObjectName": "DominionMetaSoundSource'MSS_UI_Nt_Pl_WeaponBreak'",
+        "ObjectPath": "RSDragonwilds/Content/Audio/MetasoundSources/UI/Notifies/GameplayNotifies/MSS_UI_Nt_Pl_WeaponBreak.0"
+      },
+      "BuffDatas": [
+        {
+          "Title": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+            "Key": "SpecialEffect",
+            "SourceString": "Special Effect",
+            "LocalizedString": "Special Effect"
+          },
+          "Description": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "PrayerSkillcape",
+            "SourceString": "While worn, increases the recharge rate of Prayer Point charges.",
+            "LocalizedString": "While worn, increases the recharge rate of Prayer Point charges."
+          },
+          "BuffIcon": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          }
+        }
+      ],
+      "PersistenceID": "71qO_U68iyFdpZ2NtsVycg",
+      "InternalName": "armour_t0_cape_skillcape_prayer_trimmed"
+    }
+  }
+]

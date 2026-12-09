@@ -12,9 +12,9 @@
       "RequiresHeldMeleeWeaponTag": {
         "TagName": "UI.ConsumeItem.RequiresHeldMagicWeapon"
       },
-      "SpellData": {
-        "ObjectName": "UtilitySpellData'USD_MagicFocus'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/MagicFocus/USD_MagicFocus.2"
+      "AbilityData": {
+        "ObjectName": "ModularAbilityData'DA_MagicFocus'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Spells/Consumables/DA_MagicFocus.2"
       },
       "UseVerb": {
         "Namespace": "",
@@ -49,6 +49,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Env/Props/Gameplay_Props/Magic_Focus/SM_magic_focus_01.SM_magic_focus_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.09758043,
+          "Y": 0.061582565,
+          "Z": 7.087832
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -15.857032,
+          "Y": -15.768858,
+          "Z": -1.3652129
+        },
+        "Max": {
+          "X": 15.980197,
+          "Y": 15.964018,
+          "Z": 6.087832
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 50,
       "Weight": 5.0,

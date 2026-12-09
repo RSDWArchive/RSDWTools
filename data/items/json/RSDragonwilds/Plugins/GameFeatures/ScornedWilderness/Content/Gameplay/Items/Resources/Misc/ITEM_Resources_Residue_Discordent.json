@@ -29,11 +29,32 @@
         "AssetPathName": "/Game/Art/Item/Resources/Discordant_Residue/SM_Discordant_Residue_01.SM_Discordant_Residue_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.08618164,
+          "Y": 0.07812452,
+          "Z": 17.819506
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -20.65642,
+          "Y": -16.819994,
+          "Z": -16.819506
+        },
+        "Max": {
+          "X": 20.484056,
+          "Y": 16.663744,
+          "Z": 16.664232
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
+      "Weight": 0.2,
       "Category": {
-        "TagName": "ItemFilter.Material.ProcessedMaterial"
+        "TagName": "Item.BuildingResource"
       },
       "ItemFilterTags": [
         "ItemFilter.Material.ProcessedMaterial"

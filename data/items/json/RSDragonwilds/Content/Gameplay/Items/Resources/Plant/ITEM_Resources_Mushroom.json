@@ -25,6 +25,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Bittercap_Mushroom/SM_Bittercap_Mushroom.SM_Bittercap_Mushroom",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.4524622,
+          "Y": 0.04259634,
+          "Z": 2.0931153
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.2943,
+          "Y": -12.462376,
+          "Z": -1.0931153
+        },
+        "Max": {
+          "X": 12.199224,
+          "Y": 12.377182,
+          "Z": 26.738213
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

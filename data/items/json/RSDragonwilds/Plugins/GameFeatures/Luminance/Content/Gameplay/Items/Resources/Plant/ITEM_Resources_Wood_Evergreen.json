@@ -1,0 +1,89 @@
+[
+  {
+    "Type": "FuelItemData",
+    "Name": "ITEM_Resources_Wood_Evergreen",
+    "Class": "UScriptClass'FuelItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "FuelValue": 60.0,
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Woodcutting'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Woodcutting.1"
+      },
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "Wood.Evergreen",
+        "SourceString": "Evergreen Logs",
+        "LocalizedString": "Evergreen Logs"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "Wood.Evergreen",
+        "SourceString": "Cut from evergreen trees. Can be crafted into various equipment.",
+        "LocalizedString": "Cut from evergreen trees. Can be crafted into various equipment."
+      },
+      "Icon": {
+        "AssetPathName": "/Game/Art/UI/Icons/Luminance/Icons/T_Icon_Evergreen_Logs.T_Icon_Evergreen_Logs",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Env/Props/Env_Props/Human_Props/Campsite/SM_Chopped_Evergreen_Log_01.SM_Chopped_Evergreen_Log_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.7099663,
+          "Y": 0.34319714,
+          "Z": 9.036692
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -7.7271333,
+          "Y": -33.6408,
+          "Z": -8.396008
+        },
+        "Max": {
+          "X": 11.147066,
+          "Y": 34.327194,
+          "Z": 8.036692
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "MaxStackSize": 99,
+      "Weight": 1.0,
+      "Category": {
+        "TagName": "ItemFilter.Material.BasicMaterial"
+      },
+      "WeightReductionTag": {
+        "TagName": "ItemFilter.WeightReduction.Wood"
+      },
+      "ItemFilterTags": [
+        "ItemFilter.Material.Wood",
+        "ItemFilter.Material.BasicMaterial",
+        "Item.Farming.CompostableUltra"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Wood.Chunky"
+      },
+      "CompostAmount": 10,
+      "DropQuantityModifierAttribute": {
+        "ObjectName": "Class'WoodcuttingDropAmountAttribute'",
+        "ObjectPath": "/Script/Dominion"
+      },
+      "PersistenceID": "vufU20sF9QZmixGIUF9Nxg",
+      "InternalName": "res_wood_evergreen"
+    }
+  }
+]

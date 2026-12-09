@@ -38,17 +38,17 @@
         "ObjectName": "AnimSequence'A_PlayerM_Idle_Sword_Poses'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sword/A_PlayerM_Idle_Sword_Poses.0"
       },
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerDamageNegation'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerDamageNegation.0"
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerDamageNegation'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerDamageNegation.0"
         },
         "RowName": "Sword"
       },
@@ -88,6 +88,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Skeleton/Weapons/Melee/Sword_CheiftainsBlade_1H_01/SM_Sword_CheiftainsBlade_1H_01.SM_Sword_CheiftainsBlade_1H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.20512001,
+          "Y": 37.83804,
+          "Z": 8.128241
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -16.056978,
+          "Y": -7.128237,
+          "Z": -25.037409
+        },
+        "Max": {
+          "X": 15.646738,
+          "Y": 7.1282406,
+          "Z": 100.713486
+        },
+        "IsValid": 1
       },
       "PowerLevel": 3,
       "Weight": 15.0,

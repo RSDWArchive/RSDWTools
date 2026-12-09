@@ -13,7 +13,11 @@
         "ItemsToDrop": [
           {
             "ItemDataClass": {
-              "AssetPathName": "/ScornedWilderness/Gameplay/Items/Consumables/ITEM_Consumable_KuldraPack.ITEM_Consumable_KuldraPack",
+              "AssetPathName": "/Game/Gameplay/Items/Consumables/Misc/ITEM_Consumable_KuldraPack.ITEM_Consumable_KuldraPack",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -35,6 +39,10 @@
               "AssetPathName": "/ScornedWilderness/Gameplay/Character/Player/Equipment/Held/Shield/ITEM_Shield_Dragon.ITEM_Shield_Dragon",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 1,
             "MaximumGrouping": 1,
@@ -52,6 +60,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/ScornedWilderness/Gameplay/Character/Player/Equipment/Cape/ITEM_Cape_Dragonslayer.ITEM_Cape_Dragonslayer",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -93,6 +105,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Napsack/SM_Gold_Napsack_01.SM_Gold_Napsack_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.07684803,
+          "Y": -1.000639,
+          "Z": 1.6672428
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.52168,
+          "Y": -14.434641,
+          "Z": -0.66724235
+        },
+        "Max": {
+          "X": 11.367984,
+          "Y": 16.435919,
+          "Z": 36.412514
+        },
+        "IsValid": 1
       },
       "Category": {
         "TagName": "ItemFilter.Container"

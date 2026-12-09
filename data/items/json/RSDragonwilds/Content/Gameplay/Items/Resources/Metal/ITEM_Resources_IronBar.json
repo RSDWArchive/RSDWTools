@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Ingots/SM_Ingot_Iron_01.SM_Ingot_Iron_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -0.0004682541,
+          "Z": 15.22233
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.224004,
+          "Y": -27.843464,
+          "Z": -1.000002
+        },
+        "Max": {
+          "X": 13.224004,
+          "Y": 27.842525,
+          "Z": 14.222331
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Thread/SM_Desert_Thread_01.SM_Desert_Thread_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.579143,
+          "Y": 0.012823105,
+          "Z": 20.030115
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -22.010105,
+          "Y": -10.406094,
+          "Z": -1.478172
+        },
+        "Max": {
+          "X": 22.035751,
+          "Y": 13.564381,
+          "Z": 19.030115
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
@@ -37,7 +66,8 @@
         "TagName": "ItemFilter.Material.ProcessedMaterial"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.ProcessedMaterial"
+        "ItemFilter.Material.ProcessedMaterial",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Potion"

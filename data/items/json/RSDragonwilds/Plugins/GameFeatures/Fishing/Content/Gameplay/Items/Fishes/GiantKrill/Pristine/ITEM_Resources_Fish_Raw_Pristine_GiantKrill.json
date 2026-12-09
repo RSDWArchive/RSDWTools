@@ -29,6 +29,35 @@
         "AssetPathName": "/Fishing/Art/Item/Resources/Krill/SM_Krill_Raw_01.SM_Krill_Raw_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.7309742,
+          "Y": 1.4049282,
+          "Z": 7.415565
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -14.610867,
+          "Y": -14.241199,
+          "Z": -1.6459062
+        },
+        "Max": {
+          "X": 17.420723,
+          "Y": 17.703148,
+          "Z": 6.415565
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

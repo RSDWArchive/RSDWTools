@@ -1,12 +1,12 @@
 [
   {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AccessPersonalChest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AccessPersonalChest/USD_AccessPersonalChest.4"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Cast",
@@ -22,13 +22,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AccessPersonalChest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AccessPersonalChest/USD_AccessPersonalChest.4"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -61,36 +61,36 @@
     }
   },
   {
-    "Type": "SpellModule_GameplayEffect",
+    "Type": "AbilityModule_GameplayEffect",
     "Name": "SpellModule_GameplayEffect_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AccessPersonalChest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AccessPersonalChest/USD_AccessPersonalChest.4"
     },
-    "Class": "UScriptClass'SpellModule_GameplayEffect'",
+    "Class": "UScriptClass'AbilityModule_GameplayEffect'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "GameplayEffect": {
         "ObjectName": "BlueprintGeneratedClass'GE_PerkV2_Construction_AccessPersonalChest_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/GameplayEffects/PerksV2/GE_PerkV2_Construction_AccessPersonalChest.0"
       },
-      "GameplayEffectSpellTarget": "EGameplayEffectSpellTarget::SpellOwner",
+      "GameplayEffectAbilityTarget": "EGameplayEffectAbilityTarget::AbilityOwner",
       "bSkipCanBeDamagedCheck": true,
       "ModuleName": "GameplayEffect",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_AccessPersonalChest'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AccessPersonalChest/USD_AccessPersonalChest.4"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
@@ -98,6 +98,7 @@
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_BankPortal.0"
       },
       "bShouldRotateToCameraForward": false,
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage"
     }
   },
@@ -122,7 +123,6 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Construction.T_Icon_Tag_Skill_Construction",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
       "TraceProfile": {
         "Name": "NoCollision"
       },
@@ -138,25 +138,25 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_AccessPersonalChest:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_AccessPersonalChest:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AccessPersonalChest/USD_AccessPersonalChest.3"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_AccessPersonalChest:SpellModule_Cast_0'",
+              "ObjectName": "AbilityModule_Activate'USD_AccessPersonalChest:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AccessPersonalChest/USD_AccessPersonalChest.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_GameplayEffect'USD_AccessPersonalChest:SpellModule_GameplayEffect_0'",
+              "ObjectName": "AbilityModule_GameplayEffect'USD_AccessPersonalChest:SpellModule_GameplayEffect_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AccessPersonalChest/USD_AccessPersonalChest.2"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_AccessPersonalChest:SpellModule_CostItems_0'",
+              "ObjectName": "AbilityModule_CostItems'USD_AccessPersonalChest:SpellModule_CostItems_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/AccessPersonalChest/USD_AccessPersonalChest.1"
             }
           }

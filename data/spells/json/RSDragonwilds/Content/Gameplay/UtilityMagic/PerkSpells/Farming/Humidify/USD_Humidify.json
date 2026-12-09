@@ -1,48 +1,12 @@
 [
   {
-    "Type": "DominionShape_Box",
-    "Name": "DominionShape_Box_0",
-    "Outer": {
-      "ObjectName": "SpellModule_Shape'USD_Humidify:SpellModule_Shape_0'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.12"
-    },
-    "Class": "UScriptClass'DominionShape_Box'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Extents": {
-        "X": 150.0,
-        "Y": 150.0,
-        "Z": 10.0
-      }
-    }
-  },
-  {
-    "Type": "DominionShape_Capsule",
-    "Name": "DominionShape_Capsule_0",
-    "Outer": {
-      "ObjectName": "SpellModule_Shape'USD_Humidify:SpellModule_Shape_1'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.13"
-    },
-    "Class": "UScriptClass'DominionShape_Capsule'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "HalfHeight": 1000.0,
-      "Radius": 150.0,
-      "Offset": {
-        "X": 0.0,
-        "Y": 0.0,
-        "Z": -500.0
-      }
-    }
-  },
-  {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Cast",
@@ -58,16 +22,16 @@
     }
   },
   {
-    "Type": "SpellModule_Collision",
+    "Type": "AbilityModule_Collision",
     "Name": "SpellModule_Collision_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_Collision'",
+    "Class": "UScriptClass'AbilityModule_Collision'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CollisionType": "ESpellCollisionType::Channel",
+      "CollisionType": "EAbilityCollisionType::Channel",
       "Profile": {
         "Name": "BlockAllDynamic"
       },
@@ -86,18 +50,18 @@
       "ModuleName": "Collision_SpellDestruction",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_Collision",
+    "Type": "AbilityModule_Collision",
     "Name": "SpellModule_Collision_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_Collision'",
+    "Class": "UScriptClass'AbilityModule_Collision'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Profile": {
@@ -116,18 +80,18 @@
       "ModuleName": "RainCollision",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -160,13 +124,13 @@
     }
   },
   {
-    "Type": "SpellModule_DestroyActor",
+    "Type": "AbilityModule_DestroyActor",
     "Name": "SpellModule_DestroyActor_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_DestroyActor'",
+    "Class": "UScriptClass'AbilityModule_DestroyActor'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "SpawnActorModule": {
@@ -185,13 +149,13 @@
     }
   },
   {
-    "Type": "SpellModule_ExpireAfterDistance",
+    "Type": "AbilityModule_ExpireAfterDistance",
     "Name": "SpellModule_ExpireAfterDistance_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_ExpireAfterDistance'",
+    "Class": "UScriptClass'AbilityModule_ExpireAfterDistance'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Distance": 1000.0,
@@ -205,13 +169,13 @@
     }
   },
   {
-    "Type": "SpellModule_Humidify",
+    "Type": "AbilityModule_Humidify",
     "Name": "SpellModule_Humidify_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_Humidify'",
+    "Class": "UScriptClass'AbilityModule_Humidify'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "PerkForUpgrade": {
@@ -227,13 +191,13 @@
     }
   },
   {
-    "Type": "SpellModule_Movement",
+    "Type": "AbilityModule_Movement",
     "Name": "SpellModule_Movement_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_Movement'",
+    "Class": "UScriptClass'AbilityModule_Movement'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Speed": 150.0,
@@ -246,24 +210,25 @@
       "ModuleName": "Movement",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Sorcery_Spellcast_Humidify'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_Humidify.0"
       },
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -271,13 +236,13 @@
     }
   },
   {
-    "Type": "SpellModule_RemoveCombinedContentAmount",
+    "Type": "AbilityModule_RemoveCombinedContentAmount",
     "Name": "SpellModule_RemoveCombinedContentAmount_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_RemoveCombinedContentAmount'",
+    "Class": "UScriptClass'AbilityModule_RemoveCombinedContentAmount'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "AmountToRemove": 50,
@@ -293,60 +258,61 @@
       ],
       "ModuleName": "RemoveCombinedContentAmount",
       "Triggers": {
-        "bHasStateTrigger": true
+        "bHasStateTrigger": true,
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_Shape",
+    "Type": "AbilityModule_Shape",
     "Name": "SpellModule_Shape_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_Shape'",
+    "Class": "UScriptClass'AbilityModule_Shape'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Shape": {
         "ObjectName": "DominionShape_Box'USD_Humidify:SpellModule_Shape_0.DominionShape_Box_0'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.0"
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.14"
       },
       "ModuleName": "Shape_DestroySpell",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_Shape",
+    "Type": "AbilityModule_Shape",
     "Name": "SpellModule_Shape_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_Shape'",
+    "Class": "UScriptClass'AbilityModule_Shape'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Shape": {
         "ObjectName": "DominionShape_Capsule'USD_Humidify:SpellModule_Shape_1.DominionShape_Capsule_0'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.1"
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.15"
       },
       "ModuleName": "Shape_Rain",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_SpawnActor",
+    "Type": "AbilityModule_SpawnActor",
     "Name": "SpellModule_SpawnActor_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_SpawnActor'",
+    "Class": "UScriptClass'AbilityModule_SpawnActor'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ActorClass": {
@@ -354,7 +320,7 @@
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/BP_Spell_HumidifyCloud.0"
       },
       "SpawnMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
-      "bUseSpellTargetTransform": true,
+      "bUseAbilityTargetTransform": true,
       "ModuleName": "SpawnActor",
       "Triggers": {
         "bHasStateTrigger": true
@@ -362,16 +328,16 @@
     }
   },
   {
-    "Type": "SpellModule_SpawnVFX",
+    "Type": "AbilityModule_SpawnVFX",
     "Name": "SpellModule_SpawnVFX_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Humidify'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.16"
     },
-    "Class": "UScriptClass'SpellModule_SpawnVFX'",
+    "Class": "UScriptClass'AbilityModule_SpawnVFX'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "SpellVFXActorClass": {
+      "ModularAbilityVFXActorClass": {
         "ObjectName": "BlueprintGeneratedClass'BP_HumidifyCloud_VFX_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/BP_HumidifyCloud_VFX.0"
       },
@@ -381,6 +347,42 @@
       "ModuleName": "SpawnVFX",
       "Triggers": {
         "bHasStateTrigger": true
+      }
+    }
+  },
+  {
+    "Type": "DominionShape_Box",
+    "Name": "DominionShape_Box_0",
+    "Outer": {
+      "ObjectName": "AbilityModule_Shape'USD_Humidify:SpellModule_Shape_0'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.10"
+    },
+    "Class": "UScriptClass'DominionShape_Box'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Extents": {
+        "X": 150.0,
+        "Y": 150.0,
+        "Z": 10.0
+      }
+    }
+  },
+  {
+    "Type": "DominionShape_Capsule",
+    "Name": "DominionShape_Capsule_0",
+    "Outer": {
+      "ObjectName": "AbilityModule_Shape'USD_Humidify:SpellModule_Shape_1'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.11"
+    },
+    "Class": "UScriptClass'DominionShape_Capsule'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "HalfHeight": 1000.0,
+      "Radius": 150.0,
+      "Offset": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -500.0
       }
     }
   },
@@ -411,7 +413,7 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Farming.T_Icon_Tag_Skill_Farming",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
+      "PlacementAnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "CastType": "EUtilitySpellCastType::Aimed",
       "bRotateSpellPlacementVisualisationWithAim": false,
       "SpellPlacementMontage": {
@@ -438,7 +440,7 @@
         "ObjectName": "ForceFeedbackEffect'SpellPadColourCyan'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpellPadColourFeedback/SpellPadColourCyan.1"
       },
-      "SpecialRequirementsStrategy": {
+      "ActivationRequirementsStrategy": {
         "ObjectName": "BlueprintGeneratedClass'BP_USSRS_RequiresWaterAmount_Humidify_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpecialRequirementsStrategies/BP_USSRS_RequiresWaterAmount_Humidify.0"
       },
@@ -446,86 +448,86 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_Humidify:SpellModule_PlayMontage_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.10"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Cast'USD_Humidify:SpellModule_Cast_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.2"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_SpawnActor'USD_Humidify:SpellModule_SpawnActor_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.14"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Collision'USD_Humidify:SpellModule_Collision_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.3"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Shape'USD_Humidify:SpellModule_Shape_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.12"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Movement'USD_Humidify:SpellModule_Movement_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.9"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_ExpireAfterDistance'USD_Humidify:SpellModule_ExpireAfterDistance_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.7"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_DestroyActor'USD_Humidify:SpellModule_DestroyActor_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.6"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_Humidify:SpellModule_CostItems_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.5"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Collision'USD_Humidify:SpellModule_Collision_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.4"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Shape'USD_Humidify:SpellModule_Shape_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.13"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Humidify'USD_Humidify:SpellModule_Humidify_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_Humidify:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.8"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_RemoveCombinedContentAmount'USD_Humidify:SpellModule_RemoveCombinedContentAmount_0'",
+              "ObjectName": "AbilityModule_Activate'USD_Humidify:SpellModule_Cast_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.0"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnActor'USD_Humidify:SpellModule_SpawnActor_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.12"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Collision'USD_Humidify:SpellModule_Collision_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.1"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Shape'USD_Humidify:SpellModule_Shape_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.10"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Movement'USD_Humidify:SpellModule_Movement_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.7"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_ExpireAfterDistance'USD_Humidify:SpellModule_ExpireAfterDistance_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.5"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_DestroyActor'USD_Humidify:SpellModule_DestroyActor_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.4"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_CostItems'USD_Humidify:SpellModule_CostItems_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.3"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Collision'USD_Humidify:SpellModule_Collision_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.2"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Shape'USD_Humidify:SpellModule_Shape_1'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.11"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_SpawnVFX'USD_Humidify:SpellModule_SpawnVFX_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.15"
+              "ObjectName": "AbilityModule_Humidify'USD_Humidify:SpellModule_Humidify_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.6"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_RemoveCombinedContentAmount'USD_Humidify:SpellModule_RemoveCombinedContentAmount_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.9"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_SpawnVFX'USD_Humidify:SpellModule_SpawnVFX_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Farming/Humidify/USD_Humidify.13"
             }
           }
         ]

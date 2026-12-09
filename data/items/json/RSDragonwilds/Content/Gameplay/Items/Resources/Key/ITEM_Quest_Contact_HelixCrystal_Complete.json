@@ -33,6 +33,26 @@
         "AssetPathName": "/Game/Marketplace/Crystals/Mesh/SM_Crystal_1.SM_Crystal_1",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.22205734,
+          "Y": 8.234074,
+          "Z": 25.164255
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -14.015958,
+          "Y": -21.80865,
+          "Z": -24.164255
+        },
+        "Max": {
+          "X": 14.4600725,
+          "Y": 5.340502,
+          "Z": 26.489199
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

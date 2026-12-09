@@ -47,14 +47,14 @@
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Bow/A_PlayerM_Attack_Bow_Hold.0"
       },
       "WindUpMaxMovementSpeedOverride": 300.0,
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Bows"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
         "RowName": "Unarmed"
       },
       "DamageMultiplier": 4.2,
@@ -102,6 +102,35 @@
       "StaticMesh": {
         "AssetPathName": "/UmbralSands/Art/Skeleton/Weapons/Ranged/Shortbow_Yew_2H_01/SM_Shortbow_Yew_2H_01.SM_Shortbow_Yew_2H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 6.9120793,
+          "Y": -0.42367232,
+          "Z": 7.269796
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -5.1808734,
+          "Y": -6.259686,
+          "Z": -67.98787
+        },
+        "Max": {
+          "X": 19.005032,
+          "Y": 6.269796,
+          "Z": 67.14052
+        },
+        "IsValid": 1
       },
       "PowerLevel": 7,
       "Weight": 10.0,

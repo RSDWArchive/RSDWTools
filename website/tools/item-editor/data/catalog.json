@@ -43,6 +43,20 @@
           "vitalShield": 0
         },
         {
+          "name": "Ancient Ceremonial Top",
+          "itemData": "e0cvPkl--7cZKaWroVSo5w",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Ancient_Ceremonial_Robes_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T9_Body_AncientCeremonial.json",
+          "category": "Armour/Body",
+          "description": "It seems to cast more shadow than is natural. It's in the Zarosian style.",
+          "baseDurability": 1750,
+          "powerLevel": 9,
+          "weight": 8.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
           "name": "Apprentice Robe",
           "itemData": "g9vfX7KsMkurrMZa7z1aPg",
           "maxStack": 1,
@@ -52,6 +66,20 @@
           "description": "Provides basic protection for trainees in the magical arts.",
           "baseDurability": 1000,
           "powerLevel": 2,
+          "weight": 8.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Aviansie Robes",
+          "itemData": "9OmBgEq_VyJBu2i-Qaq8Ww",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Avianese_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T4_Body_ArmadylMage.json",
+          "category": "Armour/Body",
+          "description": "An armour worn by aviansie who visited Ashenfall.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
           "weight": 8.0,
           "equipment": "Body",
           "vitalShield": 0
@@ -267,6 +295,20 @@
           "vitalShield": 0
         },
         {
+          "name": "Light Dancer Robes",
+          "itemData": "ewev7Eo23GeXm5Sgvt5QzA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenMageArmour_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T4_Body_Mage_LU.json",
+          "category": "Armour/Body",
+          "description": "Fetching robes, styled after crystal-growing elves.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 8.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
           "name": "Lunar Garou Robes",
           "itemData": "mj5TnkoBMPIei_6NAH8C3Q",
           "maxStack": 1,
@@ -393,6 +435,118 @@
           "vitalShield": 0
         },
         {
+          "name": "Retro Adamant Platebody",
+          "itemData": "7d1DGkTu6jllpI6_bPpB8g",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Adamant_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T7_Body_RetroAdamant.json",
+          "category": "Armour/Body",
+          "description": "A sturdy set of adamant chest armour, forged for the strongest of warriors.",
+          "baseDurability": 1500,
+          "powerLevel": 7,
+          "weight": 16.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Bronze Platebody",
+          "itemData": "KJcED0ui4eCOL--1ZIo0GA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Bronze_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T3_Body_RetroBronze.json",
+          "category": "Armour/Body",
+          "description": "A heavy chestplate made from bronze.",
+          "baseDurability": 1250,
+          "powerLevel": 3,
+          "weight": 16.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Iron Platebody",
+          "itemData": "fdBMTEbPrqhOTNKBWsf0Qg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Iron_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T4_Body_RetroIron.json",
+          "category": "Armour/Body",
+          "description": "A heavy iron chestplate, providing superior protection in battle.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 16.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Mithril Platebody",
+          "itemData": "p6uDzUsgVECV2uyDNAQfuw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Mithril_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/DowdunReach/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T6_Body_RetroMithril.json",
+          "category": "Armour/Body",
+          "description": "A heavy mithril plate, providing welcome protection in battle.",
+          "baseDurability": 1750,
+          "powerLevel": 6,
+          "weight": 16.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Rune Platebody",
+          "itemData": "vqUtbkTjjy7RhSG1zrYS5g",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Rune_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/ScornedWilderness/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T8_Body_RetroRune.json",
+          "category": "Armour/Body",
+          "description": "Thick rune plates forged into armour for the strongest of warriors.",
+          "baseDurability": 1750,
+          "powerLevel": 8,
+          "weight": 16.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Steel Platebody",
+          "itemData": "JpsTCULITSRkDzKR4iPGEg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Steel_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T5_Body_RetroSteel.json",
+          "category": "Armour/Body",
+          "description": "A strong set of well crafted steel platemail for melee users.",
+          "baseDurability": 1500,
+          "powerLevel": 5,
+          "weight": 16.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Roving Scout Body",
+          "itemData": "5EqWAk5FyXua-qad64ck4A",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenRangedArmour_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T4_Body_Ranger_LU.json",
+          "category": "Armour/Body",
+          "description": "A lightweight body, styled after the ranger elves of Disgleiried.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 12.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Royal Dragonhide Body",
+          "itemData": "iY7Mpk9mK2_N-ompn7wwFg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Royal_Dragon_Hide_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T9_Body_RoyalDragonhide.json",
+          "category": "Armour/Body",
+          "description": "Formed from the shedded scales of Kuldra. You've never felt so strong.",
+          "baseDurability": 1750,
+          "powerLevel": 9,
+          "weight": 12.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
           "name": "Rune Platebody",
           "itemData": "pr5dIEeoxHe4rfGi9_iz-g",
           "maxStack": 1,
@@ -444,6 +598,20 @@
           "description": "A strong set of well crafted steel platemail for melee users.",
           "baseDurability": 1500,
           "powerLevel": 5,
+          "weight": 16.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "Stoic Sentry Platebody",
+          "itemData": "TGgHp0WmadCQ03ieD0CH8w",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenArmour_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T4_Body_Warrior_LU.json",
+          "category": "Armour/Body",
+          "description": "A robust platebody, styled after the guards of Fynedfa outpost.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
           "weight": 16.0,
           "equipment": "Body",
           "vitalShield": 0
@@ -515,6 +683,20 @@
           "baseDurability": 1750,
           "powerLevel": 6,
           "weight": 8.0,
+          "equipment": "Body",
+          "vitalShield": 0
+        },
+        {
+          "name": "armour_body_osrs",
+          "itemData": "STed4U9wrEzZ_t-CqmfhYg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_icon_Steel_Body.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Body/ITEM_Armour_T5_Body_OSRS.json",
+          "category": "Armour/Body",
+          "description": "A strong set of well crafted steel platemail for melee users.",
+          "baseDurability": 1500,
+          "powerLevel": 5,
+          "weight": 16.0,
           "equipment": "Body",
           "vitalShield": 0
         },
@@ -1458,6 +1640,26 @@
           "vitalShield": 0
         },
         {
+          "name": "Prayer Cape",
+          "itemData": "Zlh5WkvIY6etSqKzZk26Qg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Cape_Skill_Prayer.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Capes/ITEM_Cape_Skillcape_Prayer.json",
+          "category": "Armour/Capes",
+          "description": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride.",
+          "vitalShield": 0
+        },
+        {
+          "name": "Prayer Cape (Trimmed)",
+          "itemData": "71qO_U68iyFdpZ2NtsVycg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Cape_Skill_Prayer_Master.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Capes/ITEM_Cape_Trimmed_Skillcape_Prayer.json",
+          "category": "Armour/Capes",
+          "description": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride.",
+          "vitalShield": 0
+        },
+        {
           "name": "Golden Scorned Wilderness Cape",
           "itemData": "-iZRtEKn4sDgLbu0ikhT2g",
           "maxStack": 1,
@@ -1543,6 +1745,20 @@
           "vitalShield": 0
         },
         {
+          "name": "Ancient Ceremonial Mask",
+          "itemData": "_oHXnEjbB5bBmnCoJZD5Yg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Ancient_Ceremonial_Robes_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T9_Head_AncientCeremonial.json",
+          "category": "Armour/Head",
+          "description": "A mask that seems to stare into your souls. It's in the Zarosian style.",
+          "baseDurability": 1750,
+          "powerLevel": 9,
+          "weight": 4.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
           "name": "Apprentice Hat",
           "itemData": "h3G7NqBW-0i6TrNRlBD6Sg",
           "maxStack": 1,
@@ -1552,6 +1768,20 @@
           "description": "A comfortable hat made from linen, perfect for adventurers who are practicing magic.",
           "baseDurability": 1000,
           "powerLevel": 2,
+          "weight": 4.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Aviansie Hat",
+          "itemData": "R9pMDU1TeHVmVZOjQXOxzw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Avianese_Armour_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T4_Head_ArmadylMage.json",
+          "category": "Armour/Head",
+          "description": "Kreeeeee! For the glory of Armadyl!",
+          "baseDurability": 1400,
+          "powerLevel": 4,
           "weight": 4.0,
           "equipment": "Head",
           "vitalShield": 0
@@ -1837,6 +2067,20 @@
           "vitalShield": 0
         },
         {
+          "name": "Light Dancer Hood",
+          "itemData": "zTJImUrEH9zEteyMAHMklQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenMageArmour_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T4_Head_Mage_LU.json",
+          "category": "Armour/Head",
+          "description": "A fetching hood, styled after crystal-growing elves.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
           "name": "Lunar Garou Hat",
           "itemData": "hHn9iEWO2G2vgKGG9zuNDg",
           "maxStack": 1,
@@ -1977,6 +2221,118 @@
           "vitalShield": 0
         },
         {
+          "name": "Retro Adamant Full Helm",
+          "itemData": "oWuxrkE_l6Ot3gGsmp9anA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Adamant_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T7_Head_RetroAdamant.json",
+          "category": "Armour/Head",
+          "description": "A durable adamant helmet forged for the strongest of warriors.",
+          "baseDurability": 1500,
+          "powerLevel": 7,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Bronze Full Helm",
+          "itemData": "v1uLuEC7dvvru0udgUFfbw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Bronze_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T3_Head_RetroBronze.json",
+          "category": "Armour/Head",
+          "description": "A helmet forged from bronze. ",
+          "baseDurability": 1250,
+          "powerLevel": 3,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Iron Full Helm",
+          "itemData": "Yy2A_UjdnoK9OiCsGaS8KA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Iron_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T4_Head_RetroIron.json",
+          "category": "Armour/Head",
+          "description": "Protect your head with this sturdy iron headgear.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Mithril Full Helm",
+          "itemData": "ht7l1k5ahN_ck2WYNSFIyQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Mithril_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/DowdunReach/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T6_Head_RetroMithril.json",
+          "category": "Armour/Head",
+          "description": "Protect your head with this durable mithril headgear.",
+          "baseDurability": 1750,
+          "powerLevel": 6,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Rune Full Helm",
+          "itemData": "WDYoa0OpKt_rMAmbIFDdPA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Rune_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/ScornedWilderness/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T8_Head_RetroRune.json",
+          "category": "Armour/Head",
+          "description": "A sturdy rune helm built to withstand the chaos of close combat.",
+          "baseDurability": 1750,
+          "powerLevel": 8,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Steel Full Helm",
+          "itemData": "PgM3oUK6fSQ2aMyzXl6nbg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Steel_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T5_Head_RetroSteel.json",
+          "category": "Armour/Head",
+          "description": "A full helm forged from steel for melee users.",
+          "baseDurability": 1500,
+          "powerLevel": 5,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Roving Scout Cowl",
+          "itemData": "10LgM08kqAdMfv29hY2EXw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenRanged_ArmourHead.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T4_Head_Ranger_LU.json",
+          "category": "Armour/Head",
+          "description": "A lightweight cowl, styled after the ranger elves of Disgleiried.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Royal Dragonhide Coif",
+          "itemData": "j4MXVkhbL83Wq1ucUHCUfg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Royal_Dragon_Hide_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T9_Head_RoyalDragonHide.json",
+          "category": "Armour/Head",
+          "description": "Formed from the shedded scales of Kuldra. You feel powerful wearing it.",
+          "baseDurability": 1750,
+          "powerLevel": 9,
+          "weight": 6.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
           "name": "Rune Helm",
           "itemData": "7C6C5kN2_U_J0c-R1pLOmA",
           "maxStack": 1,
@@ -2075,6 +2431,20 @@
           "vitalShield": 0
         },
         {
+          "name": "Stoic Sentry Helmet",
+          "itemData": "xB_juEbmHN6pJvO7tWTBwg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenArmour_Head.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T4_Head_Warrior_LU.json",
+          "category": "Armour/Head",
+          "description": "A robust helmet, styled after the guards of Fynedfa outpost.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
           "name": "Studded Leather Cowl",
           "itemData": "YVvQRk9Uv1a4PceWi3985w",
           "maxStack": 1,
@@ -2159,6 +2529,20 @@
           "vitalShield": 0
         },
         {
+          "name": "armour_head_osrs",
+          "itemData": "lIu78k2SN4vDyF2e8YMmzQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_icon_Steel_Helmet.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_T5_Head_OSRS.json",
+          "category": "Armour/Head",
+          "description": "A full helm forged from steel for melee users.",
+          "baseDurability": 1500,
+          "powerLevel": 5,
+          "weight": 8.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
           "name": "Adamant Platelegs",
           "itemData": "TcddrEdcc6oBgJOnL5PAsA",
           "maxStack": 1,
@@ -2187,6 +2571,20 @@
           "vitalShield": 0
         },
         {
+          "name": "Ancient Ceremonial Legs",
+          "itemData": "OlxGq0ks6mniY6GxDNGhyw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Ancient_Ceremonial_Robes_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T9_Legs_AncientCeremonial.json",
+          "category": "Armour/Legs",
+          "description": "You feel more out of control while wearing them. It's in the Zarosian style.",
+          "baseDurability": 1750,
+          "powerLevel": 9,
+          "weight": 6.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
           "name": "Apprentice Leggings",
           "itemData": "AIZLP8mwfEij7hwWUOr-aQ",
           "maxStack": 1,
@@ -2196,6 +2594,20 @@
           "description": "Provides basic protection for trainees in the magical arts.",
           "baseDurability": 1000,
           "powerLevel": 2,
+          "weight": 6.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Aviansie Legs",
+          "itemData": "Yapv7EUZHCcYcviC6U_BOA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Avianese_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T4_Legs_ArmadylMage.json",
+          "category": "Armour/Legs",
+          "description": "You wonder how an avianse got their feet into these.",
+          "baseDurability": 1400,
+          "powerLevel": 4,
           "weight": 6.0,
           "equipment": "Legs",
           "vitalShield": 0
@@ -2249,7 +2661,7 @@
           "iconPath": "/shared/icons/T_Icon_M_MED_LowerHalf_BronzeArmour_01.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T3_Legs_Bronze.json",
           "category": "Armour/Legs",
-          "description": "Heavy platelegs made from bronze. ",
+          "description": "Heavy leg armour made from bronze.",
           "baseDurability": 1250,
           "powerLevel": 3,
           "weight": 12.0,
@@ -2411,6 +2823,20 @@
           "vitalShield": 0
         },
         {
+          "name": "Light Dancer Legs",
+          "itemData": "lInNo0EbkSh6OfOzCfpPZQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenMageArmour_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T4_Legs_Mage_LU.json",
+          "category": "Armour/Legs",
+          "description": "Fetching trousers, styled after crystal-growing elves.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 9.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
           "name": "Lunar Garou Robe Legs",
           "itemData": "M9ukoEgurOJtJb-ModNBbQ",
           "maxStack": 1,
@@ -2537,6 +2963,118 @@
           "vitalShield": 0
         },
         {
+          "name": "Retro Adamant Platelegs",
+          "itemData": "CjxWeU-Q3aOjv8iuISiqsQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Adamant_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T7_Legs_RetroAdamant.json",
+          "category": "Armour/Legs",
+          "description": "A sturdy set of adamant leg armour, forged for the strongest of warriors.",
+          "baseDurability": 1500,
+          "powerLevel": 7,
+          "weight": 12.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Bronze Platelegs",
+          "itemData": "kWpra0_Dg0HzmgKKNMlktQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Bronze_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T3_Legs_RetroBronze.json",
+          "category": "Armour/Legs",
+          "description": "Heavy leg armour made from bronze.",
+          "baseDurability": 1250,
+          "powerLevel": 3,
+          "weight": 12.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Iron Platelegs",
+          "itemData": "MrOPiEOJ0-IYani-ihAG1g",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Iron_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T4_Legs_RetroIron.json",
+          "category": "Armour/Legs",
+          "description": "Sturdy iron leg armour.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 12.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Mithril Platelegs",
+          "itemData": "OEK2bEdZRVY87OK5PM4L2A",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Mithril_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/DowdunReach/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T6_Legs_RetroMithril.json",
+          "category": "Armour/Legs",
+          "description": "Durable mithril leg armour.",
+          "baseDurability": 1750,
+          "powerLevel": 6,
+          "weight": 12.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Rune Platelegs",
+          "itemData": "-QcdK0sWF9tly72oZLcCYQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Rune_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/ScornedWilderness/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T8_Legs_RetroRune.json",
+          "category": "Armour/Legs",
+          "description": "Durable rune platelegs designed for warriors who spend more time fighting than running.",
+          "baseDurability": 1750,
+          "powerLevel": 8,
+          "weight": 12.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Retro Steel Platelegs",
+          "itemData": "VF4_pkNqWex9rcC7HYWvjw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Osrs_Steel_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T5_Legs_RetroSteel.json",
+          "category": "Armour/Legs",
+          "description": "Sturdy and well-made steel leg armour for melee users.",
+          "baseDurability": 1500,
+          "powerLevel": 5,
+          "weight": 12.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Roving Scout Chaps",
+          "itemData": "Ke1hCUcTragiQ8eXgs-i5g",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenRangedArmour_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T4_Legs_Ranger_LU.json",
+          "category": "Armour/Legs",
+          "description": "Lightweight bottoms, styled after the ranger elves of Disgleiried.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
+          "weight": 12.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Royal Dragonhide Legs",
+          "itemData": "rcI_F0fbeEQrZi-D8qvuXw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Royal_Dragon_Hide_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T9_Legs_RoyalDragonHide.json",
+          "category": "Armour/Legs",
+          "description": "Formed from the shedded scales of Kuldra. You feel an urge to conquer Ashenfall.",
+          "baseDurability": 1750,
+          "powerLevel": 9,
+          "weight": 9.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
           "name": "Rune Platelegs",
           "itemData": "ISY_y080WUFFE_KJm75w1g",
           "maxStack": 1,
@@ -2588,6 +3126,20 @@
           "description": "Sturdy and well-made steel leg armour for melee users.",
           "baseDurability": 1500,
           "powerLevel": 5,
+          "weight": 12.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "Stoic Sentry Platelegs",
+          "itemData": "GlfJ2EDMfAgJZG6sWtLLIA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_ElvenArmour_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T4_Legs_Warrior_LU.json",
+          "category": "Armour/Legs",
+          "description": "Robust platelegs, styled after the guards of Fynedfa outpost.",
+          "baseDurability": 1500,
+          "powerLevel": 4,
           "weight": 12.0,
           "equipment": "Legs",
           "vitalShield": 0
@@ -2659,6 +3211,20 @@
           "baseDurability": 1750,
           "powerLevel": 6,
           "weight": 6.0,
+          "equipment": "Legs",
+          "vitalShield": 0
+        },
+        {
+          "name": "armour_legs_osrs",
+          "itemData": "cgzsI0DT9af5djOEYbM9zg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_icon_Steel_Legs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Legs/ITEM_Armour_T5_Legs_OSRS.json",
+          "category": "Armour/Legs",
+          "description": "Sturdy and well-made steel leg armour for melee users.",
+          "baseDurability": 1500,
+          "powerLevel": 5,
+          "weight": 12.0,
           "equipment": "Legs",
           "vitalShield": 0
         },
@@ -2935,7 +3501,7 @@
           "weight": 1.0
         },
         {
-          "name": "Sun Baked Sole",
+          "name": "Sunbaked Desert Sole",
           "itemData": "nPu5HUnEdsxMIc6BC-Fprg",
           "maxStack": 99,
           "iconPath": "/shared/icons/T_Icon_Fish_Desert_Sole_Cooked_Sunbaked.png",
@@ -3351,7 +3917,7 @@
           "iconPath": "/shared/icons/T_Icon_Sauteed_Sardines.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/Items/Consumables/Food/ITEM_Consumable_Sauteed_Sardines.json",
           "category": "Consumables/Food",
-          "description": "Made by combining fried sardine and dried redberry. Grants the Sea Life perk. ",
+          "description": "Made by combining fried sardine and dried redberry. Grants the Sea Life perk.",
           "weight": 0.7
         },
         {
@@ -3912,6 +4478,16 @@
           "weight": 1.0
         },
         {
+          "name": "Focused Prayer Potion",
+          "itemData": "7tdYMkOj4_GtLIaFB_gczw",
+          "maxStack": 50,
+          "iconPath": "/shared/icons/T_Icon_Potion_Focused_Prayer.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T3_Prayer.json",
+          "category": "Consumables/Potions",
+          "description": "Increases XP gain for the Prayer skill.",
+          "weight": 1.0
+        },
+        {
           "name": "Lesser Focused Agility Potion",
           "itemData": "OD5pQEsin7INsTO67zlr6w",
           "maxStack": 50,
@@ -3919,6 +4495,16 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/Items/Potions/ITEM_Consumable_Potion_Focused_T2_Lesser_Agility.json",
           "category": "Consumables/Potions",
           "description": "Increases XP gain for the Agility skill.",
+          "weight": 1.0
+        },
+        {
+          "name": "Lesser Focused Prayer Potion",
+          "itemData": "kcWe7E5U6psiM5uI4Q0DYg",
+          "maxStack": 50,
+          "iconPath": "/shared/icons/T_Icon_Potion_Lesser_Prayer.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T2_Lesser_Prayer.json",
+          "category": "Consumables/Potions",
+          "description": "Increases XP gain for the Prayer skill.",
           "weight": 1.0
         },
         {
@@ -3932,6 +4518,16 @@
           "weight": 1.0
         },
         {
+          "name": "Super Focused Prayer Potion",
+          "itemData": "3SraPEZuQDbNpXmsAgCp0w",
+          "maxStack": 50,
+          "iconPath": "/shared/icons/T_Icon_Potion_Super_Focused_Prayer.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T4_Super_Prayer.json",
+          "category": "Consumables/Potions",
+          "description": "Increases XP gain for the Prayer skill.",
+          "weight": 1.0
+        },
+        {
           "name": "Weak Focused Agility Potion",
           "itemData": "7w8X70Js0v6MxTenuDRGSg",
           "maxStack": 50,
@@ -3939,6 +4535,16 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/Items/Potions/ITEM_Consumable_Potion_Focused_T1_Weak_Agility.json",
           "category": "Consumables/Potions",
           "description": "Increases XP gain for the Agility skill.",
+          "weight": 1.0
+        },
+        {
+          "name": "Weak Focused Prayer Potion",
+          "itemData": "Onb28EOc0pAKIWy4Lgg7aw",
+          "maxStack": 50,
+          "iconPath": "/shared/icons/T_Icon_Potion_Weak_Prayer.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T1_Weak_Prayer.json",
+          "category": "Consumables/Potions",
+          "description": "Increases XP gain for the Prayer skill.",
           "weight": 1.0
         },
         {
@@ -4035,6 +4641,26 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/Items/Tomes/ITEM_Consumable_Tome_Tier2_Agility.json",
           "category": "Consumables/Tomes",
           "description": "A book filled with knowledge on how to move more efficiently. Awards a decent amount of Agility XP. ",
+          "weight": 2.0
+        },
+        {
+          "name": "Tome of Artisan - Vol 1",
+          "itemData": "llpKZU92JhzHdva7AC5vqw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Skill_Tome_Artisan.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Consumables/Tomes/ITEM_Consumable_Tome_Tier1_Artisan.json",
+          "category": "Consumables/Tomes",
+          "description": "A book filled with knowledge about how to craft tools and equipment. Awards a small amount of Artisan XP. ",
+          "weight": 2.0
+        },
+        {
+          "name": "Tome of Artisan - Vol 2",
+          "itemData": "Oom9EkKGmERNFOWbQDqK-A",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Skill_Tome_Artisan.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Consumables/Tomes/ITEM_Consumable_Tome_Tier2_Artisan.json",
+          "category": "Consumables/Tomes",
+          "description": "A book filled with knowledge about how to craft tools and equipment. Awards a decent amount of Artisan XP. ",
           "weight": 2.0
         },
         {
@@ -4178,6 +4804,26 @@
           "weight": 2.0
         },
         {
+          "name": "Tome of Prayer - Vol 1",
+          "itemData": "KCRwsEoEym4aj_GhoJQC-A",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Skill_Tome_Prayer.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Tomes/ITEM_Consumable_Tome_Tier1_Prayer.json",
+          "category": "Consumables/Tomes",
+          "description": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP.",
+          "weight": 2.0
+        },
+        {
+          "name": "Tome of Prayer - Vol 2",
+          "itemData": "BG3M0U6N175bxb-Lytvo3w",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Skill_Tome_Prayer.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Tomes/ITEM_Consumable_Tome_Tier2_Prayer.json",
+          "category": "Consumables/Tomes",
+          "description": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP.",
+          "weight": 2.0
+        },
+        {
           "name": "Tome of Ranged - Vol 1",
           "itemData": "44ZDU03461OXgqSqIMb2IA",
           "maxStack": 99,
@@ -4235,26 +4881,6 @@
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Consumables/Tomes/ITEM_Consumable_Tome_Tier2_Woodcutting.json",
           "category": "Consumables/Tomes",
           "description": "A book filled with knowledge about how best to chop down trees. Awards a decent amount of Woodcutting XP. ",
-          "weight": 2.0
-        },
-        {
-          "name": "Tome of the Artisan - Vol 1",
-          "itemData": "llpKZU92JhzHdva7AC5vqw",
-          "maxStack": 99,
-          "iconPath": "/shared/icons/T_Icon_Skill_Tome_Artisan.png",
-          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Consumables/Tomes/ITEM_Consumable_Tome_Tier1_Artisan.json",
-          "category": "Consumables/Tomes",
-          "description": "A book filled with knowledge about how to craft tools and equipment. Awards a small amount of Artisan XP. ",
-          "weight": 2.0
-        },
-        {
-          "name": "Tome of the Artisan - Vol 2",
-          "itemData": "Oom9EkKGmERNFOWbQDqK-A",
-          "maxStack": 99,
-          "iconPath": "/shared/icons/T_Icon_Skill_Tome_Artisan.png",
-          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Consumables/Tomes/ITEM_Consumable_Tome_Tier2_Artisan.json",
-          "category": "Consumables/Tomes",
-          "description": "A book filled with knowledge about how to craft tools and equipment. Awards a decent amount of Artisan XP. ",
           "weight": 2.0
         },
         {
@@ -4594,7 +5220,7 @@
           "weight": 0.5
         },
         {
-          "name": "Burnt Watermelon",
+          "name": "Burnt Watermelon Jerky",
           "itemData": "atK88UfDNGTVALumf_S7yw",
           "maxStack": 99,
           "iconPath": "/shared/icons/T_Icon_Watermelon_Jerky.png",
@@ -5336,13 +5962,13 @@
           "weight": 0.1
         },
         {
-          "name": "Fang Arrow",
+          "name": "Bone Arrow",
           "itemData": "2vSF4Se4MkWaZG0pHYcb8g",
           "maxStack": 999,
           "iconPath": "/shared/icons/T_Arrows_Bone.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Ammo/ITEM_Ammo_Arrows_Bone_Bodkin.json",
           "category": "Materials/Ammo",
-          "description": "Arrows with tips carved from animal fangs. ",
+          "description": "Arrows with tips carved from bones. ",
           "powerLevel": 2,
           "vitalShield": 0
         },
@@ -5397,16 +6023,6 @@
           "weight": 0.5
         },
         {
-          "name": "Animal Bone",
-          "itemData": "EnjZ-B1MLkuduCRe1oLNQw",
-          "maxStack": 99,
-          "iconPath": "/shared/icons/T_Icon_Animal_Bone.png",
-          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_AnimalBone.json",
-          "category": "Materials/Animal",
-          "description": "A sturdy bone from a sizeable creature.",
-          "weight": 1.0
-        },
-        {
           "name": "Animal Hide",
           "itemData": "ND81bEI1UktxBZK6a1kPtg",
           "maxStack": 99,
@@ -5443,7 +6059,8 @@
           "iconPath": "/shared/icons/T_Icon_Black_Dragon_Hide.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/ScornedWilderness/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Hide_Dragon_Black.json",
           "category": "Materials/Animal",
-          "description": "Obtained by felling black dragons. Can be processed at the tannery. "
+          "description": "Obtained by felling black dragons. Can be processed at the tannery. ",
+          "weight": 0.3
         },
         {
           "name": "Blue Dragon Leather",
@@ -5484,6 +6101,15 @@
           "category": "Materials/Animal",
           "description": "Obtained from felling lesser blue dragons. Can be processed at the tannery. ",
           "weight": 1.2
+        },
+        {
+          "name": "Bones",
+          "itemData": "EnjZ-B1MLkuduCRe1oLNQw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Bone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_AnimalBone.json",
+          "category": "Materials/Animal",
+          "weight": 1.0
         },
         {
           "name": "Coarse Animal Fur",
@@ -5828,7 +6454,7 @@
           "iconPath": "/shared/icons/T_Icon_Sacred_Oil.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_SacredOil.json",
           "category": "Materials/Animal",
-          "description": "Made from combining necrotic bonemeal and ectoplasm. Used as a crafting component.",
+          "description": "A sanctified oil used in Offering Rituals to moderately boost Prayer experience.",
           "weight": 1.0
         },
         {
@@ -5842,13 +6468,12 @@
           "weight": 0.2
         },
         {
-          "name": "Small Animal Fang",
+          "name": "Small Bones",
           "itemData": "EWuEEEhBQ59daI2TL5y9YQ",
           "maxStack": 99,
-          "iconPath": "/shared/icons/T_Icon_Animal_Fang.png",
+          "iconPath": "/shared/icons/T_Icon_SmallBone.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Fang.json",
           "category": "Materials/Animal",
-          "description": "Sharp little teeth used in weaponry.",
           "weight": 0.25
         },
         {
@@ -5895,7 +6520,7 @@
           "name": "Undead Bone",
           "itemData": "wEJ4yUvsp9EeQvK1IvMN9g",
           "maxStack": 99,
-          "iconPath": "/shared/icons/T_Icon_Undead_Bone.png",
+          "iconPath": "/shared/icons/T_Icon_BoneUndead.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Bone_Undead.json",
           "category": "Materials/Animal",
           "description": "Dropped from the restless dead. Use as a crafting material, or process at a grindstone.",
@@ -5933,6 +6558,229 @@
           "weight": 1.0
         },
         {
+          "name": "res_ashes",
+          "itemData": "IOydQkcqBkgkm4GgyVm1jQ",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ash.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ashes.json",
+          "category": "Materials/Animal",
+          "weight": 0.1
+        },
+        {
+          "name": "res_ashes_burnt",
+          "itemData": "n2ymrkiDqO8JiGSOeGk_jw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_BurntAshes.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ashes_Burnt.json",
+          "category": "Materials/Animal",
+          "weight": 0.1
+        },
+        {
+          "name": "res_ashes_infernal",
+          "itemData": "aHRchEpNQg24yi27_8TjPQ",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_InfernalAshes.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ashes_Infernal.json",
+          "category": "Materials/Animal",
+          "weight": 0.1
+        },
+        {
+          "name": "res_bones_big",
+          "itemData": "dgqn8UTV2NWkYrmZcrvhAA",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_BigBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Bones_Big.json",
+          "category": "Materials/Animal",
+          "weight": 1.5
+        },
+        {
+          "name": "res_bones_dragon",
+          "itemData": "VvVWZkpDS_rgi7G5QQ_c2w",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_DragonBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Bones_Dragon.json",
+          "category": "Materials/Animal",
+          "weight": 2.0
+        },
+        {
+          "name": "res_bones_dragon_superior",
+          "itemData": "vWdcjEgUXRRn35-ay4FDBA",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_SuperiorDragonBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Bones_Dragon_Superior.json",
+          "category": "Materials/Animal",
+          "weight": 3.0
+        },
+        {
+          "name": "res_bones_titan",
+          "itemData": "Ioy33kIKtaW2rc2q9KPqUw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_TitanBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Bones_Titan.json",
+          "category": "Materials/Animal",
+          "weight": 2.0
+        },
+        {
+          "name": "res_ensouled_ashes_demon",
+          "itemData": "f5hq3E1_wZHHCNSk9oY5iw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_Ashes.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Ashes_Demon.json",
+          "category": "Materials/Animal",
+          "powerLevel": 6,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_ashes_kalphite",
+          "itemData": "PQcXTkFKahFv7JmobxLrcA",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_Ashes.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Ashes_Kalphite.json",
+          "category": "Materials/Animal",
+          "powerLevel": 7,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_ashes_kothaar",
+          "itemData": "F5B1H0xW_LOlD5KitxUx-A",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_Ashes.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Ashes_KotHaar.json",
+          "category": "Materials/Animal",
+          "powerLevel": 7,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_cow",
+          "itemData": "YlJpj0Y6BijfhtKF9LFmuA",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_Bone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Cow.json",
+          "category": "Materials/Animal",
+          "powerLevel": 1,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_dragon_black",
+          "itemData": "0LoTc0tTRlEu_L2qiiIBsA",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_DragonBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Dragon_Black.json",
+          "category": "Materials/Animal",
+          "powerLevel": 8,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_dragon_blue",
+          "itemData": "0KGPqUEkckH-_ZOyXeFcmQ",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_DragonBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Dragon_Blue.json",
+          "category": "Materials/Animal",
+          "powerLevel": 6,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_dragon_green",
+          "itemData": "EbX9f00In7PfzvS5D6dgVg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_DragonBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Dragon_Green.json",
+          "category": "Materials/Animal",
+          "powerLevel": 5,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_dragon_red",
+          "itemData": "n489XkGkHYQBCperFilRxQ",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_DragonBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Dragon_Red.json",
+          "category": "Materials/Animal",
+          "powerLevel": 7,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_garou",
+          "itemData": "5sAlJEp9KYg_2SWkvPLh8A",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_Bone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Garou.json",
+          "category": "Materials/Animal",
+          "powerLevel": 3,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_goblin",
+          "itemData": "M0tGzk24cObj1FynzF7MPA",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_Bone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Goblin.json",
+          "category": "Materials/Animal",
+          "powerLevel": 2,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_rat_king",
+          "itemData": "anvfiUDX5R1zEIi1ON_zug",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_Bone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Rat_King.json",
+          "category": "Materials/Animal",
+          "powerLevel": 2,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_skeleton",
+          "itemData": "EvDsm0cY4yffcRuZwGlDVw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_BoneUndead.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Skeleton.json",
+          "category": "Materials/Animal",
+          "powerLevel": 5,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_thane",
+          "itemData": "UkXeq0hGa_QolRqLGDLhzQ",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_BigBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Thane.json",
+          "category": "Materials/Animal",
+          "powerLevel": 4,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_zamorakian",
+          "itemData": "NKPi_UJtW_O48AiackLIrg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_Bone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Zamorakian.json",
+          "category": "Materials/Animal",
+          "powerLevel": 6,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_zogre",
+          "itemData": "OSnIv0D_p6n-oA27iM5QFw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_BigBone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Zogre.json",
+          "category": "Materials/Animal",
+          "powerLevel": 5,
+          "weight": 0.1
+        },
+        {
+          "name": "res_ensouled_bones_zombie",
+          "itemData": "xeqTL0CB0N2zAuWeYzTxHw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ensouled_BoneUndead.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Ensouled_Bones_Zombie.json",
+          "category": "Materials/Animal",
+          "powerLevel": 5,
+          "weight": 0.1
+        },
+        {
           "name": "Raw Armoured Catfish",
           "itemData": "FTOJfkqIZ64ZzEK1pliPAQ",
           "maxStack": 99,
@@ -5942,6 +6790,24 @@
           "description": "Should be de-shelled before being braised.",
           "powerLevel": 4,
           "weight": 4.5
+        },
+        {
+          "name": "res_incense_stick_aromatic",
+          "itemData": "sOkM8k3pXBCVghOrgzaL_w",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Incense_Sticks_Aromatic.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/AromaticIncenseSticks/ITEM_Resources_IncenseStick_Aromatic.json",
+          "category": "Materials/AromaticIncenseSticks",
+          "weight": 0.2
+        },
+        {
+          "name": "res_aromatic_oil",
+          "itemData": "iHRWkUP9CuwQ-t-8_amHyw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Aromatic_Insence_Oil.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/AromaticOil/ITEM_Resources_AromaticOil.json",
+          "category": "Materials/AromaticOil",
+          "weight": 1.0
         },
         {
           "name": "Anchovy Bait",
@@ -6112,7 +6978,7 @@
           "iconPath": "/shared/icons/T_icon_Wooden_Bucket.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Bucket/ITEM_Bucket_Compost.json",
           "category": "Materials/Bucket",
-          "description": "{HeldContainerDescription}\r\n\r\nA wooden bucket used to carry a variety of Compost. Pour it's contents out over a Farming Plot to Fertilize your plants!",
+          "description": "{HeldContainerDescription}\r\n\r\nA wooden bucket used to carry a variety of Compost. Pour its contents out over a Farming Plot to Fertilize your plants!",
           "weight": 5.5,
           "vitalShield": 0
         },
@@ -6123,7 +6989,7 @@
           "iconPath": "/shared/icons/T_Icon_Large_Compost_Bucket_New.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Bucket/ITEM_Bucket_Compost_Big.json",
           "category": "Materials/Bucket",
-          "description": "{HeldContainerDescription}\r\n\r\nAn upgraded wooden bucket with room for extra Compost. Fewer trips, more fertilizing \u2014 just try not to strain your back! Pour its contents over a Farming Plot to Fertilize your plants.",
+          "description": "{HeldContainerDescription}\r\n \r\nAn upgraded wooden bucket with room for extra Compost. Fewer trips, more fertilizing \u2014 just try not to strain your back! Pour its contents over a Farming Plot to Fertilize your plants.",
           "weight": 6.0,
           "vitalShield": 0
         },
@@ -6224,6 +7090,16 @@
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Components/ITEM_Resources_BronzeLimbs.json",
           "category": "Materials/Components",
           "description": "A pair of bronze crossbow limbs. Used in crafting a Bronze Crossbow.",
+          "weight": 4.5
+        },
+        {
+          "name": "Disgleiried Crossbow Limbs",
+          "itemData": "F-I7mEyCDFxMEg2KOI5d9g",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Crossbow_Arms_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Items/Components/ITEM_Resources_LULimbs.json",
+          "category": "Materials/Components",
+          "description": "A pair of elven crossbow limbs. Essential for creating a Disgleiried crossbow. ",
           "weight": 4.5
         },
         {
@@ -6404,6 +7280,14 @@
           "weight": 1.0
         },
         {
+          "name": "res_bar_runite_old",
+          "itemData": "E2DTRcCjREud9vBrNm4wfA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Placeholder.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Deleted/ITEM_Resources_RuniteBar.json",
+          "category": "Materials/Deleted"
+        },
+        {
           "name": "res_gem_emerald_deleted",
           "itemData": "nHQY00bMhzQL3Iare7lYgg",
           "maxStack": 99,
@@ -6567,6 +7451,42 @@
           "vitalShield": 0
         },
         {
+          "name": "res_incense_stick_elegant",
+          "itemData": "HFgBqkV2fnqBGJOFjVP-Ow",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Incense_Sticks_Elegant.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/ElegantIncenseSticks/ITEM_Resources_IncenseStick_Elegant.json",
+          "category": "Materials/ElegantIncenseSticks",
+          "weight": 0.2
+        },
+        {
+          "name": "res_elegant_oil",
+          "itemData": "E2-ovEISMW8WJ9SaeU0pWA",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Elegant_Incense_Oil.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/ElegantOil/ITEM_Resources_ElegantOil.json",
+          "category": "Materials/ElegantOil",
+          "weight": 1.0
+        },
+        {
+          "name": "res_elixir",
+          "itemData": "HSRtCUwhqndp7BeO6_s7Lg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Elixir.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/Elixir/ITEM_Resources_Elixir.json",
+          "category": "Materials/Elixir",
+          "weight": 1.0
+        },
+        {
+          "name": "res_elixir_holy",
+          "itemData": "4_Wf8koBZFD56bCMFdxkOA",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_HolyElixir.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/ElixirHoly/ITEM_Resources_Elixir_Holy.json",
+          "category": "Materials/ElixirHoly",
+          "weight": 1.0
+        },
+        {
           "name": "Pescaling Amulet",
           "itemData": "knyimkh9Kk1g40ClZOEXMg",
           "maxStack": 1,
@@ -6627,7 +7547,7 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_Pristine_Beltfish.json",
           "category": "Materials/Fish",
           "description": "A basically perfect beltfish.",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 5.0
         },
         {
@@ -6638,7 +7558,7 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_Pristine_DesertSole.json",
           "category": "Materials/Fish",
           "description": "A rather fetching looking desert sole, ideal for display.",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 5.0
         },
         {
@@ -6649,7 +7569,7 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_Pristine_Monkfish.json",
           "category": "Materials/Fish",
           "description": "Blimey. That's a big one.",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 5.0
         },
         {
@@ -6660,7 +7580,7 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_Beltfish.json",
           "category": "Materials/Fish",
           "description": "You half expect it to start wriggling again.",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 2.5
         },
         {
@@ -6671,7 +7591,7 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_DesertSole.json",
           "category": "Materials/Fish",
           "description": "A raw desert sole, smelling rather ripe.",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 2.5
         },
         {
@@ -6682,7 +7602,7 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_Monkfish.json",
           "category": "Materials/Fish",
           "description": "Your mouth waters just looking at it.",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 2.5
         },
         {
@@ -6712,7 +7632,7 @@
           "iconPath": "/shared/icons/T_Icon_Fish_Bawling_Beltfish.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_Beltfish_ReelDowner.json",
           "category": "Materials/Fish",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 5.0
         },
         {
@@ -6722,7 +7642,7 @@
           "iconPath": "/shared/icons/T_Icon_Fish_Depressed_Desert_Sole.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_DesertSole_ReelDowner.json",
           "category": "Materials/Fish",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 5.0
         },
         {
@@ -6742,7 +7662,7 @@
           "iconPath": "/shared/icons/T_Icon_Fish_Pristine_Bawling_Beltfish.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_Pristine_Beltfish_ReelDowner.json",
           "category": "Materials/Fish",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 5.0
         },
         {
@@ -6752,7 +7672,7 @@
           "iconPath": "/shared/icons/T_Icon_Fish_Pristine_Depressed_Desert_Sole.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Fish/ITEM_Resources_Fish_Raw_Pristine_DesertSole_ReelDowner.json",
           "category": "Materials/Fish",
-          "powerLevel": 7,
+          "powerLevel": 4,
           "weight": 5.0
         },
         {
@@ -7124,6 +8044,20 @@
           "vitalShield": 0
         },
         {
+          "name": "Blue Partyhat",
+          "itemData": "HMw47ke0I6QBuWG7KMZnrA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_PartyHat_Blue_1.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_Head_PartyHat_Blue.json",
+          "category": "Materials/Head",
+          "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+          "baseDurability": 500,
+          "powerLevel": 1,
+          "weight": 1.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
           "name": "Chef's Hat",
           "itemData": "SMdFlkruGF9Xveyh1Lz0lw",
           "maxStack": 1,
@@ -7162,6 +8096,20 @@
           "baseDurability": 1250,
           "powerLevel": 1,
           "weight": 2.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Green Partyhat",
+          "itemData": "zEoy5U5wr0qqkrWYFCCfuw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_PartyHat_Green_1.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_Head_PartyHat_Green.json",
+          "category": "Materials/Head",
+          "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+          "baseDurability": 500,
+          "powerLevel": 1,
+          "weight": 1.0,
           "equipment": "Head",
           "vitalShield": 0
         },
@@ -7205,6 +8153,34 @@
           "vitalShield": 0
         },
         {
+          "name": "Purple Partyhat",
+          "itemData": "Qt-wiEOqzIeNbqa-KOYrGA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_PartyHat_Purple_1.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_Head_PartyHat_Purple.json",
+          "category": "Materials/Head",
+          "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+          "baseDurability": 500,
+          "powerLevel": 1,
+          "weight": 1.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Red Partyhat",
+          "itemData": "PsztWUW1zE6l3Y-ent_VNA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_PartyHat_Red_1.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_Head_PartyHat_Red.json",
+          "category": "Materials/Head",
+          "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+          "baseDurability": 500,
+          "powerLevel": 1,
+          "weight": 1.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
           "name": "Shroud Of Noggin",
           "itemData": "xuoyTUAlufgRGmy9Kr2hDw",
           "maxStack": 1,
@@ -7212,6 +8188,34 @@
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_Head_SpectralBagOfNoggin.json",
           "category": "Materials/Head",
           "description": "A ghostly sackcloth mask. Reduces Wither buildup while worn.",
+          "baseDurability": 500,
+          "powerLevel": 1,
+          "weight": 1.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "White Partyhat",
+          "itemData": "-Jqid0sfFAxG7_y34IbeGg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_PartyHat_White_1.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_Head_PartyHat_White.json",
+          "category": "Materials/Head",
+          "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+          "baseDurability": 500,
+          "powerLevel": 1,
+          "weight": 1.0,
+          "equipment": "Head",
+          "vitalShield": 0
+        },
+        {
+          "name": "Yellow Partyhat",
+          "itemData": "Re-Rv0knHJfABCqymJLpGA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_PartyHat_Yellow_1.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Head/ITEM_Armour_Head_PartyHat_Yellow.json",
+          "category": "Materials/Head",
+          "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
           "baseDurability": 500,
           "powerLevel": 1,
           "weight": 1.0,
@@ -7318,6 +8322,24 @@
           "description": "Cooked on an anvil. Which may or may not be a red herring.",
           "powerLevel": 3,
           "weight": 1.0
+        },
+        {
+          "name": "res_holywater",
+          "itemData": "cCW-ZEBY-JuR90KyJ83_ww",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_HolyWater.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/HolyWater/ITEM_Resources_HolyWater.json",
+          "category": "Materials/HolyWater",
+          "weight": 1.0
+        },
+        {
+          "name": "res_incense_stick",
+          "itemData": "01axf03HXwUG_hO8st8A_A",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Incense_Sticks.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/IncenseSticks/ITEM_Resources_IncenseStick.json",
+          "category": "Materials/IncenseSticks",
+          "weight": 0.2
         },
         {
           "name": "Raw Infernal Eel",
@@ -7610,8 +8632,8 @@
           "iconPath": "/shared/icons/T_Icon_Unholy_Symbol.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/DowdunReach/Content/Gameplay/Character/Player/Equipment/Jewellery/ITEM_Trinket_Unholy_Symbol.json",
           "category": "Materials/Jewellery",
-          "description": "A necklace that proudlty displays the Zamorak symbol. Don't wear it to church.",
-          "baseDurability": 2500,
+          "description": "A necklace that proudly displays the Zamorak symbol. Don't wear it to church.",
+          "baseDurability": 24000,
           "weight": 2.0,
           "equipment": "Jewellery",
           "vitalShield": 0
@@ -7636,7 +8658,7 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Character/Player/Equipment/Jewelry/ITEM_Trinket_Iconic_Skills_Necklace.json",
           "category": "Materials/Jewelry",
           "description": "Provides a small chance to get extra resources when gathering them in the world.",
-          "baseDurability": 2500,
+          "baseDurability": 32000,
           "weight": 2.0,
           "vitalShield": 0
         },
@@ -7665,6 +8687,18 @@
           "vitalShield": 0
         },
         {
+          "name": "Holy Symbol",
+          "itemData": "dmzh6EScb3UIBve7o5D5VQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Holy_Symbol.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Jewlery/ITEM_Trinket_Holy_Symbol.json",
+          "category": "Materials/Jewlery",
+          "description": "A necklace that proudly displays the Saradomin symbol.",
+          "baseDurability": 24000,
+          "weight": 1.0,
+          "vitalShield": 0
+        },
+        {
           "name": "Inspiring Ring of Agility",
           "itemData": "5kDKqUKN-DPKZQi97nYTCw",
           "maxStack": 1,
@@ -7674,6 +8708,51 @@
           "description": "This item loses durability over time when equipped.",
           "baseDurability": 32000,
           "weight": 1.0
+        },
+        {
+          "name": "Inspiring Ring of Prayer",
+          "itemData": "0ynRhkDJnnMLzyK63A5YZQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Ring_Inspiring.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Jewlery/ITEM_Trinket_Inspiring_Prayer.json",
+          "category": "Materials/Jewlery",
+          "description": "This item loses durability over time when equipped.",
+          "baseDurability": 32000,
+          "weight": 1.0
+        },
+        {
+          "name": "Ring of Devotion",
+          "itemData": "vYS0eUTXGtUFaxiie2ObCw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Ring_of_Devotion.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Jewlery/ITEM_Trinket_Ring_of_Devotion.json",
+          "category": "Materials/Jewlery",
+          "description": "A must have ring for any devotee.",
+          "baseDurability": 12000,
+          "weight": 1.0
+        },
+        {
+          "name": "Ring of Retribution",
+          "itemData": "xcnq1U73KR20rF2sDkvk9A",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Ring_of_Retribuition.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Jewlery/ITEM_Trinket_Ring_of_Retribution.json",
+          "category": "Materials/Jewlery",
+          "description": "A ring filled with fury it can barely contain.",
+          "baseDurability": 1,
+          "weight": 1.0
+        },
+        {
+          "name": "Symbol of Balance",
+          "itemData": "NtCE1UMsdeSq8POH-hpEdw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Symbol_of_Balance.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Jewlery/ITEM_Trinket_Symbol_of_Balance.json",
+          "category": "Materials/Jewlery",
+          "description": "A necklace that proudly displays the Guthix symbol.",
+          "baseDurability": 24000,
+          "weight": 1.0,
+          "vitalShield": 0
         },
         {
           "name": "Primordial Heart",
@@ -7791,6 +8870,17 @@
           "weight": 1.0
         },
         {
+          "name": "Ceridwen's Lyre",
+          "itemData": "LuPCBE0jS5ci8KO-IbcoIw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Lyre_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Lyre/ITEM_Lyre.json",
+          "category": "Materials/Lyre",
+          "description": "A lyre attuned to the songstones and fairy rings of Disgleiried.",
+          "weight": 5.0,
+          "vitalShield": 0
+        },
+        {
           "name": "Bone Club",
           "itemData": "djtTEkaTg3ARdre_xsNXCg",
           "maxStack": 1,
@@ -7815,6 +8905,17 @@
           "powerLevel": 4,
           "weight": 15.0,
           "vitalShield": 0
+        },
+        {
+          "name": "Ascension Shard 6",
+          "itemData": "6hDDS0E5hHRfaXCv_VVWGQ",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Upgrade_Core_small_Pink.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Magic/ITEM_Resources_T6_Upgrade_Shard.json",
+          "category": "Materials/Magic",
+          "description": "Used to craft a Tier 6 Ascension Core.",
+          "powerLevel": 6,
+          "weight": 0.1
         },
         {
           "name": "Rune Essence",
@@ -8065,16 +9166,6 @@
           "category": "Materials/Metal",
           "description": "Scraps of mithril that can be smelted into more useful bars. ",
           "weight": 1.2
-        },
-        {
-          "name": "Rune Bar",
-          "itemData": "E2DTRcCjREud9vBrNm4wfA",
-          "maxStack": 99,
-          "iconPath": "/shared/icons/T_Resources_IronIngot.png",
-          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Metal/ITEM_Resources_RuniteBar.json",
-          "category": "Materials/Metal",
-          "description": "A magically resonant metal used for crafting weapons and armour.",
-          "weight": 4.5
         },
         {
           "name": "Silver Bar",
@@ -8358,6 +9449,15 @@
           "weight": 1.0
         },
         {
+          "name": "Harmonised Crystal",
+          "itemData": "i8l0v0Vq3ew1N1epyNBJyg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Harmonised_Crystal_Fragment.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Items/Resources/Mineral/ITEM_Resources_Mineral_LU_Crystals.json",
+          "category": "Materials/Mineral",
+          "description": "The currency of the elves of Disgleiried. Can be used to barter for goods."
+        },
+        {
           "name": "Limestone",
           "itemData": "Bl-NTEpc9Mdkr_-BfBT_jA",
           "maxStack": 99,
@@ -8368,7 +9468,7 @@
           "weight": 1.5
         },
         {
-          "name": "Luminite Ore",
+          "name": "Luminite",
           "itemData": "-HOWn07hphZ-nGKN52Ohqg",
           "maxStack": 99,
           "iconPath": "/shared/icons/T_Icon_Luminute_Ore.png",
@@ -8447,16 +9547,6 @@
           "weight": 2.0
         },
         {
-          "name": "Ascension Core",
-          "itemData": "o6DnPkaZXSenA3eEK7bxgw",
-          "maxStack": 99,
-          "iconPath": "/shared/icons/T_Icon_Nightmare_Crucible_Keys_01_Orange.png",
-          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Misc/ITEM_Resources_T8_Upgrade_Core.json",
-          "category": "Materials/Misc",
-          "description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 7 to Power Level 8.",
-          "powerLevel": 8
-        },
-        {
           "name": "Ascension Core 4",
           "itemData": "nU6Fg0T66QR19Q66XKbv8Q",
           "maxStack": 99,
@@ -8501,6 +9591,16 @@
           "weight": 0.3
         },
         {
+          "name": "Ascension Core 8",
+          "itemData": "o6DnPkaZXSenA3eEK7bxgw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Nightmare_Crucible_Keys_01_Orange.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Misc/ITEM_Resources_T8_Upgrade_Core.json",
+          "category": "Materials/Misc",
+          "description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 7 to Power Level 8.",
+          "powerLevel": 8
+        },
+        {
           "name": "Ascension Shard",
           "itemData": "RzZ0JUvCjt1tbQK8WWQxxA",
           "maxStack": 99,
@@ -8533,17 +9633,6 @@
           "weight": 0.1
         },
         {
-          "name": "Ascension Shard 6",
-          "itemData": "6hDDS0E5hHRfaXCv_VVWGQ",
-          "maxStack": 99,
-          "iconPath": "/shared/icons/T_Icon_Upgrade_Core_small_Pink.png",
-          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Misc/ITEM_Resources_T6_Upgrade_Shard.json",
-          "category": "Materials/Misc",
-          "description": "Used to craft a Tier 6 Ascension Core.",
-          "powerLevel": 6,
-          "weight": 0.1
-        },
-        {
           "name": "Ascension Shard 7",
           "itemData": "jV870UJVpUaRId6E8wQYVA",
           "maxStack": 99,
@@ -8571,7 +9660,8 @@
           "iconPath": "/shared/icons/T_Icon_Discorden_Residue.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/ScornedWilderness/Content/Gameplay/Items/Resources/Misc/ITEM_Resources_Residue_Discordent.json",
           "category": "Materials/Misc",
-          "description": "Obtained from creatures in Kuldra's Tower. A core component of vis cloth."
+          "description": "Obtained from creatures in Kuldra's Tower. A core component of vis cloth.",
+          "weight": 0.2
         },
         {
           "name": "Elder Curiosities",
@@ -8841,7 +9931,7 @@
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/UmbralSands/Content/Gameplay/Items/Resources/Plant/ITEM_Resources_Steak_Cactus.json",
           "category": "Materials/Plant",
           "description": "A moist and sweet botanical edible. It has a fresh floral fragrance.",
-          "powerLevel": 5,
+          "powerLevel": 4,
           "weight": 0.2
         },
         {
@@ -8853,6 +9943,16 @@
           "category": "Materials/Plant",
           "description": "A hearty plant native to the region. Can be spun into a durable thread.",
           "weight": 0.4
+        },
+        {
+          "name": "Evergreen Logs",
+          "itemData": "vufU20sF9QZmixGIUF9Nxg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Evergreen_Logs.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Items/Resources/Plant/ITEM_Resources_Wood_Evergreen.json",
+          "category": "Materials/Plant",
+          "description": "Cut from evergreen trees. Can be crafted into various equipment.",
+          "weight": 1.0
         },
         {
           "name": "Fibrous Pipe Cactus",
@@ -9370,7 +10470,8 @@
           "iconPath": "/shared/icons/T_Icon_Vis_Fibers.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/ScornedWilderness/Content/Gameplay/Items/Resources/Processed/ITEM_Resources_Fibres_Vis.json",
           "category": "Materials/Processed",
-          "description": "Spun on an advanced spinning wheel. Threads that can be spun into vis cloth on a loom."
+          "description": "Spun on an advanced spinning wheel. Threads that can be spun into vis cloth on a loom.",
+          "weight": 0.1
         },
         {
           "name": "Yew Plank",
@@ -9381,6 +10482,15 @@
           "category": "Materials/Processed",
           "description": "A milled piece of yew timber. ",
           "weight": 0.75
+        },
+        {
+          "name": "res_herb_ranarr",
+          "itemData": "v5tq2E7pjUiiHV299er-qw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Ranarr_Weed.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Plants/Ranarr/ITEM_Herb_Ranarr.json",
+          "category": "Materials/Ranarr",
+          "weight": 0.1
         },
         {
           "name": "Raw Salmon",
@@ -9608,6 +10718,16 @@
           "vitalShield": 0
         },
         {
+          "name": "Snape Grass Seeds",
+          "itemData": "1ehDYES_4j4hp8617h_9hg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon__Journal_Snape_Grass_Seeds.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Farming/Seeds/ITEM_Farming_Seed_SnapeGrass.json",
+          "category": "Materials/Seeds",
+          "description": "Equip and use these seeds to scatter them in a farming plot and start growing!\r\n\r\nBest planted in Fellhollow plots.",
+          "vitalShield": 0
+        },
+        {
           "name": "Swamp Weed Seeds",
           "itemData": "VbutMUHbEUrnNpGleFj_vw",
           "maxStack": 999,
@@ -9655,6 +10775,16 @@
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Farming/Seeds/ITEM_Farming_Seed_Wheat.json",
           "category": "Materials/Seeds",
           "description": "Equip and use them to scatter these into a farming plot and start growing!\r\n\r\nBest planted in Brynmoor plots.",
+          "vitalShield": 0
+        },
+        {
+          "name": "tool_farming_seed_ranarr",
+          "itemData": "8W6hsE1g8m2CyWW8ijTIkw",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon__Journal_Ranarr_Seeds.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Farming/Seeds/ITEM_Farming_Seed_Ranarr.json",
+          "category": "Materials/Seeds",
+          "description": "Equip and use these seeds to scatter them in a farming plot and start growing!\r\n\r\nBest planted in Umbral plots.",
           "vitalShield": 0
         },
         {
@@ -9706,6 +10836,19 @@
           "description": "Block and parry attacks steadily with this basic, dependable bronze shield.",
           "baseDurability": 1050,
           "powerLevel": 3,
+          "weight": 10.0,
+          "vitalShield": 0
+        },
+        {
+          "name": "Disgleiried Shield",
+          "itemData": "CKtfO0LiRDQBEOaEDZM1cw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Kite_Sheild_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Shield/ITEM_Shield_LU.json",
+          "category": "Materials/Shield",
+          "description": "An elegant shield, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
           "weight": 10.0,
           "vitalShield": 0
         },
@@ -9953,6 +11096,15 @@
           "description": "Schrodinger's shrimp: could end up burnt or fried.",
           "powerLevel": 2,
           "weight": 0.5
+        },
+        {
+          "name": "res_SnapeGrass",
+          "itemData": "DaOrdEr9ON8zvca36ALwzg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_SnapeGrass.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/Plants/SnapeGrass/ITEM_Resources_SnapeGrass.json",
+          "category": "Materials/SnapeGrass",
+          "weight": 0.1
         },
         {
           "name": "Coarse Thread",
@@ -10204,6 +11356,16 @@
           "vitalShield": 0
         },
         {
+          "name": "Ash Tree Seed",
+          "itemData": "Dqyg8089fY-CKreZQ-2pbg",
+          "maxStack": 999,
+          "iconPath": "/shared/icons/T_Icon_Ash_Tree_Seed.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Farming/TreePlanting/ITEM_Farming_TreeSeed_Pine.json",
+          "category": "Materials/TreePlanting",
+          "description": "Plant this directly into the ground to grow your own tree!",
+          "vitalShield": 0
+        },
+        {
           "name": "Maple Tree Seed",
           "itemData": "8oswskI2KOuVK3KUvU8cSw",
           "maxStack": 999,
@@ -10275,6 +11437,15 @@
           "description": "A dead undead eel. We suggest you braise it.",
           "powerLevel": 4,
           "weight": 2.5
+        },
+        {
+          "name": "res_undead_oil",
+          "itemData": "RM784kOhjNV8V4iOXMefMg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_UndeadOil.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/Items/ProcessedMaterials/UndeadOil/ITEM_Resources_UndeadOil.json",
+          "category": "Materials/UndeadOil",
+          "weight": 1.0
         },
         {
           "name": "Anima-infused Bark",
@@ -10424,6 +11595,14 @@
           "description": "A cape made for its looks more than any kind of magical potency. ",
           "equipment": "Cape",
           "vitalShield": 0
+        },
+        {
+          "name": "Bramblemead Cape",
+          "itemData": "M3lV70TtklsLma-1TT8h2g",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Cape_Bramblemead.png",
+          "sourcePath": "data/consumables/json/RSDragonwilds/Content/Gameplay/Items/Consumables/Patterns/Capes/DA_Consumable_Pattern_Armor_Cape_Bramblemead.json",
+          "category": "Plans"
         },
         {
           "name": "Chewed Blue Cloth",
@@ -11953,15 +13132,6 @@
           "description": "Remnants of a raiding party."
         },
         {
-          "name": "Queenslayer's Reward Pack",
-          "itemData": "Qu2GYkIkg9iUqTCc2maTyg",
-          "maxStack": 99,
-          "iconPath": "/shared/icons/T_Icon_Dragon_chest.png",
-          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/ScornedWilderness/Content/Gameplay/Items/Consumables/ITEM_Consumable_KuldraPack.json",
-          "category": "Tools",
-          "description": "Contains the spoils of your battle against Kuldra."
-        },
-        {
           "name": "Regicide Reward Pack",
           "itemData": "NfsDG0_3S4YQdcCD8_PjKA",
           "maxStack": 1,
@@ -12185,6 +13355,15 @@
           "category": "Tools/Misc",
           "description": "A collection of decoration plans.",
           "weight": 1.0
+        },
+        {
+          "name": "Queenslayer's Reward Pack",
+          "itemData": "Qu2GYkIkg9iUqTCc2maTyg",
+          "maxStack": 99,
+          "iconPath": "/shared/icons/T_Icon_Dragon_chest.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Consumables/Misc/ITEM_Consumable_KuldraPack.json",
+          "category": "Tools/Misc",
+          "description": "Contains the spoils of your battle against Kuldra."
         },
         {
           "name": "Restless Ghosts Reward Pack",
@@ -13456,7 +14635,7 @@
           "iconPath": "/shared/icons/T_Icon_Abyssal_Whip_Vestige.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/UniqueWeapons/Club/AbyssalWhip/ITEM_Club_AbyssalWhip.json",
           "category": "Weapons/AbyssalWhip",
-          "description": "It's... not quite finished.",
+          "description": "It's... not quite finished",
           "baseDurability": 1300,
           "powerLevel": 4,
           "weight": 4.5,
@@ -13590,6 +14769,32 @@
           "baseDurability": 1300,
           "powerLevel": 7,
           "weight": 15.0,
+          "vitalShield": 0
+        },
+        {
+          "name": "Disgleiried Longbow",
+          "itemData": "LahR9050cl06I6a12YFzOw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Longbow_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Bow/ITEM_Longbow_LU.json",
+          "category": "Weapons/Bow",
+          "description": "An elegant longbow, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
+          "weight": 15.0,
+          "vitalShield": 0
+        },
+        {
+          "name": "Disgleiried Shortbow",
+          "itemData": "PitRGURiIG0h9ySQwW55gQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Shortbow_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Bow/ITEM_Shortbow_LU.json",
+          "category": "Weapons/Bow",
+          "description": "An elegant shortbow, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
+          "weight": 10.0,
           "vitalShield": 0
         },
         {
@@ -13866,6 +15071,19 @@
           "vitalShield": 0
         },
         {
+          "name": "Disgleiried Crossbow",
+          "itemData": "nhonC0mP7QZyPZC3_v93Ow",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Crossbow_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Crossbow/ITEM_Crossbow_LU.json",
+          "category": "Weapons/Crossbow",
+          "description": "An elegant crossbow, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
+          "weight": 10.0,
+          "vitalShield": 0
+        },
+        {
           "name": "Dorgeshuun Crossbow",
           "itemData": "eWL0U0dnOlww-eCyIIbDFA",
           "maxStack": 1,
@@ -14004,6 +15222,19 @@
           "description": "A small blade forged from bronze, suitable for close combat.",
           "baseDurability": 1050,
           "powerLevel": 3,
+          "weight": 5.0,
+          "vitalShield": 0
+        },
+        {
+          "name": "Disgleiried Dagger",
+          "itemData": "GGM3fER1my0_PxiRGNQjRg",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Dagger_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Dagger/ITEM_Dagger_LU.json",
+          "category": "Weapons/Dagger",
+          "description": "An elegant dagger, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
           "weight": 5.0,
           "vitalShield": 0
         },
@@ -14172,6 +15403,19 @@
           "vitalShield": 0
         },
         {
+          "name": "Disgleiried Greataxe",
+          "itemData": "gVbXmEJzKkzicJ-z7QvQwQ",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Greataxe_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/GreatAxe/ITEM_Greataxe_LU.json",
+          "category": "Weapons/GreatAxe",
+          "description": "An elegant greataxe, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
+          "weight": 25.0,
+          "vitalShield": 0
+        },
+        {
           "name": "Iron Greataxe",
           "itemData": "d-s3s5ciWkSi_Q4p-XaMoA",
           "maxStack": 1,
@@ -14259,6 +15503,19 @@
           "description": "A two-handed bronze sword for those who prefer power over speed.",
           "baseDurability": 1050,
           "powerLevel": 3,
+          "weight": 25.0,
+          "vitalShield": 0
+        },
+        {
+          "name": "Disgleiried Greatsword",
+          "itemData": "kU5Lo0OoxY6FpLy7N591sA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_GreatSword_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/GreatSword/ITEM_Greatsword_LU.json",
+          "category": "Weapons/GreatSword",
+          "description": "An elegant greatsword, in the style of Disgleiried elves. ",
+          "baseDurability": 1900,
+          "powerLevel": 4,
           "weight": 25.0,
           "vitalShield": 0
         },
@@ -14354,6 +15611,19 @@
           "vitalShield": 0
         },
         {
+          "name": "Disgleiried Warhammer",
+          "itemData": "xqmorUtYrRzhFreT3AfroA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Warhammer_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Hammer/ITEM_Hammer_LU.json",
+          "category": "Weapons/Hammer",
+          "description": "An elegant warhammer, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
+          "weight": 25.0,
+          "vitalShield": 0
+        },
+        {
           "name": "Iron Warhammer",
           "itemData": "o9zzhev_YEulDWv5D8vI3A",
           "maxStack": 1,
@@ -14441,6 +15711,19 @@
           "description": "Crush your foes with this heavy, spiked bronze mace.",
           "baseDurability": 1050,
           "powerLevel": 3,
+          "weight": 15.0,
+          "vitalShield": 0
+        },
+        {
+          "name": "Disgleiried Mace",
+          "itemData": "vbk330Z0xpn4H6OTyvlapw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Mace_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Mace/ITEM_Mace_LU.json",
+          "category": "Weapons/Mace",
+          "description": "An elegant mace, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
           "weight": 15.0,
           "vitalShield": 0
         },
@@ -14640,6 +15923,19 @@
           "vitalShield": 0
         },
         {
+          "name": "Disgleiried Scimitar",
+          "itemData": "jUTMgkSVWCaTjz-2yRqAVA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Scimitar_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Scimitar/ITEM_Scimitar_LU.json",
+          "category": "Weapons/Scimitar",
+          "description": "An elegant scimitar, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
+          "weight": 15.0,
+          "vitalShield": 0
+        },
+        {
           "name": "Dragon Scimitar",
           "itemData": "PMrhcEKEQJlJR-WE16jbQA",
           "maxStack": 1,
@@ -14791,6 +16087,19 @@
           "category": "Weapons/Staff",
           "description": "A magical weapon fit for a Wizard.",
           "baseDurability": 1300,
+          "powerLevel": 4,
+          "weight": 15.0,
+          "vitalShield": 0
+        },
+        {
+          "name": "Disgleiried Staff",
+          "itemData": "aKU5qUN4IaoS8TKkEeOt0A",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Staff_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Staff/ITEM_Staff_LU.json",
+          "category": "Weapons/Staff",
+          "description": "An elegant staff in the style of Disgleiried elves.",
+          "baseDurability": 1900,
           "powerLevel": 4,
           "weight": 15.0,
           "vitalShield": 0
@@ -15004,6 +16313,19 @@
           "vitalShield": 0
         },
         {
+          "name": "Disgleiried Sword",
+          "itemData": "jgoMzEht0dE13lCYa_adQA",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Sword_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Sword/ITEM_Sword_LU.json",
+          "category": "Weapons/Sword",
+          "description": "An elegant sword, in the style of Disgleiried elves.",
+          "baseDurability": 1900,
+          "powerLevel": 4,
+          "weight": 15.0,
+          "vitalShield": 0
+        },
+        {
           "name": "Iron Sword",
           "itemData": "gFA3V8-Y5UGLPAtJKYNnTw",
           "maxStack": 1,
@@ -15121,6 +16443,19 @@
           "vitalShield": 0
         },
         {
+          "name": "Disgleiried Wand",
+          "itemData": "_QaWwEUTqVOhNz-6i_rN-Q",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/T_Icon_Wand_Elven.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/Luminance/Content/Gameplay/Character/Player/Equipment/Held/Wand/ITEM_Wand_LU.json",
+          "category": "Weapons/Wand",
+          "description": "An elegant wand, in the style of Disgleiried elves.",
+          "baseDurability": 900,
+          "powerLevel": 4,
+          "weight": 15.0,
+          "vitalShield": 0
+        },
+        {
           "name": "Kuldra's Wrath",
           "itemData": "XBAZB07ngrxSMm2o-Le-qw",
           "maxStack": 1,
@@ -15216,7 +16551,7 @@
           "iconPath": "/shared/icons/T_Icon_Rune_Earth.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Magic/ITEM_Rune_Earth.json",
           "category": "Runes",
-          "description": "A symbol of the earth's might, essential for earth-based magic. \r\n\r\nRunes are retained if you happen to die.",
+          "description": "Equippable as ammo when using a Magic Weapon (provided the required Skill Perk is unlocked).\r\n\r\nA symbol of the earth's might, essential for earth-based magic. \r\n\r\nRunes are retained if you happen to die.",
           "vitalShield": 0
         },
         {
@@ -15335,7 +16670,7 @@
           "iconPath": "/shared/icons/T_Arrows_Bone.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Ammo/ITEM_Ammo_Arrows_Bone_Bleed.json",
           "category": "Arrows",
-          "description": "Arrows with tips carved from animal fangs. ",
+          "description": "Arrows with tips carved from bones. ",
           "powerLevel": 2,
           "vitalShield": 0
         },
@@ -15346,7 +16681,7 @@
           "iconPath": "/shared/icons/T_Arrows_Bone.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Ammo/ITEM_Ammo_Arrows_Bone_Fire.json",
           "category": "Arrows",
-          "description": "Arrows with tips carved from animal fangs. ",
+          "description": "Arrows with tips carved from bones. ",
           "powerLevel": 2,
           "vitalShield": 0
         },
@@ -15428,6 +16763,17 @@
           "vitalShield": 0
         },
         {
+          "name": "Poisoned Bone Arrow",
+          "itemData": "NN7EB08_YDtZEeiIzRl1GQ",
+          "maxStack": 999,
+          "iconPath": "/shared/icons/T_Arrows_Bone.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Ammo/ITEM_Ammo_Arrows_Bone_Poison.json",
+          "category": "Arrows",
+          "description": "Arrows with tips carved from bones coated in Weapon Poison.",
+          "powerLevel": 2,
+          "vitalShield": 0
+        },
+        {
           "name": "Poisoned Bronze Arrow",
           "itemData": "Fypi50GPQu-8haahRVUasQ",
           "maxStack": 999,
@@ -15436,17 +16782,6 @@
           "category": "Arrows",
           "description": "Arrows with tips forged from bronze coated in Weapon Poison.",
           "powerLevel": 3,
-          "vitalShield": 0
-        },
-        {
-          "name": "Poisoned Fang Arrow",
-          "itemData": "NN7EB08_YDtZEeiIzRl1GQ",
-          "maxStack": 999,
-          "iconPath": "/shared/icons/T_Arrows_Bone.png",
-          "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Ammo/ITEM_Ammo_Arrows_Bone_Poison.json",
-          "category": "Arrows",
-          "description": "Arrows with tips carved from animal fangs coated in Weapon Poison.",
-          "powerLevel": 2,
           "vitalShield": 0
         },
         {
@@ -15478,7 +16813,7 @@
           "iconPath": "/shared/icons/T_Icon_Arrow_Steel.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Ammo/ITEM_Ammo_Arrows_Steel_Poison.json",
           "category": "Arrows",
-          "description": "Arrows with tips forged from steel coated in weapon poison.",
+          "description": "Arrows with tips forged from steel coated in Weapon Poison.",
           "powerLevel": 5,
           "vitalShield": 0
         },
@@ -15522,7 +16857,7 @@
           "iconPath": "/shared/icons/T_Icon_Arrow__Rune.png",
           "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/ScornedWilderness/Content/Gameplay/Character/Player/Equipment/Ammo/ITEM_Ammo_Arrows_rune_Poison.json",
           "category": "Arrows",
-          "description": "Arrows with tips forged from runite coated in poison.",
+          "description": "Arrows with tips forged from runite coated in Weapon Poison.",
           "powerLevel": 8,
           "vitalShield": 0
         },
@@ -16081,7 +17416,7 @@
           "iconPath": "/shared/icons/T_Icon_Envelope.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Key/PostBoxes/ITEM_Activity_PostBox_FH_Gatehouse.json",
           "category": "Quest",
-          "description": "Deliver to: Gate House - Silverthorn Keep - Fellhollow"
+          "description": "Deliver to: Gatehouse - Silverthorn Keep - Fellhollow"
         },
         {
           "name": "Fellhollow Letter",
@@ -16191,6 +17526,15 @@
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Key/ITEM_Quest_GreatBodyRobbery_Body_03.json",
           "category": "Quest",
           "description": "A pair of worryingly fresh goblin legs. Doctor Fenkenstrain will be interested in these. "
+        },
+        {
+          "name": "Guthix Statue Key",
+          "itemData": "BqLWwUw5eHZkHcGuQLwijw",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/Guthix_Orb_Texture.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/FutureMajorVersion/Content/Gameplay/Items/Resources/Key/ITEM_quest_Guthix_Orb.json",
+          "category": "Quest",
+          "description": "The Guthix Statue Awaits!"
         },
         {
           "name": "Human torso",
@@ -16435,6 +17779,15 @@
           "description": "One of three emblem keys required to unlock a statue."
         },
         {
+          "name": "Saradomin Statue Key",
+          "itemData": "FTORSUvbopYHUSKPrME51g",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/Saradomin_Orb.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/FutureMajorVersion/Content/Gameplay/Items/Resources/Key/ITEM_quest_Saradomin_Orb.json",
+          "category": "Quest",
+          "description": "The Saradomin Statue Awaits!"
+        },
+        {
           "name": "Scarecrow's Key",
           "itemData": "QgqqlUauXmB-HSuxNa3Zuw",
           "maxStack": 99,
@@ -16603,7 +17956,7 @@
           "iconPath": "/shared/icons/T_Icon_UMS_Letter.png",
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Key/PostBoxes/ITEM_Activity_PostBox_UmS_NightmareCrucible.json",
           "category": "Quest",
-          "description": "Deliver to: Mesa Camp - Alcarrid Oasis - Umbral Sands"
+          "description": "Deliver to: Nightmare Crucible - Alcarrid Oasis - Umbral Sands"
         },
         {
           "name": "Umbral Sands Letter",
@@ -16649,6 +18002,15 @@
           "sourcePath": "data/items/json/RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Velgar_Head.json",
           "category": "Quest",
           "description": "Proof of your triumph over the Dragon General. It's dripping blood all over, you should probably get rid of it..."
+        },
+        {
+          "name": "Zamorak Statue Key",
+          "itemData": "BnAc-0BzK7btrweqGWz70Q",
+          "maxStack": 1,
+          "iconPath": "/shared/icons/Zamorak_Orb.png",
+          "sourcePath": "data/items/json/RSDragonwilds/Plugins/GameFeatures/FutureMajorVersion/Content/Gameplay/Items/Resources/Key/ITEM_quest_Zamorak_Orb.json",
+          "category": "Quest",
+          "description": "The Zamorak Statue Awaits!"
         },
         {
           "name": "Zi's Core",

@@ -29,6 +29,35 @@
         "AssetPathName": "/Fishing/Art/Skeleton/NPC/Aquatic/Fish_Catfish_Armoured_01/SM_Fish_Catfish_Armoured_01.SM_Fish_Catfish_Armoured_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.15183258,
+          "Y": -49.381878,
+          "Z": 11.827241
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": 0.0,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -10.827241,
+          "Y": -101.873924,
+          "Z": -12.096725
+        },
+        "Max": {
+          "X": 10.827241,
+          "Y": 3.1101692,
+          "Z": 12.400391
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Rune_Fragment/SM_RuneEssence_Fragment_01.SM_RuneEssence_Fragment_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.53239155,
+          "Y": -0.046640873,
+          "Z": 1.9999999
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.82819,
+          "Y": -9.088461,
+          "Z": -0.99999994
+        },
+        "Max": {
+          "X": 12.892973,
+          "Y": 9.181742,
+          "Z": 18.655254
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

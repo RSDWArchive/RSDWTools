@@ -16,6 +16,10 @@
               "AssetPathName": "/DowdunReach/Gameplay/Items/Metal/ITEM_Resources_Salvage_Mithril.ITEM_Resources_Salvage_Mithril",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 2,
             "MaximumGrouping": 4,
@@ -33,6 +37,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/DowdunReach/Gameplay/Items/Animal/ITEM_Resources_Leather_Scraps_Draconic.ITEM_Resources_Leather_Scraps_Draconic",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -54,6 +62,10 @@
               "AssetPathName": "/DowdunReach/Gameplay/Items/Metal/ITEM_Resources_Salvage_BlackMetal.ITEM_Resources_Salvage_BlackMetal",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 2,
             "MaximumGrouping": 1,
@@ -71,6 +83,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/ITEM_Resources_Currency_DreamShard.ITEM_Resources_Currency_DreamShard",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 0,
@@ -92,6 +108,10 @@
               "AssetPathName": "/DowdunReach/Gameplay/Items/Metal/ITEM_Resources_BlackMetal_Scraps.ITEM_Resources_BlackMetal_Scraps",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 1,
             "MaximumGrouping": 1,
@@ -109,6 +129,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/Textiles/ITEM_Resources_Leather_Draconic.ITEM_Resources_Leather_Draconic",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 1,
@@ -150,6 +174,26 @@
       "StaticMesh": {
         "AssetPathName": "/DowdunReach/Art/Item/Resources/Zamorak_Napsack/SM_Zamorak_Napsack.SM_Zamorak_Napsack",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.07684803,
+          "Y": -1.000639,
+          "Z": 1.6672428
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.52168,
+          "Y": -14.434641,
+          "Z": -0.66724235
+        },
+        "Max": {
+          "X": 11.367984,
+          "Y": 16.435919,
+          "Z": 36.412514
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 99,
       "Weight": 1.0,

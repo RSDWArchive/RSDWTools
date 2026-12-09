@@ -34,14 +34,14 @@
         "ObjectName": "AnimSequence'A_PlayerM_Idle_Staff_Poses'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Staff/A_PlayerM_Idle_Staff_Poses.0"
       },
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
         "RowName": "Unarmed"
       },
       "DamageMultiplier": 6.8,
@@ -89,6 +89,35 @@
       "StaticMesh": {
         "AssetPathName": "/DowdunReach/Art/Skeleton/Weapons/Magic/Subjugation_Staff_2H_01/SM_Subjugation_Staff_2H_01.SM_Subjugation_Staff_2H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -21.5,
+          "Z": 10.0
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -18.5,
+          "Y": -9.0,
+          "Z": -129.0
+        },
+        "Max": {
+          "X": 18.5,
+          "Y": 9.0,
+          "Z": 86.0
+        },
+        "IsValid": 1
       },
       "PowerLevel": 6,
       "Weight": 15.0,

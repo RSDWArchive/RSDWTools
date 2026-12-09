@@ -30,6 +30,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Logs/Willow/SM_Chopped_Willow_log_01.SM_Chopped_Willow_log_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 1.959877,
+          "Z": 9.959456
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -9.59983,
+          "Y": -36.640797,
+          "Z": -8.964892
+        },
+        "Max": {
+          "X": 9.59983,
+          "Y": 40.56055,
+          "Z": 8.959456
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

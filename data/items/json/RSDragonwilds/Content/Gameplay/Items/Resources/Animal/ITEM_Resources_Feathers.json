@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Feather/SM_Feather_01.SM_Feather_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.7962606,
+          "Y": -0.91984844,
+          "Z": 4.702047
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -26.434475,
+          "Y": -8.411775,
+          "Z": -3.2979534
+        },
+        "Max": {
+          "X": 24.594776,
+          "Y": 4.819253,
+          "Z": 3.7020466
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

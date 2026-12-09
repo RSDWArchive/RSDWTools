@@ -16,6 +16,10 @@
               "AssetPathName": "/UmbralSands/Gameplay/Items/Resources/Misc/ITEM_Resources_Elder_Curiosities.ITEM_Resources_Elder_Curiosities",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 3,
             "MaximumGrouping": 1,
@@ -35,6 +39,10 @@
               "AssetPathName": "/UmbralSands/Gameplay/Items/Resources/Misc/ITEM_Resources_Obsidian_Device.ITEM_Resources_Obsidian_Device",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 1,
             "MaximumGrouping": 1,
@@ -52,6 +60,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/Magic/ITEM_Rune_Essence.ITEM_Rune_Essence",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 5,
@@ -93,6 +105,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Crystal_01/SM_Crystal_01.SM_Crystal_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.07926035,
+          "Y": 0.5597496,
+          "Z": 0.04065813
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -10.54776,
+          "Y": -9.856102,
+          "Z": 0.9593419
+        },
+        "Max": {
+          "X": 10.706282,
+          "Y": 8.736603,
+          "Z": 19.701231
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 99,
       "Weight": 1.0,

@@ -47,6 +47,7 @@
         "AssetPathName": "/Game/Art/UI/Skills/Watermark/T_SW_Construction.T_SW_Construction",
         "SubPathString": ""
       },
+      "UIDisplayOrderPriority": 7,
       "DamageXPEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Damage'",

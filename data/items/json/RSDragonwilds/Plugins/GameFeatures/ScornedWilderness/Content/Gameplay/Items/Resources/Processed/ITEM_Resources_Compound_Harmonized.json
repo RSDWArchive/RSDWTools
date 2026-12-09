@@ -29,11 +29,31 @@
         "AssetPathName": "/Game/Art/Item/Resources/Harmonized_Compound/SM_Harmonized_Compound.SM_Harmonized_Compound",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 2.5
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -15.849242,
+          "Y": -15.849242,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 15.849242,
+          "Y": 15.849242,
+          "Z": 27.5
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
       "Category": {
-        "TagName": "ItemFilter.Material.ProcessedMaterial"
+        "TagName": "Item.BuildingResource"
       },
       "ItemFilterTags": [
         "ItemFilter.Material.ProcessedMaterial"

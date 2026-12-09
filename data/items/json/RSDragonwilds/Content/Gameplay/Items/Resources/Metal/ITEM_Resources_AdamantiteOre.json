@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Ores/SM_Adamantite_Ore_Small_01.SM_Adamantite_Ore_Small_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.46965972,
+          "Y": 1.0098066,
+          "Z": 9.558825
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -9.64981,
+          "Y": -11.726275,
+          "Z": -8.558825
+        },
+        "Max": {
+          "X": 10.589129,
+          "Y": 9.706662,
+          "Z": 11.308979
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

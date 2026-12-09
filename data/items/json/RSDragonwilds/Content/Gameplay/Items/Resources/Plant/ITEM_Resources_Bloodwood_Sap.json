@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Bloodwood_Sap/SM_Bloodwood_Sap_01.SM_Bloodwood_Sap_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.0927542,
+          "Y": 0.17263605,
+          "Z": 0.7308575
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.613747,
+          "Y": -19.4719,
+          "Z": 0.26914284
+        },
+        "Max": {
+          "X": 11.428238,
+          "Y": 19.126629,
+          "Z": 26.929176
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -33,6 +33,26 @@
         "AssetPathName": "/Game/Art/Env/Props/Narrative_Props/Examination_Table/SM_Human_Torso.SM_Human_Torso",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.5247087,
+          "Y": 83.78824,
+          "Z": -104.73902
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -25.20555,
+          "Y": -108.770805,
+          "Z": 105.73902
+        },
+        "Max": {
+          "X": 22.156132,
+          "Y": -58.80567,
+          "Z": 154.13728
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

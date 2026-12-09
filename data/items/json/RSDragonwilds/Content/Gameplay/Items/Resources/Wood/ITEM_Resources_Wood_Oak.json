@@ -30,6 +30,35 @@
         "AssetPathName": "/Game/Art/Env/Props/Env_Props/Human_Props/Campsite/SM_Chopped_Oak_Log_02.SM_Chopped_Oak_Log_02",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.7099663,
+          "Y": 0.34319714,
+          "Z": 9.036692
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -7.7271333,
+          "Y": -33.6408,
+          "Z": -8.396008
+        },
+        "Max": {
+          "X": 11.147066,
+          "Y": 34.327194,
+          "Z": 8.036692
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

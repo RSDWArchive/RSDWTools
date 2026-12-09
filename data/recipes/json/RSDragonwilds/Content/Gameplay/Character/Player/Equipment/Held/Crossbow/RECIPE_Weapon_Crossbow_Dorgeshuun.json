@@ -49,7 +49,7 @@
             "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Wood/ITEM_Resources_Wood_Willow.0"
           },
           "NewItemData": {
-            "ObjectName": "ItemData'ITEM_Resources_Bone_Undead'",
+            "ObjectName": "InterrableRemainsData'ITEM_Resources_Bone_Undead'",
             "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Bone_Undead.0"
           },
           "NewCount": 1

@@ -1,0 +1,97 @@
+[
+  {
+    "Type": "EnsouledItemData",
+    "Name": "ITEM_Resources_Ensouled_Bones_Rat_King",
+    "Class": "UScriptClass'EnsouledItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "AIClass": {
+        "AssetPathName": "/Game/Gameplay/AI/Ensouled/RatKing/BP_AI_ColossalRat_Ensouled_Character.BP_AI_ColossalRat_Ensouled_Character_C",
+        "SubPathString": ""
+      },
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "EnsouledRatKingBone.Name",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "FlavourText": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "EnsouledRatKingBone.Desc",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Ensouled_Bone.T_Icon_Ensouled_Bone",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Prayer/Art/Env/Decorations/Props/SM_SmallBoneDrop_01_Ensouled.SM_SmallBoneDrop_01_Ensouled",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 10.324361
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.691845,
+          "Y": -18.620562,
+          "Z": -1.2755688
+        },
+        "Max": {
+          "X": 17.691845,
+          "Y": 18.620562,
+          "Z": 9.324361
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "MaxStackSize": 99,
+      "PowerLevel": 2,
+      "Weight": 0.1,
+      "Category": {
+        "TagName": "ItemFilter.Type.Consumable.Ensouled"
+      },
+      "ItemFilterTags": [
+        "Item.Farming.Compostable",
+        "ItemFilter.Material.BasicMaterial",
+        "ItemFilter.Type.Consumable.Ensouled"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Bone.Ensouled"
+      },
+      "PickupXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Pickup'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Pickup.0"
+        },
+        "RowName": "Pickup_Animal_Crafting_Resource"
+      },
+      "CompostAmount": 10,
+      "PersistenceID": "anvfiUDX5R1zEIi1ON_zug",
+      "InternalName": "res_ensouled_bones_rat_king"
+    }
+  }
+]

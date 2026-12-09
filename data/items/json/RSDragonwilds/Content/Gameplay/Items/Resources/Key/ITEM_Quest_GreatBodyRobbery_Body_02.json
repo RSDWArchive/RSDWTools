@@ -33,6 +33,26 @@
         "AssetPathName": "/Game/Art/Env/Props/Narrative_Props/Examination_Table/SM_Garou_Arms.SM_Garou_Arms",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.04685974,
+          "Y": 77.99103,
+          "Z": -81.0549
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -42.220703,
+          "Y": -108.31016,
+          "Z": 82.0549
+        },
+        "Max": {
+          "X": 42.314423,
+          "Y": -47.671898,
+          "Z": 152.77057
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

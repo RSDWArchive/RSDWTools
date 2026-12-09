@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resource/SM_Item_Placeholder.SM_Item_Placeholder",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 14.5
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.5,
+          "Y": -13.5,
+          "Z": -13.5
+        },
+        "Max": {
+          "X": 13.5,
+          "Y": 13.5,
+          "Z": 13.5
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
@@ -37,7 +57,8 @@
         "TagName": "ItemFilter.Material.ProcessedMaterial"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.ProcessedMaterial"
+        "ItemFilter.Material.ProcessedMaterial",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Leather"

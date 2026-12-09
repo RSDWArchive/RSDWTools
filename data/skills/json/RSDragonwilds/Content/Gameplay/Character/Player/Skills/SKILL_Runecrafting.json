@@ -84,6 +84,7 @@
           }
         }
       ],
+      "UIDisplayOrderPriority": 9,
       "DamageXPEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Damage'",

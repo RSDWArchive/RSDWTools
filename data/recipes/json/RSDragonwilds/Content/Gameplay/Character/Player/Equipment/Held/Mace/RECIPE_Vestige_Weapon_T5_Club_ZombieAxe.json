@@ -52,7 +52,7 @@
         }
       ],
       "AudioTag": {
-        "TagName": "Audio.Metal.Bludgeon"
+        "TagName": "Audio.Metal.Chopper"
       },
       "SkillUsedToCraft": {
         "ObjectName": "SkillData'SKILL_Artisan'",

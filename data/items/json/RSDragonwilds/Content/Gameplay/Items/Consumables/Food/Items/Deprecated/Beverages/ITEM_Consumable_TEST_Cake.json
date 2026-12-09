@@ -36,6 +36,26 @@
         "AssetPathName": "/Game/Art/Item/Consumable/Food/SM_Cake_01.SM_Cake_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.13997841,
+          "Y": -0.045534134,
+          "Z": 2.1228368
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -21.123486,
+          "Y": -21.077337,
+          "Z": -1.1228367
+        },
+        "Max": {
+          "X": 21.403442,
+          "Y": 21.168406,
+          "Z": 24.497131
+        },
+        "IsValid": 1
+      },
       "Weight": 0.1,
       "Category": {
         "TagName": "Item.Food"

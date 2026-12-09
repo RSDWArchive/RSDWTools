@@ -1,0 +1,54 @@
+[
+  {
+    "Type": "RecipeData",
+    "Name": "RECIPE_Consumable_Potion_Focused_T3_Prayer",
+    "Class": "UScriptClass'RecipeData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "ItemsConsumed": [
+        {
+          "ItemData": {
+            "ObjectName": "ItemData'ITEM_Resources_SnapeGrass'",
+            "ObjectPath": "/Prayer/Gameplay/Items/Plants/SnapeGrass/ITEM_Resources_SnapeGrass"
+          },
+          "Count": 1
+        },
+        {
+          "ItemData": {
+            "ObjectName": "InterrableRemainsData'ITEM_Resources_Bone_Undead'",
+            "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Bone_Undead.0"
+          },
+          "Count": 1
+        },
+        {
+          "ItemData": {
+            "ObjectName": "PrayerFuelItemData'ITEM_Resources_SacredOil'",
+            "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_SacredOil.0"
+          },
+          "Count": 1
+        }
+      ],
+      "ItemsCreated": [
+        {
+          "ItemData": {
+            "ObjectName": "BP_Consumables_Potion_C'ITEM_Consumable_Potion_Focused_T3_Prayer'",
+            "ObjectPath": "/Prayer/Gameplay/Items/Consumables/Potions/ITEM_Consumable_Potion_Focused_T3_Prayer"
+          },
+          "Count": 1
+        }
+      ],
+      "AudioTag": {
+        "TagName": "Audio.Potion"
+      },
+      "OnCraftXpEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Crafting'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Crafting.0"
+        },
+        "RowName": "Craft_Herblore_Lab_Recipe"
+      },
+      "PersistenceID": "YQNQdkN4Gv0Gi-mK97nGbQ",
+      "InternalName": "RECIPE_Consumable_Potion_Focused_T3_Prayer"
+    }
+  }
+]

@@ -1,10 +1,35 @@
 [
   {
-    "Type": "ItemData",
+    "Type": "InterrableRemainsData",
     "Name": "ITEM_Resources_Bone_Undead",
-    "Class": "UScriptClass'ItemData'",
+    "Class": "UScriptClass'InterrableRemainsData'",
     "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
+      "IntermentAbility": {
+        "ObjectName": "ModularAbilityData'DA_BuryBones'",
+        "ObjectPath": "/Prayer/Gameplay/Character/Player/Spells/DA_BuryBones"
+      },
+      "PrayerAltarOfferingXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T2_Bones&Ashes"
+      },
+      "InterrableRemainsTier": 2,
+      "UseVerb": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+        "Key": "UseVerbBuryBones",
+        "SourceString": "Bury",
+        "LocalizedString": "Bury"
+      },
+      "ConsumeXpEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T2_Bones&Ashes"
+      },
       "SkillUsed": {
         "ObjectName": "SkillData'SKILL_Artisan'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
@@ -22,12 +47,45 @@
         "LocalizedString": "Dropped from the restless dead. Use as a crafting material, or process at a grindstone."
       },
       "Icon": {
-        "AssetPathName": "/Game/Art/UI/Icons/Resources_ConceptArt/T_Icon_Undead_Bone.T_Icon_Undead_Bone",
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_BoneUndead.T_Icon_BoneUndead",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
         "SubPathString": ""
       },
       "StaticMesh": {
-        "AssetPathName": "/Game/Art/Item/Resources/Undead_Bone_01/SM_Undead_Bone_01.SM_Undead_Bone_01",
+        "AssetPathName": "/Prayer/Art/Env/Decorations/Props/SM_BoneDrop_Undead.SM_BoneDrop_Undead",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.022909164,
+          "Y": 3.0932512,
+          "Z": 14.929899
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -26.633974,
+          "Y": -24.18526,
+          "Z": -1.3367968
+        },
+        "Max": {
+          "X": 26.679792,
+          "Y": 30.371761,
+          "Z": 13.929899
+        },
+        "IsValid": 1
       },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,

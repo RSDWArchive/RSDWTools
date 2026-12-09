@@ -1,0 +1,75 @@
+[
+  {
+    "Type": "PrayerFuelItemData",
+    "Name": "ITEM_Resources_ElegantOil",
+    "Class": "UScriptClass'PrayerFuelItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "DurationInSeconds": 300.0,
+      "AdditiveXPMultiplier": 5.0,
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "ElegantOil.Name",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "FlavourText": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "ElegantOil.Description",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Elegant_Incense_Oil.T_Icon_Elegant_Incense_Oil",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Wrapped_Liquid_Container/SM_Wrapped_Liquid_Container_01.SM_Wrapped_Liquid_Container_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 2.5
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -15.849242,
+          "Y": -15.849242,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 15.849242,
+          "Y": 15.849242,
+          "Z": 27.5
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "MaxStackSize": 99,
+      "Weight": 1.0,
+      "Category": {
+        "TagName": "ItemFilter.Material.ProcessedMaterial"
+      },
+      "ItemFilterTags": [
+        "ItemFilter.Material.ProcessedMaterial"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Potion"
+      },
+      "PersistenceID": "E2-ovEISMW8WJ9SaeU0pWA",
+      "InternalName": "res_elegant_oil"
+    }
+  }
+]

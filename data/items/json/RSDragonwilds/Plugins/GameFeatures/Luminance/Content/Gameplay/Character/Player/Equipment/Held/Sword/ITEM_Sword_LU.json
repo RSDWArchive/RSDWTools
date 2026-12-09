@@ -1,0 +1,141 @@
+[
+  {
+    "Type": "HeldEquipmentData",
+    "Name": "ITEM_Sword_LU",
+    "Class": "UScriptClass'HeldEquipmentData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "HeldEquipmentActorClass": {
+        "AssetPathName": "/Luminance/Gameplay/Character/Player/Equipment/Held/Sword/BP_Sword_LU.BP_Sword_LU_C",
+        "SubPathString": ""
+      },
+      "PrimaryActionClass": {
+        "ObjectName": "BlueprintGeneratedClass'PA_Attack_Sword_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Attacks/Sword/PA_Attack_Sword.0"
+      },
+      "PrimaryJumpActionClass": {
+        "ObjectName": "BlueprintGeneratedClass'PA_Spell_Sword_JumpAttack_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Attacks/Sword/PA_Spell_Sword_JumpAttack.0"
+      },
+      "PrimarySprintActionClass": {
+        "ObjectName": "BlueprintGeneratedClass'PA_Attack_Sword_Sprint_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Attacks/Sword/PA_Attack_Sword_Sprint.0"
+      },
+      "PrimaryVisceralActionClass": {
+        "ObjectName": "BlueprintGeneratedClass'PA_Attack_Sword_Visceral_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Attacks/Sword/PA_Attack_Sword_Visceral.0"
+      },
+      "SecondaryActionClass": {
+        "ObjectName": "BlueprintGeneratedClass'PA_Block_Sword_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Abilities/Block/PA_Block_Sword.0"
+      },
+      "SpecialActionClass": {
+        "ObjectName": "BlueprintGeneratedClass'PA_Attack_Sword_Special_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Attacks/Sword/PA_Attack_Sword_Special.0"
+      },
+      "AnimationPoseType": "EAnimationPoseType::Default",
+      "AnimationPosesSequence": {
+        "ObjectName": "AnimSequence'A_PlayerM_Idle_Sword_Poses'",
+        "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sword/A_PlayerM_Idle_Sword_Poses.0"
+      },
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
+        },
+        "RowName": "Weapons"
+      },
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerDamageNegation'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerDamageNegation.0"
+        },
+        "RowName": "Sword"
+      },
+      "DamageMultiplier": 9.5,
+      "BlockingDamageNegation": 35.0,
+      "DamageTypes": [
+        "DamageType.Physical.Slash"
+      ],
+      "CriticalHitChanceIncrease": 0.02,
+      "Slot": "ELoadoutSlotStrategy::HeldOnlyRight",
+      "bIsAWeapon": true,
+      "AssociatedSkill": {
+        "ObjectName": "SkillData'SKILL_Attack'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Attack.1"
+      },
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "DisgleiriedSword",
+        "SourceString": "Disgleiried Sword",
+        "LocalizedString": "Disgleiried Sword"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "DisgleiriedSword",
+        "SourceString": "An elegant sword, in the style of Disgleiried elves.",
+        "LocalizedString": "An elegant sword, in the style of Disgleiried elves."
+      },
+      "Icon": {
+        "AssetPathName": "/Game/Art/UI/Icons/Luminance/Icons/T_Icon_Sword_Elven.T_Icon_Sword_Elven",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Luminance/Art/Skeleton/Weapons/Melee/Sword_Elven_1H_01/SM_Sword_Elven_1H_01.SM_Sword_Elven_1H_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.3401031,
+          "Y": 27.475132,
+          "Z": 5.6682854
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.733153,
+          "Y": -4.9150057,
+          "Z": -15.020971
+        },
+        "Max": {
+          "X": 13.052947,
+          "Y": 4.6682854,
+          "Z": 69.97124
+        },
+        "IsValid": 1
+      },
+      "PowerLevel": 4,
+      "Weight": 15.0,
+      "Category": {
+        "TagName": "Item.Equipment.Weapon.1H.Sword"
+      },
+      "ItemFilterTags": [
+        "ItemFilter.Type.Equipment.Weapon.Melee"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Metal.Blade"
+      },
+      "BaseDurability": 1900,
+      "OnBreakSound": {
+        "ObjectName": "DominionMetaSoundSource'MSS_UI_Nt_Pl_WeaponBreak'",
+        "ObjectPath": "RSDragonwilds/Content/Audio/MetasoundSources/UI/Notifies/GameplayNotifies/MSS_UI_Nt_Pl_WeaponBreak.0"
+      },
+      "MasterworkType": "EMasterworkUpgradeType::Vestige",
+      "PersistenceID": "jgoMzEht0dE13lCYa_adQA",
+      "InternalName": "weap_sword_lu"
+    }
+  }
+]

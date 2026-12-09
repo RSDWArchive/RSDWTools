@@ -25,18 +25,14 @@
       },
       "LeftHandIKBoneName": "Prop_SecondHandSocket",
       "bLeftHandIKSolveRotation": false,
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerDamageNegation'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerDamageNegation.0"
-        },
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
         "RowName": "Tools"
       },
       "DamageMultiplier": 0.0,
@@ -72,6 +68,35 @@
       "StaticMesh": {
         "AssetPathName": "/UmbralSands/Art/Skeleton/Weapons/Tool/Shovel_Adamant_2H_01/SM_Shovel_Adamant_2H_01.SM_Shovel_Adamant_2H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.191712,
+          "Y": 66.5,
+          "Z": 4.385642
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -14.191712,
+          "Y": -4.614358,
+          "Z": -3.0
+        },
+        "Max": {
+          "X": 13.808288,
+          "Y": 3.385642,
+          "Z": 136.0
+        },
+        "IsValid": 1
       },
       "PowerLevel": 7,
       "Weight": 5.5,

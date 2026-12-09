@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Green_Dragonhide_Leather/SM_Green_Dragonhide_Leather_01.SM_Green_Dragonhide_Leather_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.282156,
+          "Y": 5.770155,
+          "Z": 10.218014
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -22.025457,
+          "Y": -36.77555,
+          "Z": -1.2175398
+        },
+        "Max": {
+          "X": 24.58977,
+          "Y": 48.315865,
+          "Z": 9.218014
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
@@ -37,7 +66,8 @@
         "TagName": "ItemFilter.Material.ProcessedMaterial"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.ProcessedMaterial"
+        "ItemFilter.Material.ProcessedMaterial",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Leather"

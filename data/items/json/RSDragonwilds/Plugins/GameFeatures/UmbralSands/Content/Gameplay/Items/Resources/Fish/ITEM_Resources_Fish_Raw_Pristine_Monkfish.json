@@ -29,10 +29,39 @@
         "AssetPathName": "/UmbralSands/Art/Skeleton/NPC/Aquatic/Fish_MonkFish_01/SM_Fish_MonkFish_01.SM_Fish_MonkFish_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -26.953821,
+          "Z": 8.420807
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -12.352374,
+          "Y": -54.37018,
+          "Z": -5.701231
+        },
+        "Max": {
+          "X": 12.352374,
+          "Y": 0.46253836,
+          "Z": 7.420807
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
-      "PowerLevel": 7,
+      "PowerLevel": 4,
       "Weight": 5.0,
       "Category": {
         "TagName": "ItemFilter.Material.RawFish"

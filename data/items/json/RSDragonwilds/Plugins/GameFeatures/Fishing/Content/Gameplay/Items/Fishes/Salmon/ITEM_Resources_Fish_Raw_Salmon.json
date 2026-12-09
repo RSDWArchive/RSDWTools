@@ -29,6 +29,35 @@
         "AssetPathName": "/Fishing/Art/Skeleton/NPC/Aquatic/Fish_Salmon_01/SM_Fish_Salmon_01.SM_Fish_Salmon_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 2.1103725,
+          "Y": -50.54859,
+          "Z": 7.455271
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": 0.0,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -6.455243,
+          "Y": -97.94932,
+          "Z": -11.597898
+        },
+        "Max": {
+          "X": 6.455271,
+          "Y": -3.147867,
+          "Z": 15.818643
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

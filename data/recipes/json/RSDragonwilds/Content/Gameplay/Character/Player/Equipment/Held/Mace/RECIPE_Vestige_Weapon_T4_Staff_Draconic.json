@@ -45,7 +45,7 @@
         }
       ],
       "AudioTag": {
-        "TagName": "Audio.Bone.Bludgeon"
+        "TagName": "Audio.Wood.Chunky"
       },
       "SkillUsedToCraft": {
         "ObjectName": "SkillData'SKILL_Artisan'",

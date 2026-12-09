@@ -1,0 +1,181 @@
+[
+  {
+    "Type": "AbilityModule_Activate",
+    "Name": "SpellModule_Cast_0",
+    "Outer": {
+      "ObjectName": "UtilitySpellData'USD_RetrieveGravestone'",
+      "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/UtilityMagic/SummonGravestone/USD_RetrieveGravestone.4"
+    },
+    "Class": "UScriptClass'AbilityModule_Activate'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "ModuleName": "Cast",
+      "Triggers": {
+        "PlayMontageRef": {
+          "ModuleName": "PlayMontage"
+        },
+        "AnimNotifyClass": {
+          "ObjectName": "BlueprintGeneratedClass'AnimNotify_AttackDamagePoint_C'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/AnimNotifies/AnimNotify_AttackDamagePoint.1"
+        }
+      }
+    }
+  },
+  {
+    "Type": "AbilityModule_CostItems",
+    "Name": "SpellModule_CostItems_0",
+    "Outer": {
+      "ObjectName": "UtilitySpellData'USD_RetrieveGravestone'",
+      "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/UtilityMagic/SummonGravestone/USD_RetrieveGravestone.4"
+    },
+    "Class": "UScriptClass'AbilityModule_CostItems'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "ItemsCostInfo": [
+        {
+          "ItemData": {
+            "ObjectName": "ItemData'ITEM_Rune_Astral'",
+            "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Magic/ITEM_Rune_Astral.0"
+          },
+          "Count": 35
+        },
+        {
+          "ItemData": {
+            "ObjectName": "ItemData'ITEM_Rune_Law'",
+            "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Magic/ITEM_Rune_Law.0"
+          },
+          "Count": 35
+        }
+      ],
+      "bUseMagicAmmo": false,
+      "ModuleName": "CostItems",
+      "Triggers": {
+        "PlayMontageRef": {
+          "ModuleName": "PlayMontage"
+        },
+        "AnimNotifyClass": {
+          "ObjectName": "BlueprintGeneratedClass'AnimNotify_AttackDamagePoint_C'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/AnimNotifies/AnimNotify_AttackDamagePoint.1"
+        }
+      }
+    }
+  },
+  {
+    "Type": "AbilityModule_PlayMontage",
+    "Name": "SpellModule_PlayMontage_0",
+    "Outer": {
+      "ObjectName": "UtilitySpellData'USD_RetrieveGravestone'",
+      "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/UtilityMagic/SummonGravestone/USD_RetrieveGravestone.4"
+    },
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Montage": {
+        "ObjectName": "AnimMontage'AM_Player_M_Prayer_Summon_Gravestone_Montage'",
+        "ObjectPath": "/Prayer/Art/Animation/AM_Player_M_Prayer_Summon_Gravestone_Montage"
+      },
+      "ModuleName": "PlayMontage",
+      "Triggers": {
+        "bHasStateTrigger": true
+      }
+    }
+  },
+  {
+    "Type": "AbilityModule_UtilityMagic",
+    "Name": "SpellModule_UtilityMagic_0",
+    "Outer": {
+      "ObjectName": "UtilitySpellData'USD_RetrieveGravestone'",
+      "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/UtilityMagic/SummonGravestone/USD_RetrieveGravestone.4"
+    },
+    "Class": "UScriptClass'AbilityModule_UtilityMagic'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "UtilitySpellClass": {
+        "AssetPathName": "/Prayer/Gameplay/UtilityMagic/SummonGravestone/BP_Magic_RetrieveGravestone.BP_Magic_RetrieveGravestone_C",
+        "SubPathString": ""
+      },
+      "ModuleName": "UtilityMagic",
+      "Triggers": {
+        "bHasStateTrigger": true
+      }
+    }
+  },
+  {
+    "Type": "UtilitySpellData",
+    "Name": "USD_RetrieveGravestone",
+    "Class": "UScriptClass'UtilitySpellData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "SpellDisplayName": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "Perk.RetrieveGravestone.name",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "CooldownDuration": 180.0,
+      "SpellIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Skill_Prayer_RetrieveGravestone.T_Skill_Prayer_RetrieveGravestone",
+        "SubPathString": ""
+      },
+      "SpellTagIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Notification_Skill_Prayer.T_Notification_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "PlacementAnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
+      "CastType": "EUtilitySpellCastType::Placed",
+      "SpellPlacementMontage": {
+        "ObjectName": "AnimMontage'AM_PlayerM_Law_SpellCastMode_Targeting'",
+        "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/SpellCastMode/AM_PlayerM_Law_SpellCastMode_Targeting.0"
+      },
+      "PlacementActorClass": {
+        "AssetPathName": "/Prayer/Gameplay/UtilityMagic/SummonGravestone/BP_SpellPlacementVisualizer_RetrieveGravestone.BP_SpellPlacementVisualizer_RetrieveGravestone_C",
+        "SubPathString": ""
+      },
+      "PlacementAdjustmentType": "EUtilitySpellPlacementAdjustmentType::Rotation",
+      "bOverrideMaxPlacementDistanceFromCamera": true,
+      "MaxPlacementDistanceFromCamera": 10000.0,
+      "bAlwaysTryToPlaceOnSurface": true,
+      "TraceProfile": {
+        "Name": "NoCollision"
+      },
+      "SpellUIPlacementSFX": {
+        "ObjectName": "DominionMetaSoundSource'MSS_Pl_SuSo_SelectSpellInMenu'",
+        "ObjectPath": "RSDragonwilds/Content/Audio/MetasoundSources/Player/SurvivalSorcery/MSS_Pl_SuSo_SelectSpellInMenu.0"
+      },
+      "PadColourForceFeedback": {
+        "ObjectName": "ForceFeedbackEffect'SpellPadColourPurple'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpellPadColourFeedback/SpellPadColourPurple.1"
+      },
+      "Modules": {
+        "Modules": [
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_PlayMontage'USD_RetrieveGravestone:SpellModule_PlayMontage_0'",
+              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/UtilityMagic/SummonGravestone/USD_RetrieveGravestone.2"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Activate'USD_RetrieveGravestone:SpellModule_Cast_0'",
+              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/UtilityMagic/SummonGravestone/USD_RetrieveGravestone.0"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_UtilityMagic'USD_RetrieveGravestone:SpellModule_UtilityMagic_0'",
+              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/UtilityMagic/SummonGravestone/USD_RetrieveGravestone.3"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_CostItems'USD_RetrieveGravestone:SpellModule_CostItems_0'",
+              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Prayer/Content/Gameplay/UtilityMagic/SummonGravestone/USD_RetrieveGravestone.1"
+            }
+          }
+        ]
+      },
+      "PersistenceID": "PFjPXEnvzfgriVySWiOAFg",
+      "InternalName": "spell_summongravestone"
+    }
+  }
+]

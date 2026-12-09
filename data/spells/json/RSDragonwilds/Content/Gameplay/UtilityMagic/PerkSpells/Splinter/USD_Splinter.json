@@ -1,28 +1,15 @@
 [
   {
-    "Type": "DominionShape_Sphere",
-    "Name": "DominionShape_Sphere_0",
-    "Outer": {
-      "ObjectName": "SpellModule_Shape'USD_Splinter:SpellModule_Shape_0'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.6"
-    },
-    "Class": "UScriptClass'DominionShape_Sphere'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "Radius": 230.0
-    }
-  },
-  {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Splinter'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.8"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CastXpEvent": {
+      "ActivationXpEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Spells'",
           "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Spells.0"
@@ -42,13 +29,13 @@
     }
   },
   {
-    "Type": "SpellModule_Collision",
+    "Type": "AbilityModule_Collision",
     "Name": "SpellModule_Collision_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Splinter'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.8"
     },
-    "Class": "UScriptClass'SpellModule_Collision'",
+    "Class": "UScriptClass'AbilityModule_Collision'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Profile": {
@@ -66,18 +53,18 @@
       "ModuleName": "Collision",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Splinter'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.8"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -110,13 +97,13 @@
     }
   },
   {
-    "Type": "SpellModule_DamageByEquipment",
+    "Type": "AbilityModule_DamageByEquipment",
     "Name": "SpellModule_DamageByEquipment_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Splinter'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.8"
     },
-    "Class": "UScriptClass'SpellModule_DamageByEquipment'",
+    "Class": "UScriptClass'AbilityModule_DamageByEquipment'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "EquipmentCategory": {
@@ -142,19 +129,20 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Splinter'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.8"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Sorcery_Spellcast_Splinter'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_Splinter.0"
       },
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -162,30 +150,30 @@
     }
   },
   {
-    "Type": "SpellModule_Shape",
+    "Type": "AbilityModule_Shape",
     "Name": "SpellModule_Shape_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Splinter'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.8"
     },
-    "Class": "UScriptClass'SpellModule_Shape'",
+    "Class": "UScriptClass'AbilityModule_Shape'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Shape": {
         "ObjectName": "DominionShape_Sphere'USD_Splinter:SpellModule_Shape_0.DominionShape_Sphere_0'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.0"
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.7"
       },
       "ModuleName": "Shape"
     }
   },
   {
-    "Type": "SpellModule_UtilityMagic",
+    "Type": "AbilityModule_UtilityMagic",
     "Name": "SpellModule_UtilityMagic_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Splinter'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.8"
     },
-    "Class": "UScriptClass'SpellModule_UtilityMagic'",
+    "Class": "UScriptClass'AbilityModule_UtilityMagic'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "UtilitySpellClass": {
@@ -196,6 +184,19 @@
       "Triggers": {
         "bHasStateTrigger": true
       }
+    }
+  },
+  {
+    "Type": "DominionShape_Sphere",
+    "Name": "DominionShape_Sphere_0",
+    "Outer": {
+      "ObjectName": "AbilityModule_Shape'USD_Splinter:SpellModule_Shape_0'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.5"
+    },
+    "Class": "UScriptClass'DominionShape_Sphere'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Radius": 230.0
     }
   },
   {
@@ -222,7 +223,7 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Woodcutting.T_Icon_Tag_Skill_Woodcutting",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
+      "PlacementAnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "CastType": "EUtilitySpellCastType::Placed",
       "SpellPlacementMontage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Nature_SpellCastMode_Targeting'",
@@ -243,48 +244,52 @@
         "ObjectName": "ForceFeedbackEffect'SpellPadColourGreen'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpellPadColourFeedback/SpellPadColourGreen.1"
       },
+      "ActivationRequirementsStrategy": {
+        "ObjectName": "BlueprintGeneratedClass'BP_USSRS_RequiresLoggingAxe_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpecialRequirementsStrategies/BP_USSRS_RequiresLoggingAxe.0"
+      },
       "Modules": {
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_Splinter:SpellModule_PlayMontage_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.5"
+              "ObjectName": "AbilityModule_PlayMontage'USD_Splinter:SpellModule_PlayMontage_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.4"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_Splinter:SpellModule_Cast_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.1"
+              "ObjectName": "AbilityModule_Activate'USD_Splinter:SpellModule_Cast_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_UtilityMagic'USD_Splinter:SpellModule_UtilityMagic_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.7"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Collision'USD_Splinter:SpellModule_Collision_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.2"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_Splinter:SpellModule_CostItems_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.3"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Shape'USD_Splinter:SpellModule_Shape_0'",
+              "ObjectName": "AbilityModule_UtilityMagic'USD_Splinter:SpellModule_UtilityMagic_1'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.6"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_DamageByEquipment'USD_Splinter:SpellModule_DamageByEquipment_1'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.4"
+              "ObjectName": "AbilityModule_Collision'USD_Splinter:SpellModule_Collision_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.1"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_CostItems'USD_Splinter:SpellModule_CostItems_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.2"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Shape'USD_Splinter:SpellModule_Shape_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.5"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_DamageByEquipment'USD_Splinter:SpellModule_DamageByEquipment_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Splinter/USD_Splinter.3"
             }
           }
         ]

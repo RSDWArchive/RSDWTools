@@ -240,6 +240,15 @@
       "max_level": 99,
       "icon": "T_Notification_Skill_Agility.png",
       "tag_icon": "T_Icon_Tag_Skill_Agility.png"
+    },
+    {
+      "id": "LqdyWk9P0KljrICeFEDuZQ",
+      "display_name": "Prayer",
+      "internal_name": "skill_prayer",
+      "skill_type": "ESkill::Prayer",
+      "max_level": 99,
+      "icon": "T_Notification_Skill_Prayer.png",
+      "tag_icon": "T_Icon_Tag_Skill_Prayer.png"
     }
   ],
   "Mounts": [
@@ -278,15 +287,6 @@
       "icon": "T_Icon_SM_Terro_bird_03_04.png",
       "unlock_item_persistence_id": "vfV1XUyxfEDT5viqjY3SPQ",
       "unlock_item_internal_name": "mountunlock_terrorbird_03_04"
-    },
-    {
-      "save_value": "MountDataAsset:DA_Mount_Terrorbird_02_03",
-      "display_name": "Eclipseborn Sharpbeak",
-      "internal_name": "DA_Mount_Terrorbird_02_03",
-      "mount_type": "Terrorbird",
-      "icon": "T_Icon_SM_Terro_bird_02_03.png",
-      "unlock_item_persistence_id": "6Dd-I0aw3guW21ydsq6X9w",
-      "unlock_item_internal_name": "mountunlock_terrorbird_02_03"
     },
     {
       "save_value": "MountDataAsset:DA_Mount_Terrorbird_01_03",
@@ -357,17 +357,26 @@
       "internal_name": "DA_Mount_Terrorbird_02_02",
       "mount_type": "Terrorbird",
       "icon": "T_Icon_SM_Terro_bird_02_02.png",
-      "unlock_item_persistence_id": "PXvItkvCvfQ5xJuXsuuuaw",
-      "unlock_item_internal_name": "mountunlock_terrorbird_02_02"
+      "unlock_item_persistence_id": "",
+      "unlock_item_internal_name": ""
+    },
+    {
+      "save_value": "MountDataAsset:DA_Mount_Terrorbird_02_03",
+      "display_name": "Terrorbird 02 03",
+      "internal_name": "DA_Mount_Terrorbird_02_03",
+      "mount_type": "Terrorbird",
+      "icon": "T_Icon_SM_Terro_bird_02_03.png",
+      "unlock_item_persistence_id": "",
+      "unlock_item_internal_name": ""
     },
     {
       "save_value": "MountDataAsset:DA_Mount_Terrorbird_02_04",
-      "display_name": "Sunkissed Clawfoot",
+      "display_name": "Terrorbird 02 04",
       "internal_name": "DA_Mount_Terrorbird_02_04",
       "mount_type": "Terrorbird",
       "icon": "T_Icon_SM_Terro_bird_02_04.png",
-      "unlock_item_persistence_id": "tqc2vkKleWh6BmavOpsvxw",
-      "unlock_item_internal_name": "mountunlock_terrorbird_02_04"
+      "unlock_item_persistence_id": "",
+      "unlock_item_internal_name": ""
     },
     {
       "save_value": "MountDataAsset:DA_Mount_Terrorbird_00_00",

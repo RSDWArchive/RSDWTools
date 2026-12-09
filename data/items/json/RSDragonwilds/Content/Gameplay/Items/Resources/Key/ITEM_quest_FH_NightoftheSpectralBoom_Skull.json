@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Chinchompa_Skull_Spectral/SM_Chinchompa_Skull_Spectral_01.SM_Chinchompa_Skull_Spectral_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.00075149536,
+          "Y": 2.622407,
+          "Z": 8.129348
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -20.509567,
+          "Y": -30.890291,
+          "Z": -7.129348
+        },
+        "Max": {
+          "X": 20.51107,
+          "Y": 25.645477,
+          "Z": 33.89129
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

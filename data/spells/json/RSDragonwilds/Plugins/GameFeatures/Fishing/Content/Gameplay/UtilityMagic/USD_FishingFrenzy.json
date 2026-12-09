@@ -1,15 +1,15 @@
 [
   {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_FishingFrenzy'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_FishingFrenzy.4"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CastXpEvent": {
+      "ActivationXpEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Fishing'",
           "ObjectPath": "/Fishing/Gameplay/Progress/DT_XPEvents_Fishing"
@@ -29,13 +29,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_FishingFrenzy'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_FishingFrenzy.4"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -59,19 +59,20 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_FishingFrenzy'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_FishingFrenzy.4"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Sorcery_Spellcast_FIshingFrenzy'",
         "ObjectPath": "/Fishing/Art/Animation/Animations/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_FIshingFrenzy"
       },
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -79,13 +80,13 @@
     }
   },
   {
-    "Type": "SpellModule_UtilityMagic",
+    "Type": "AbilityModule_UtilityMagic",
     "Name": "SpellModule_UtilityMagic_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_FishingFrenzy'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_FishingFrenzy.4"
     },
-    "Class": "UScriptClass'SpellModule_UtilityMagic'",
+    "Class": "UScriptClass'AbilityModule_UtilityMagic'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "UtilitySpellClass": {
@@ -95,7 +96,7 @@
       "ModuleName": "UtilityMagic",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
@@ -120,7 +121,7 @@
         "AssetPathName": "/Fishing/Art/UI/Icons/Fishing_Skill_Icons/T_Icon_Tag_Skill_Fishing.T_Icon_Tag_Skill_Fishing",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
+      "PlacementAnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "CastType": "EUtilitySpellCastType::Placed",
       "SpellPlacementMontage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Water_SpellCastMode_Targeting'",
@@ -151,25 +152,25 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_FishingFrenzy:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_FishingFrenzy:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_FishingFrenzy.2"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_UtilityMagic'USD_FishingFrenzy:SpellModule_UtilityMagic_0'",
+              "ObjectName": "AbilityModule_UtilityMagic'USD_FishingFrenzy:SpellModule_UtilityMagic_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_FishingFrenzy.3"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_FishingFrenzy:SpellModule_CostItems_1'",
+              "ObjectName": "AbilityModule_CostItems'USD_FishingFrenzy:SpellModule_CostItems_1'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_FishingFrenzy.1"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_FishingFrenzy:SpellModule_Cast_0'",
+              "ObjectName": "AbilityModule_Activate'USD_FishingFrenzy:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Fishing/Content/Gameplay/UtilityMagic/USD_FishingFrenzy.0"
             }
           }

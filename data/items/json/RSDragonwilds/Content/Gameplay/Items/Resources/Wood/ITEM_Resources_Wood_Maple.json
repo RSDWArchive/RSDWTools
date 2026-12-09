@@ -30,6 +30,35 @@
         "AssetPathName": "/DowdunReach/Art/Item/Resources/Maple_Log/SM_Chopped_Maple_log_01.SM_Chopped_Maple_log_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.5488917,
+          "Y": 0.343197,
+          "Z": 9.036692
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.344403,
+          "Y": -39.49973,
+          "Z": -8.396008
+        },
+        "Max": {
+          "X": 10.246619,
+          "Y": 40.186123,
+          "Z": 8.036692
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

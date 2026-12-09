@@ -25,6 +25,35 @@
         "AssetPathName": "/Game/Art/Item/Resource/Plant/SM_VineResource.SM_VineResource",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 3.0856981,
+          "Y": -7.87105,
+          "Z": 32.003765
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -23.202482,
+          "Y": -47.83234,
+          "Z": -1.5858946
+        },
+        "Max": {
+          "X": 17.031088,
+          "Y": 32.090237,
+          "Z": 31.003765
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

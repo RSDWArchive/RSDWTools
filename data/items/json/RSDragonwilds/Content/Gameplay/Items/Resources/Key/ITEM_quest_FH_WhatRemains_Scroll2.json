@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Generic_Spectral_Drop/SM_Generic_Spectral_Drop_01.SM_Generic_Spectral_Drop_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -3.241745,
+          "Y": 2.2181787,
+          "Z": 1.4097934
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -22.81467,
+          "Y": -28.078371,
+          "Z": -0.4097929
+        },
+        "Max": {
+          "X": 29.29816,
+          "Y": 23.642014,
+          "Z": 38.771652
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -15,7 +15,7 @@
         },
         {
           "ItemData": {
-            "ObjectName": "ItemData'ITEM_Resources_VileAshes'",
+            "ObjectName": "InterrableRemainsData'ITEM_Resources_VileAshes'",
             "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/ITEM_Resources_VileAshes.0"
           },
           "Count": 3

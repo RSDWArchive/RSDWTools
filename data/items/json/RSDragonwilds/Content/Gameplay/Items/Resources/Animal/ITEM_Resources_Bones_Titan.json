@@ -1,0 +1,117 @@
+[
+  {
+    "Type": "InterrableRemainsData",
+    "Name": "ITEM_Resources_Bones_Titan",
+    "Class": "UScriptClass'InterrableRemainsData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "IntermentAbility": {
+        "ObjectName": "ModularAbilityData'DA_BuryBones'",
+        "ObjectPath": "/Prayer/Gameplay/Character/Player/Spells/DA_BuryBones"
+      },
+      "PrayerAltarOfferingXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T5_Bones&Ashes"
+      },
+      "InterrableRemainsTier": 5,
+      "UseVerb": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+        "Key": "UseVerbBuryBones",
+        "SourceString": "Bury",
+        "LocalizedString": "Bury"
+      },
+      "ConsumeXpEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T5_Bones&Ashes"
+      },
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "Bones.Titan.Name",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "FlavourText": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "Bones.Titan.Description",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_TitanBone.T_Icon_TitanBone",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Prayer/Art/Env/Decorations/Props/SM_BigBoneDrop_01.SM_BigBoneDrop_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.07047653,
+          "Y": 0.05042839,
+          "Z": 21.54663
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -38.87738,
+          "Y": -40.878143,
+          "Z": -2.7861977
+        },
+        "Max": {
+          "X": 38.736427,
+          "Y": 40.979004,
+          "Z": 20.54663
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "MaxStackSize": 99,
+      "Weight": 2.0,
+      "Category": {
+        "TagName": "ItemFilter.Material.Bone"
+      },
+      "ItemFilterTags": [
+        "Item.Farming.Compostable",
+        "ItemFilter.Material.BasicMaterial",
+        "ItemFilter.Material.Bone"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Bone.Light"
+      },
+      "PickupXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Pickup'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Pickup.0"
+        },
+        "RowName": "Pickup_Animal_Crafting_Resource"
+      },
+      "CompostAmount": 10,
+      "PersistenceID": "Ioy33kIKtaW2rc2q9KPqUw",
+      "InternalName": "res_bones_titan"
+    }
+  }
+]

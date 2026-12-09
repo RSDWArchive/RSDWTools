@@ -38,17 +38,17 @@
         "ObjectName": "AnimSequence'A_PlayerM_Idle_GreatAxe_Poses'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/GreatAxe/A_PlayerM_Idle_GreatAxe_Poses.0"
       },
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerDamageNegation'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerDamageNegation.0"
+      "BaseHeldEquipmentDamageNegationCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerDamageNegation'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerDamageNegation.0"
         },
         "RowName": "Greataxe"
       },
@@ -86,6 +86,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Skeleton/Weapons/Melee/GreatAxe_Steel_2H_01/SM_GreatAxe_Steel_2H_01.SM_GreatAxe_Steel_2H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -1.6401498E-07,
+          "Y": 51.94032,
+          "Z": 6.832339
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -37.069096,
+          "Y": -5.832339,
+          "Z": -23.526587
+        },
+        "Max": {
+          "X": 37.069096,
+          "Y": 5.832339,
+          "Z": 127.40723
+        },
+        "IsValid": 1
       },
       "PowerLevel": 5,
       "Weight": 25.0,

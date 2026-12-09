@@ -1,58 +1,15 @@
 [
   {
-    "Type": "SpellModule_Blueprint",
-    "Name": "SpellModule_Blueprint_0",
-    "Outer": {
-      "ObjectName": "UtilitySpellData'USD_Windstep'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.6"
-    },
-    "Class": "UScriptClass'SpellModule_Blueprint'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "BlueprintGraphClass": {
-        "ObjectName": "BlueprintGeneratedClass'BP_SMBG_WindstepVFX_C'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/BP_SMBG_WindstepVFX.0"
-      },
-      "ModuleToMatchLifetimeToName": "GameplayEffect",
-      "ModuleName": "Blueprint",
-      "Triggers": {
-        "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
-      }
-    }
-  },
-  {
-    "Type": "SpellModule_Blueprint",
-    "Name": "SpellModule_Blueprint_1",
-    "Outer": {
-      "ObjectName": "UtilitySpellData'USD_Windstep'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.6"
-    },
-    "Class": "UScriptClass'SpellModule_Blueprint'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "BlueprintGraphClass": {
-        "ObjectName": "BlueprintGeneratedClass'BP_SMBG_WindstepInhibitJumpOnLanding_C'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/BP_SMBG_WindstepInhibitJumpOnLanding.0"
-      },
-      "ModuleName": "InhibitJumpOnLanding",
-      "Triggers": {
-        "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
-      }
-    }
-  },
-  {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Windstep'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.6"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CastXpEvent": {
+      "ActivationXpEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_Spells'",
           "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_Spells.0"
@@ -72,13 +29,56 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_Blueprint",
+    "Name": "SpellModule_Blueprint_0",
+    "Outer": {
+      "ObjectName": "UtilitySpellData'USD_Windstep'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.6"
+    },
+    "Class": "UScriptClass'AbilityModule_Blueprint'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "BlueprintGraphClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_SMBG_WindstepVFX_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/BP_SMBG_WindstepVFX.0"
+      },
+      "ModuleToMatchLifetimeToName": "GameplayEffect",
+      "ModuleName": "Blueprint",
+      "Triggers": {
+        "bHasStateTrigger": true,
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
+      }
+    }
+  },
+  {
+    "Type": "AbilityModule_Blueprint",
+    "Name": "SpellModule_Blueprint_1",
+    "Outer": {
+      "ObjectName": "UtilitySpellData'USD_Windstep'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.6"
+    },
+    "Class": "UScriptClass'AbilityModule_Blueprint'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "BlueprintGraphClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_SMBG_WindstepInhibitJumpOnLanding_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/BP_SMBG_WindstepInhibitJumpOnLanding.0"
+      },
+      "ModuleName": "InhibitJumpOnLanding",
+      "Triggers": {
+        "bHasStateTrigger": true,
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
+      }
+    }
+  },
+  {
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Windstep'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.6"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -108,20 +108,20 @@
     }
   },
   {
-    "Type": "SpellModule_GameplayEffect",
+    "Type": "AbilityModule_GameplayEffect",
     "Name": "SpellModule_GameplayEffect_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Windstep'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.6"
     },
-    "Class": "UScriptClass'SpellModule_GameplayEffect'",
+    "Class": "UScriptClass'AbilityModule_GameplayEffect'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "GameplayEffect": {
         "ObjectName": "BlueprintGeneratedClass'GE_Windstep_C'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/GE_Windstep.0"
       },
-      "GameplayEffectSpellTarget": "EGameplayEffectSpellTarget::SpellOwner",
+      "GameplayEffectAbilityTarget": "EGameplayEffectAbilityTarget::AbilityOwner",
       "bSkipCanBeDamagedCheck": true,
       "bRemoveEffectAfterConditionIsMet": true,
       "bRemoveEffectsWithSameDataBeforeApplying": true,
@@ -132,7 +132,7 @@
       "ModuleName": "GameplayEffect",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "PlayMontageRef": {
           "ModuleName": "PlayMontage"
         },
@@ -144,21 +144,23 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Windstep'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.6"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Sorcery_Spellcast_Windstep'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_Windstep.0"
       },
+      "bPreserveIdlePoseOverrides": true,
       "bShouldBlockMovement": false,
       "bShouldRotateToCameraForward": false,
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -186,7 +188,6 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Agility.T_Icon_Tag_Skill_Agility",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
       "TraceProfile": {
         "Name": "NoCollision"
       },
@@ -202,38 +203,38 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_Windstep:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_Windstep:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.5"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_Windstep:SpellModule_CostItems_0'",
+              "ObjectName": "AbilityModule_CostItems'USD_Windstep:SpellModule_CostItems_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.3"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_GameplayEffect'USD_Windstep:SpellModule_GameplayEffect_0'",
+              "ObjectName": "AbilityModule_GameplayEffect'USD_Windstep:SpellModule_GameplayEffect_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.4"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_Windstep:SpellModule_Cast_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.2"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Blueprint'USD_Windstep:SpellModule_Blueprint_0'",
+              "ObjectName": "AbilityModule_Activate'USD_Windstep:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Blueprint'USD_Windstep:SpellModule_Blueprint_1'",
+              "ObjectName": "AbilityModule_Blueprint'USD_Windstep:SpellModule_Blueprint_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.1"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Blueprint'USD_Windstep:SpellModule_Blueprint_1'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/Windstep/USD_Windstep.2"
             }
           }
         ]

@@ -30,6 +30,35 @@
         "AssetPathName": "/Game/Art/Env/Props/Env_Props/Human_Props/Campsite/SM_Chopped_Blight_log_01.SM_Chopped_Blight_log_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.597569,
+          "Y": 1.959877,
+          "Z": 9.19328
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -9.935268,
+          "Y": -41.16594,
+          "Z": -8.976443
+        },
+        "Max": {
+          "X": 11.130407,
+          "Y": 45.085693,
+          "Z": 8.193279
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

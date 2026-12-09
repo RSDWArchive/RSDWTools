@@ -1,0 +1,73 @@
+[
+  {
+    "Type": "ItemData",
+    "Name": "ITEM_Resources_Mineral_LU_Crystals",
+    "Class": "UScriptClass'ItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "LU_Crystal",
+        "SourceString": "Harmonised Crystal",
+        "LocalizedString": "Harmonised Crystal"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "LU_Crystal",
+        "SourceString": "The currency of the elves of Disgleiried. Can be used to barter for goods.",
+        "LocalizedString": "The currency of the elves of Disgleiried. Can be used to barter for goods."
+      },
+      "Icon": {
+        "AssetPathName": "/Game/Art/UI/Icons/Luminance/Icons/T_Icon_Harmonised_Crystal_Fragment.T_Icon_Harmonised_Crystal_Fragment",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Gemstones/SM_Gemstone_Harmonised_Crystal.SM_Gemstone_Harmonised_Crystal",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.570011,
+          "Y": 1.086005,
+          "Z": 4.633784
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.807636,
+          "Y": -11.632074,
+          "Z": -3.6337838
+        },
+        "Max": {
+          "X": 18.947659,
+          "Y": 9.460064,
+          "Z": 22.851068
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "MaxStackSize": 99,
+      "Category": {
+        "TagName": "Item.BuildingResource"
+      },
+      "WeightReductionTag": {
+        "TagName": "ItemFilter.WeightReduction.Stone"
+      },
+      "ItemFilterTags": [
+        "ItemFilter.Material.Mineral",
+        "ItemFilter.Material.Ore",
+        "ItemFilter.Material.BasicMaterial"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Currency.HarmonizedCrystalFragment"
+      },
+      "PersistenceID": "i8l0v0Vq3ew1N1epyNBJyg",
+      "InternalName": "res_mineral_lu_crystals"
+    }
+  }
+]

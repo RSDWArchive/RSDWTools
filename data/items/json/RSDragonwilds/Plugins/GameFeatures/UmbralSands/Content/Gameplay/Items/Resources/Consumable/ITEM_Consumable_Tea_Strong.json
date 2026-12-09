@@ -56,13 +56,33 @@
         "AssetPathName": "/Game/Art/Item/Resources/Herbal_Tea/SM_Herbal_Tea_01.SM_Herbal_Tea_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.00027275085,
+          "Y": 0.46793222,
+          "Z": 2.0063057
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -10.09286,
+          "Y": -11.01689,
+          "Z": -1.0063057
+        },
+        "Max": {
+          "X": 10.092315,
+          "Y": 10.081026,
+          "Z": 25.556274
+        },
+        "IsValid": 1
+      },
       "MaxStackSize": 99,
       "Weight": 1.0,
       "Category": {
         "TagName": "Item.Food"
       },
       "ItemFilterTags": [
-        "Item.Farming.CompostableUltra"
+        "Item.Farming.CompostableSuper"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Food.Water"

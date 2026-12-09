@@ -62,6 +62,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Melon/SM_Melon_NoSway.SM_Melon_NoSway",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.14842033,
+          "Y": 0.14626408,
+          "Z": 4.5428996
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -27.983637,
+          "Y": -28.580866,
+          "Z": -3.5428996
+        },
+        "Max": {
+          "X": 27.686796,
+          "Y": 28.288336,
+          "Z": 50.669582
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

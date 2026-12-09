@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Env/Props/Narrative_Props/SaradominTemple_Key/SM_TempleKey.SM_TempleKey",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.4305115E-05,
+          "Y": -1.4305115E-06,
+          "Z": 11.753362
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -10.007227,
+          "Y": -10.00721,
+          "Z": 3.8861022
+        },
+        "Max": {
+          "X": 10.007224,
+          "Y": 10.007238,
+          "Z": 10.753362
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

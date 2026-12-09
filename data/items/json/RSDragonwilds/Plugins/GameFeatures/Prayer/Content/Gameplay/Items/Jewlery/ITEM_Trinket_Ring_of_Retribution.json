@@ -1,0 +1,111 @@
+[
+  {
+    "Type": "TrinketItemData",
+    "Name": "ITEM_Trinket_Ring_of_Retribution",
+    "Class": "UScriptClass'TrinketItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "bBreakOnSingleUse": true,
+      "bLosesDurabilityOnAttack": false,
+      "bLosesDurabilityOnDamageReceived": false,
+      "AssociatedSkill": {
+        "ObjectName": "SkillData'SKILL_Prayer'",
+        "ObjectPath": "/Prayer/Gameplay/Character/Player/Skills/SKILL_Prayer"
+      },
+      "GrantedEffects": [
+        {
+          "ObjectName": "BlueprintGeneratedClass'GE_Trinket_Retribution_C'",
+          "ObjectPath": "/Prayer/Gameplay/GameplayEffects/GE_Trinket_Retribution"
+        }
+      ],
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "Prayer.RingOfRetribution",
+        "SourceString": "Ring of Retribution",
+        "LocalizedString": "Ring of Retribution"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "Trinket.RingOfretribution.FlavourText",
+        "SourceString": "A ring filled with fury it can barely contain.",
+        "LocalizedString": "A ring filled with fury it can barely contain."
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Ring_of_Retribuition.T_Icon_Ring_of_Retribuition",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Jewelers_Box/SM_Jewelers_Box_01.SM_Jewelers_Box_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -1.2523022,
+          "Z": 2.44554
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -24.112701,
+          "Y": -16.874136,
+          "Z": -1.44554
+        },
+        "Max": {
+          "X": 24.112701,
+          "Y": 19.37874,
+          "Z": 28.042828
+        },
+        "IsValid": 1
+      },
+      "Weight": 1.0,
+      "Category": {
+        "TagName": "Item.Equipment.Trinket"
+      },
+      "ItemFilterTags": [
+        "Item.Equipment.Trinket"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Magic.Trinket"
+      },
+      "BaseDurability": 1,
+      "RepairCostRatios": [
+        1.0
+      ],
+      "DurabilityVsResourceConsumptionCurve": {
+        "ObjectName": "CurveFloat'CF_DurabilityRepairCost'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Hatchet/CF_DurabilityRepairCost.0"
+      },
+      "OnBreakSound": {
+        "ObjectName": "DominionMetaSoundSource'MSS_Pl_Cr_ItemBreak_Trinket'",
+        "ObjectPath": "RSDragonwilds/Content/Audio/MetasoundSources/UI/Crafting/Workbench/ItemBreak/MSS_Pl_Cr_ItemBreak_Trinket.0"
+      },
+      "BuffDatas": [
+        {
+          "Title": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+            "Key": "SpecialEffect",
+            "SourceString": "Special Effect",
+            "LocalizedString": "Special Effect"
+          },
+          "Description": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "RingOfRetribution.Description",
+            "SourceString": "When your health falls below a certain amount after taking damage, enemies around you are dealt damage. \r\nThe ring will break after each use.",
+            "LocalizedString": "When your health falls below a certain amount after taking damage, enemies around you are dealt damage. \r\nThe ring will break after each use."
+          },
+          "BuffIcon": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          }
+        }
+      ],
+      "PersistenceID": "xcnq1U73KR20rF2sDkvk9A",
+      "InternalName": "trinket_prayer_ring_of_retribution"
+    }
+  }
+]

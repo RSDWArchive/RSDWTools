@@ -1,0 +1,116 @@
+[
+  {
+    "Type": "SeedHeldEquipmentData",
+    "Name": "ITEM_Farming_Seed_Ranarr",
+    "Class": "UScriptClass'SeedHeldEquipmentData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "FarmPlantData": {
+        "ObjectName": "FarmPlantDataAsset'FPD_Ranarr'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Farming/Plants/FPD_Ranarr.0"
+      },
+      "HeldEquipmentActorClass": {
+        "AssetPathName": "/Game/Gameplay/Character/Player/Equipment/Held/Farming/Seeds/BP_Farming_Seed_Ranarr.BP_Farming_Seed_Ranarr_C",
+        "SubPathString": ""
+      },
+      "PrimaryActionClass": {
+        "ObjectName": "BlueprintGeneratedClass'PA_Farming_TryPlantSeed_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Spells/Farming/Seeds/PA_Farming_TryPlantSeed.0"
+      },
+      "SecondaryActionClass": {
+        "ObjectName": "Class'PlayerAction'",
+        "ObjectPath": "/Script/Dominion"
+      },
+      "AnimationPoseType": "EAnimationPoseType::Default",
+      "AnimationPosesSequence": {
+        "ObjectName": "AnimSequence'A_PlayerM_Farming_Seedbag_pose'",
+        "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Farming/A_PlayerM_Farming_Seedbag_pose.0"
+      },
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
+        },
+        "RowName": "Weapons"
+      },
+      "Slot": "ELoadoutSlotStrategy::HeldOnlyRight",
+      "HandPreference": "EHandPreference::Right",
+      "AssociatedSkill": {
+        "ObjectName": "SkillData'SKILL_Farming'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Farming.1"
+      },
+      "bShouldRestOnGround": true,
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Farming'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Farming.1"
+      },
+      "Name": {
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "Ranarr.Seed.Name",
+        "SourceString": null,
+        "LocalizedString": null
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_Farming.ST_Farming",
+        "Key": "FlavourText_Seed_Ranarr",
+        "SourceString": "Equip and use these seeds to scatter them in a farming plot and start growing!\r\n\r\nBest planted in Umbral plots.",
+        "LocalizedString": "Equip and use these seeds to scatter them in a farming plot and start growing!\r\n\r\nBest planted in Umbral plots."
+      },
+      "Icon": {
+        "AssetPathName": "/Game/Art/UI/Icons/Luminance/Icons/T_Icon__Journal_Ranarr_Seeds.T_Icon__Journal_Ranarr_Seeds",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Farming.T_Icon_Tag_Skill_Farming",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Skeleton/Weapons/Tool/SeedBag_1H_01/SM_SeedBag_1H_06_Drop.SM_SeedBag_1H_06_Drop",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 4.4975953,
+          "Y": -2.875,
+          "Z": 6.4150486
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -6.75,
+          "Y": -5.0,
+          "Z": -17.24519
+        },
+        "Max": {
+          "X": 15.745191,
+          "Y": 5.415049,
+          "Z": 11.495191
+        },
+        "IsValid": 1
+      },
+      "MaxStackSize": 99,
+      "Category": {
+        "TagName": "ItemFilter.Material.Seed"
+      },
+      "ItemFilterTags": [
+        "Item.Farming.CanBeSummonedByHarvestSpell",
+        "Item.Farming.ShowProgress",
+        "ItemFilter.Material.Seed"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Farming.Seed"
+      },
+      "PersistenceID": "8W6hsE1g8m2CyWW8ijTIkw",
+      "InternalName": "tool_farming_seed_ranarr"
+    }
+  }
+]

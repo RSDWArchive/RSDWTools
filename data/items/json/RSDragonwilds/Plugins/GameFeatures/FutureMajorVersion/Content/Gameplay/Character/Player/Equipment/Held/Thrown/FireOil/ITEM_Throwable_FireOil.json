@@ -39,10 +39,10 @@
         "ObjectPath": "/FutureMajorVersion/Gameplay/Character/Player/Equipment/Held/Thrown/FireOil/A_GameJam_PlayerM_Throw_Loop"
       },
       "WindUpMaxMovementSpeedOverride": 150.0,
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Bows"
       },
@@ -87,6 +87,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Wrapped_Liquid_Container/SM_Wrapped_Liquid_Container_01.SM_Wrapped_Liquid_Container_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 2.5
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -15.849242,
+          "Y": -15.849242,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 15.849242,
+          "Y": 15.849242,
+          "Z": 27.5
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 999,
       "PowerLevel": 4,

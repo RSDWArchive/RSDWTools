@@ -1,10 +1,12 @@
 [
   {
-    "Type": "ItemData",
+    "Type": "PrayerFuelItemData",
     "Name": "ITEM_Resources_SacredOil",
-    "Class": "UScriptClass'ItemData'",
+    "Class": "UScriptClass'PrayerFuelItemData'",
     "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
+      "DurationInSeconds": 90.0,
+      "AdditiveXPMultiplier": 4.0,
       "SkillUsed": {
         "ObjectName": "SkillData'SKILL_Artisan'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
@@ -18,16 +20,40 @@
       "FlavourText": {
         "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
         "Key": "SacredOil",
-        "SourceString": "Made from combining necrotic bonemeal and ectoplasm. Used as a crafting component.",
-        "LocalizedString": "Made from combining necrotic bonemeal and ectoplasm. Used as a crafting component."
+        "SourceString": "A sanctified oil used in Offering Rituals to moderately boost Prayer experience.",
+        "LocalizedString": "A sanctified oil used in Offering Rituals to moderately boost Prayer experience."
       },
       "Icon": {
         "AssetPathName": "/Game/Art/UI/Icons/Resources_ConceptArt/T_Icon_Sacred_Oil.T_Icon_Sacred_Oil",
         "SubPathString": ""
       },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Wrapped_Liquid_Container/SM_Wrapped_Liquid_Container_01.SM_Wrapped_Liquid_Container_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 2.5
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -15.849242,
+          "Y": -15.849242,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 15.849242,
+          "Y": 15.849242,
+          "Z": 27.5
+        },
+        "IsValid": 1
       },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,

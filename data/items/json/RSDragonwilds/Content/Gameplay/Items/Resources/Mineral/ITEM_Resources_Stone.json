@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Stone/SM_Stone_01.SM_Stone_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 4.7683716E-07,
+          "Y": -1.8719394,
+          "Z": 3.363435
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.238231,
+          "Y": -14.3046055,
+          "Z": -2.3634348
+        },
+        "Max": {
+          "X": 11.23823,
+          "Y": 18.048485,
+          "Z": 17.2731
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

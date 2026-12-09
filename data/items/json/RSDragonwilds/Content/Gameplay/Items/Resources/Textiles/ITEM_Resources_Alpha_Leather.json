@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Art/Item/Resource/Textile/SM_Leather_01.SM_Leather_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.8247943,
+          "Y": 0.33403015,
+          "Z": 8.940524
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -26.926855,
+          "Y": -15.730675,
+          "Z": -0.9542054
+        },
+        "Max": {
+          "X": 27.594915,
+          "Y": 19.380264,
+          "Z": 7.9405236
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
@@ -37,7 +66,8 @@
         "TagName": "ItemFilter.Material.ProcessedMaterial"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.ProcessedMaterial"
+        "ItemFilter.Material.ProcessedMaterial",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
         "TagName": "Audio.Leather"

@@ -30,6 +30,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Charcoal/SM_Charcoal_01.SM_Charcoal_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 4.7887726,
+          "Y": -0.80191135,
+          "Z": -0.6655205
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -19.578257,
+          "Y": -12.744858,
+          "Z": 1.6655204
+        },
+        "Max": {
+          "X": 10.000711,
+          "Y": 14.3486805,
+          "Z": 30.549337
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

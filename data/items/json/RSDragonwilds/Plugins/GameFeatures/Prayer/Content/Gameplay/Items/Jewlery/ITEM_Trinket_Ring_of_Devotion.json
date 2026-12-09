@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "TrinketItemData",
+    "Name": "ITEM_Trinket_Ring_of_Devotion",
+    "Class": "UScriptClass'TrinketItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "bLosesDurabilityOverTimeEquipped": true,
+      "bLosesDurabilityOnAttack": false,
+      "bLosesDurabilityOnDamageReceived": false,
+      "AssociatedSkill": {
+        "ObjectName": "SkillData'SKILL_Prayer'",
+        "ObjectPath": "/Prayer/Gameplay/Character/Player/Skills/SKILL_Prayer"
+      },
+      "GrantedEffects": [
+        {
+          "ObjectName": "BlueprintGeneratedClass'GE_Trinket_IncreaseMaxPrayerPoints_C'",
+          "ObjectPath": "/Prayer/Gameplay/GameplayEffects/GE_Trinket_IncreaseMaxPrayerPoints"
+        }
+      ],
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "Prayer.RingOfDevotion",
+        "SourceString": "Ring of Devotion",
+        "LocalizedString": "Ring of Devotion"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "Trinket.RingOfDevotion.FlavourText",
+        "SourceString": "A must have ring for any devotee.",
+        "LocalizedString": "A must have ring for any devotee."
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Ring_of_Devotion.T_Icon_Ring_of_Devotion",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Jewelers_Box/SM_Jewelers_Box_01.SM_Jewelers_Box_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -1.2523022,
+          "Z": 2.44554
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -24.112701,
+          "Y": -16.874136,
+          "Z": -1.44554
+        },
+        "Max": {
+          "X": 24.112701,
+          "Y": 19.37874,
+          "Z": 28.042828
+        },
+        "IsValid": 1
+      },
+      "Weight": 1.0,
+      "ItemFilterTags": [
+        "Item.Equipment.Trinket"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Magic.Trinket"
+      },
+      "MaxDrawDistance": 32000.0,
+      "BaseDurability": 12000,
+      "RepairCostRatios": [
+        1.0
+      ],
+      "DurabilityVsResourceConsumptionCurve": {
+        "ObjectName": "CurveFloat'CF_DurabilityRepairCost'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Hatchet/CF_DurabilityRepairCost.0"
+      },
+      "OnBreakSound": {
+        "ObjectName": "DominionMetaSoundSource'MSS_Pl_Cr_ItemBreak_Trinket'",
+        "ObjectPath": "RSDragonwilds/Content/Audio/MetasoundSources/UI/Crafting/Workbench/ItemBreak/MSS_Pl_Cr_ItemBreak_Trinket.0"
+      },
+      "BuffDatas": [
+        {
+          "Title": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+            "Key": "SpecialEffect",
+            "SourceString": "Special Effect",
+            "LocalizedString": "Special Effect"
+          },
+          "Description": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "RingOfDevotion.Description",
+            "SourceString": "Increases max Prayer Point Charges by 1",
+            "LocalizedString": "Increases max Prayer Point Charges by 1"
+          },
+          "BuffIcon": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          }
+        }
+      ],
+      "PersistenceID": "vYS0eUTXGtUFaxiie2ObCw",
+      "InternalName": "trinket_prayer_ring_of_devotion"
+    }
+  }
+]

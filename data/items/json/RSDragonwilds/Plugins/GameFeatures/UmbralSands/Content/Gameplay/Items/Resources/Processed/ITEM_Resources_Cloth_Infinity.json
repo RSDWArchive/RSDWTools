@@ -29,20 +29,49 @@
         "AssetPathName": "/Game/Art/Item/Resources/Cloths/SM_Infinity_Cloth_01.SM_Infinity_Cloth_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.164252,
+          "Y": -0.0657,
+          "Z": 15.381808
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -27.48833,
+          "Y": -23.91334,
+          "Z": 0.027704978
+        },
+        "Max": {
+          "X": 27.35693,
+          "Y": 24.241842,
+          "Z": 14.381809
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,
       "Weight": 0.6,
       "Category": {
-        "TagName": "ItemFilter.Material.ProcessedMaterial"
+        "TagName": "Item.BuildingResource"
       },
       "ItemFilterTags": [
-        "ItemFilter.Material.ProcessedMaterial"
+        "ItemFilter.Material.ProcessedMaterial",
+        "ItemFilter.Material.Textile"
       ],
       "AudioSwitchTag": {
-        "TagName": "Audio.Potion"
+        "TagName": "Audio.Cloth"
       },
-      "CompostAmount": 10,
       "PersistenceID": "hnvjW0wQ_OPazBO_c-wvwg",
       "InternalName": "res_cloth_infinity"
     }

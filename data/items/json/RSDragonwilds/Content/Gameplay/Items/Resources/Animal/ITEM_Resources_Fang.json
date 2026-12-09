@@ -1,10 +1,35 @@
 [
   {
-    "Type": "ItemData",
+    "Type": "InterrableRemainsData",
     "Name": "ITEM_Resources_Fang",
-    "Class": "UScriptClass'ItemData'",
+    "Class": "UScriptClass'InterrableRemainsData'",
     "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
+      "IntermentAbility": {
+        "ObjectName": "ModularAbilityData'DA_BuryBones'",
+        "ObjectPath": "/Prayer/Gameplay/Character/Player/Spells/DA_BuryBones"
+      },
+      "PrayerAltarOfferingXPEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T1_Bones&Ashes"
+      },
+      "InterrableRemainsTier": 1,
+      "UseVerb": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemInfo.ST_ItemInfo",
+        "Key": "UseVerbBuryBones",
+        "SourceString": "Bury",
+        "LocalizedString": "Bury"
+      },
+      "ConsumeXpEvent": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Prayer'",
+          "ObjectPath": "/Prayer/Gameplay/Progress/DT_XPEvents_Prayer"
+        },
+        "RowName": "T1_Bones&Ashes"
+      },
       "SkillUsed": {
         "ObjectName": "SkillData'SKILL_Artisan'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
@@ -12,22 +37,55 @@
       "Name": {
         "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
         "Key": "Fangs",
-        "SourceString": "Small Animal Fang",
-        "LocalizedString": "Small Animal Fang"
+        "SourceString": "Small Bones",
+        "LocalizedString": "Small Bones"
       },
       "FlavourText": {
-        "TableId": "/Game/UI/ST_Tooltips.ST_Tooltips",
-        "Key": "SmallAnimalFangs",
-        "SourceString": "Sharp little teeth used in weaponry.",
-        "LocalizedString": "Sharp little teeth used in weaponry."
+        "TableId": "/Prayer/UI/ST_Prayer.ST_Prayer",
+        "Key": "Bones.Small.Description",
+        "SourceString": null,
+        "LocalizedString": null
       },
       "Icon": {
-        "AssetPathName": "/Game/Art/UI/Icons/Resources_ConceptArt/T_Icon_Animal_Fang.T_Icon_Animal_Fang",
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_SmallBone.T_Icon_SmallBone",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
         "SubPathString": ""
       },
       "StaticMesh": {
-        "AssetPathName": "/Game/Art/Item/Resources/Animal_Fang/SM_Animal_Fang_01.SM_Animal_Fang_01",
+        "AssetPathName": "/Prayer/Art/Env/Decorations/Props/SM_SmallBoneDrop_01.SM_SmallBoneDrop_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 10.324361
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.691845,
+          "Y": -18.620562,
+          "Z": -1.2755688
+        },
+        "Max": {
+          "X": 17.691845,
+          "Y": 18.620562,
+          "Z": 9.324361
+        },
+        "IsValid": 1
       },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,

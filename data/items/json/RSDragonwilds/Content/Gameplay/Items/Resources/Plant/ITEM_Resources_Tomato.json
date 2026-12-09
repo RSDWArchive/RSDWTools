@@ -25,6 +25,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Tomato/SM_Tomato_Drop_01.SM_Tomato_Drop_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.000497818,
+          "Y": -0.0005443096,
+          "Z": 4.163292
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -8.677307,
+          "Y": -8.675805,
+          "Z": -3.1632917
+        },
+        "Max": {
+          "X": 8.6763115,
+          "Y": 8.676894,
+          "Z": 13.707685
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

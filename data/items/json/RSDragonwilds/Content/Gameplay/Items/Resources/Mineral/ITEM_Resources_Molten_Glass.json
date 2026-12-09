@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Molten_Glass/SM_Molten_Glass_01.SM_Molten_Glass_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.7460151,
+          "Y": 1.2980846,
+          "Z": 1.6834376
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.413367,
+          "Y": -21.696102,
+          "Z": -0.6834378
+        },
+        "Max": {
+          "X": 11.921336,
+          "Y": 19.099934,
+          "Z": 27.94832
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

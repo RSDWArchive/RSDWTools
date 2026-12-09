@@ -1,0 +1,70 @@
+[
+  {
+    "Type": "ItemData",
+    "Name": "ITEM_quest_Guthix_Orb",
+    "Class": "UScriptClass'ItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "SkillUsed": {
+        "ObjectName": "SkillData'SKILL_Artisan'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Artisan.1"
+      },
+      "Name": {
+        "Namespace": "",
+        "Key": "E9DF345C494119D7E0D730AE0F03591D",
+        "SourceString": "Guthix Statue Key",
+        "LocalizedString": "Guthix Statue Key"
+      },
+      "FlavourText": {
+        "Namespace": "",
+        "Key": "95CFF84B4E428D43B3AC3D8BC40E7E11",
+        "SourceString": "The Guthix Statue Awaits!",
+        "LocalizedString": "The Guthix Statue Awaits!"
+      },
+      "Icon": {
+        "AssetPathName": "/FutureMajorVersion/Art/Env/LevelDesign/Textures/Guthix_Orb_Texture.Guthix_Orb_Texture",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/FutureMajorVersion/Art/Env/LevelDesign/District1/BlockoutMeshes/SM_BO_Guthix_Orb.SM_BO_Guthix_Orb",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 6.553952,
+          "Y": 3.7401743,
+          "Z": 4.9825478
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -74.65169,
+          "Y": -72.99144,
+          "Z": -3.9825516
+        },
+        "Max": {
+          "X": 61.54378,
+          "Y": 65.51109,
+          "Z": 123.4877
+        },
+        "IsValid": 1
+      },
+      "bShowNotificationOnFirstPickup": true,
+      "bGoIntoHotbarOnPickup": false,
+      "bCanBeDestroyed": false,
+      "bBoundToPlayer": true,
+      "Category": {
+        "TagName": "Item.QuestItem.KeyItem"
+      },
+      "ItemFilterTags": [
+        "ItemFilter.Type.QuestItem"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.QuestItem"
+      },
+      "bDropOnDeath": false,
+      "PersistenceID": "BqLWwUw5eHZkHcGuQLwijw",
+      "InternalName": "res_guthix_statue_key"
+    }
+  }
+]

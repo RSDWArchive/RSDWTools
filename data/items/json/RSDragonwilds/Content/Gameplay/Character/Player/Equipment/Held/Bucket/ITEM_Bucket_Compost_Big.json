@@ -56,10 +56,10 @@
         "ObjectName": "AnimSequence'A_PlayerM_Idle_Bucket_Poses_Big'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Farming/A_PlayerM_Idle_Bucket_Poses_Big.0"
       },
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
@@ -72,15 +72,15 @@
       "bShouldRestOnGround": true,
       "Name": {
         "TableId": "/Game/Gameplay/Items/ST_Farming.ST_Farming",
-        "Key": "Name_tool_Bucket_wood_Big",
+        "Key": "Name_Tool_Bucket_wood_Big",
         "SourceString": "Large Compost Bucket",
         "LocalizedString": "Large Compost Bucket"
       },
       "FlavourText": {
         "TableId": "/Game/Gameplay/Items/ST_Farming.ST_Farming",
         "Key": "FlavourText_Bucket_Wood_Big",
-        "SourceString": "{HeldContainerDescription}\r\n\r\nAn upgraded wooden bucket with room for extra Compost. Fewer trips, more fertilizing — just try not to strain your back! Pour its contents over a Farming Plot to Fertilize your plants.",
-        "LocalizedString": "{HeldContainerDescription}\r\n\r\nAn upgraded wooden bucket with room for extra Compost. Fewer trips, more fertilizing — just try not to strain your back! Pour its contents over a Farming Plot to Fertilize your plants."
+        "SourceString": "{HeldContainerDescription}\r\n \r\nAn upgraded wooden bucket with room for extra Compost. Fewer trips, more fertilizing — just try not to strain your back! Pour its contents over a Farming Plot to Fertilize your plants.",
+        "LocalizedString": "{HeldContainerDescription}\r\n \r\nAn upgraded wooden bucket with room for extra Compost. Fewer trips, more fertilizing — just try not to strain your back! Pour its contents over a Farming Plot to Fertilize your plants."
       },
       "CustomInventoryWidgetClass": {
         "ObjectName": "WidgetBlueprintGeneratedClass'WBP_ContainerCustomInventorySlot_C'",
@@ -97,6 +97,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Skeleton/Weapons/Tool/Bucket_2H_01/BucketBig/SM_Bucket_2H_01.SM_Bucket_2H_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -0.55856556,
+          "Z": 50.449997
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -21.699999,
+          "Y": -21.141434,
+          "Z": -49.449997
+        },
+        "Max": {
+          "X": 21.699999,
+          "Y": 22.258564,
+          "Z": 5.449999
+        },
+        "IsValid": 1
       },
       "Weight": 6.0,
       "Category": {

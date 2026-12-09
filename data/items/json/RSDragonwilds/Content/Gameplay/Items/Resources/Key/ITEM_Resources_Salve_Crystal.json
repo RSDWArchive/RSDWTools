@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Gemstones/SM_Gemstone_Sapphire_01.SM_Gemstone_Sapphire_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.570011,
+          "Y": 1.086005,
+          "Z": 4.633784
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.807636,
+          "Y": -11.632074,
+          "Z": -3.6337838
+        },
+        "Max": {
+          "X": 18.947659,
+          "Y": 9.460064,
+          "Z": 22.851068
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

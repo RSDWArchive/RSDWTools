@@ -16,6 +16,10 @@
               "AssetPathName": "/Game/Gameplay/Items/Resources/Mineral/ITEM_Resources_Sandstone.ITEM_Resources_Sandstone",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 1,
             "MaxToDrop": 1,
             "MaximumGrouping": 1,
@@ -35,6 +39,10 @@
               "AssetPathName": "/Game/Gameplay/Items/Resources/Wood/ITEM_Resources_AnimaInfusedBark.ITEM_Resources_AnimaInfusedBark",
               "SubPathString": ""
             },
+            "VariantData": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "MinToDrop": 2,
             "MaxToDrop": 2,
             "MaximumGrouping": 1,
@@ -52,6 +60,10 @@
           {
             "ItemDataClass": {
               "AssetPathName": "/Game/Gameplay/Items/Resources/Magic/ITEM_Rune_Essence.ITEM_Rune_Essence",
+              "SubPathString": ""
+            },
+            "VariantData": {
+              "AssetPathName": "",
               "SubPathString": ""
             },
             "MinToDrop": 10,
@@ -93,6 +105,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Wardstone/SM_Wardstone.SM_Wardstone",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.55293757,
+          "Y": 0.43392134,
+          "Z": 2.3249552
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -11.146596,
+          "Y": -8.599797,
+          "Z": -1.3249553
+        },
+        "Max": {
+          "X": 10.040721,
+          "Y": 7.7319546,
+          "Z": 26.543692
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 25,
       "Weight": 5.0,

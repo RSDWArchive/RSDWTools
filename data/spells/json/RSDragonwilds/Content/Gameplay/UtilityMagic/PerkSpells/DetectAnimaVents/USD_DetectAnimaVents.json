@@ -1,43 +1,15 @@
 [
   {
-    "Type": "SpellModule_Blueprint",
-    "Name": "SpellModule_Blueprint_0",
-    "Outer": {
-      "ObjectName": "UtilitySpellData'USD_DetectAnimaVents'",
-      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.4"
-    },
-    "Class": "UScriptClass'SpellModule_Blueprint'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
-    "Properties": {
-      "BlueprintGraphClass": {
-        "ObjectName": "BlueprintGeneratedClass'BP_SMBG_DetectionSpell_AnimaVent_C'",
-        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/BP_SMBG_DetectionSpell_AnimaVent.0"
-      },
-      "ModuleName": "DetectionSpell AnimaVents Blueprint",
-      "Triggers": {
-        "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
-        "PlayMontageRef": {
-          "ModuleName": "PlayMontage"
-        },
-        "AnimNotifyClass": {
-          "ObjectName": "BlueprintGeneratedClass'AnimNotify_AttackDamagePoint_C'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/AnimNotifies/AnimNotify_AttackDamagePoint.1"
-        }
-      }
-    }
-  },
-  {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_DetectAnimaVents'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.4"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
-      "CastXpEvent": {
+      "ActivationXpEvent": {
         "DataTable": {
           "ObjectName": "DataTable'DT_XPEvents_RuneCrafting'",
           "ObjectPath": "RSDragonwilds/Content/Gameplay/Progress/XPEventTables/DT_XPEvents_RuneCrafting.0"
@@ -57,13 +29,41 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_Blueprint",
+    "Name": "SpellModule_Blueprint_0",
+    "Outer": {
+      "ObjectName": "UtilitySpellData'USD_DetectAnimaVents'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.4"
+    },
+    "Class": "UScriptClass'AbilityModule_Blueprint'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "BlueprintGraphClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_SMBG_DetectionSpell_AnimaVent_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/BP_SMBG_DetectionSpell_AnimaVent.0"
+      },
+      "ModuleName": "DetectionSpell AnimaVents Blueprint",
+      "Triggers": {
+        "bHasStateTrigger": true,
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
+        "PlayMontageRef": {
+          "ModuleName": "PlayMontage"
+        },
+        "AnimNotifyClass": {
+          "ObjectName": "BlueprintGeneratedClass'AnimNotify_AttackDamagePoint_C'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/AnimNotifies/AnimNotify_AttackDamagePoint.1"
+        }
+      }
+    }
+  },
+  {
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_DetectAnimaVents'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.4"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -96,13 +96,13 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_DetectAnimaVents'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.4"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
@@ -110,6 +110,7 @@
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_DetectAnimaVents.0"
       },
       "bShouldRotateToCameraForward": false,
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -136,7 +137,6 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Runecrafting.T_Icon_Tag_Skill_Runecrafting",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
       "TraceProfile": {
         "Name": "NoCollision"
       },
@@ -152,25 +152,25 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_DetectAnimaVents:SpellModule_PlayMontage_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_DetectAnimaVents:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.3"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Cast'USD_DetectAnimaVents:SpellModule_Cast_0'",
-              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.1"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Blueprint'USD_DetectAnimaVents:SpellModule_Blueprint_0'",
+              "ObjectName": "AbilityModule_Activate'USD_DetectAnimaVents:SpellModule_Cast_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.0"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_DetectAnimaVents:SpellModule_CostItems_0'",
+              "ObjectName": "AbilityModule_Blueprint'USD_DetectAnimaVents:SpellModule_Blueprint_0'",
+              "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.1"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_CostItems'USD_DetectAnimaVents:SpellModule_CostItems_0'",
               "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/PerkSpells/DetectAnimaVents/USD_DetectAnimaVents.2"
             }
           }

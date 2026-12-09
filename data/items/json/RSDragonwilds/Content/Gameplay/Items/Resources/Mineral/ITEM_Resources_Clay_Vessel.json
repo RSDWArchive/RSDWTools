@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Clay_Bowls/SM_Clay_Bowl_01.SM_Clay_Bowl_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.04923631,
+          "Y": -0.07736778,
+          "Z": 1.3643233
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -16.890253,
+          "Y": -16.691792,
+          "Z": -0.36432332
+        },
+        "Max": {
+          "X": 16.791779,
+          "Y": 16.846525,
+          "Z": 19.271793
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

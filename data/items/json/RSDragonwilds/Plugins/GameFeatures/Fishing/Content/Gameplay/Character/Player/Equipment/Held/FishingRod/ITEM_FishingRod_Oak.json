@@ -39,19 +39,12 @@
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Bow/A_PlayerM_Attack_Bow_Hold.0"
       },
       "WindUpMaxMovementSpeedOverride": 150.0,
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
-      },
-      "BaseHeldEquipmentDamageNegationRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerDamageNegation'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerDamageNegation.0"
-        },
-        "RowName": "Tools"
       },
       "bLosesDurabilityOnAttack": false,
       "Slot": "ELoadoutSlotStrategy::HeldTwoHanded",
@@ -89,6 +82,35 @@
       "StaticMesh": {
         "AssetPathName": "/Fishing/Art/Skeleton/Weapons/Tools/Fishing_Rod_2H_02/SM_Fishing_Rod_2H_02.SM_Fishing_Rod_2H_02",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -5.92051,
+          "Y": 107.68624,
+          "Z": 9.045606
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -18.02434,
+          "Y": -7.183089,
+          "Z": -26.704815
+        },
+        "Max": {
+          "X": 6.183321,
+          "Y": 8.045605,
+          "Z": 242.0773
+        },
+        "IsValid": 1
       },
       "PowerLevel": 3,
       "Weight": 1.5,

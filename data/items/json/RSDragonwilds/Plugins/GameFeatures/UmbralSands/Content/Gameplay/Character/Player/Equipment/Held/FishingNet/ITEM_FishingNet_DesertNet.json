@@ -24,10 +24,10 @@
       },
       "LeftHandIKBoneName": "Prop_SecondHandSocket",
       "WindUpMaxMovementSpeedOverride": 150.0,
-      "BaseHeldEquipmentPowerLevelRowHandle": {
-        "DataTable": {
-          "ObjectName": "DataTable'DT_PlayerWeaponPowerLevels'",
-          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/DT_PlayerWeaponPowerLevels.0"
+      "BaseHeldEquipmentPowerLevelCurveTableHandle": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'CT_PlayerWeaponPowerLevels'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/CT_PlayerWeaponPowerLevels.0"
         },
         "RowName": "Weapons"
       },
@@ -65,6 +65,35 @@
       "StaticMesh": {
         "AssetPathName": "/Fishing/Art/Skeleton/Weapons/Tools/Fishing_Net_2H_02/SM_Fishing_Net_Wool.SM_Fishing_Net_Wool",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -22.807774,
+          "Y": 28.402983,
+          "Z": 10.142613
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": 4.4409404,
+          "Y": 2.0360053,
+          "Z": -9.114644
+        },
+        "Max": {
+          "X": 41.174606,
+          "Y": 54.769962,
+          "Z": 9.142613
+        },
+        "IsValid": 1
       },
       "PowerLevel": 7,
       "Weight": 1.0,

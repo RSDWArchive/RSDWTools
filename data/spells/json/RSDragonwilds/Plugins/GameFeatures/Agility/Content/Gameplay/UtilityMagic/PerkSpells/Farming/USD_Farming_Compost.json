@@ -1,22 +1,12 @@
 [
   {
-    "Type": "DominionShape_Sphere",
-    "Name": "DominionShape_Sphere_0",
-    "Outer": {
-      "ObjectName": "SpellModule_Shape'USD_Farming_Compost:SpellModule_Shape_0'",
-      "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.7"
-    },
-    "Class": "UScriptClass'DominionShape_Sphere'",
-    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted"
-  },
-  {
-    "Type": "SpellModule_Cast",
+    "Type": "AbilityModule_Activate",
     "Name": "SpellModule_Cast_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Farming_Compost'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.9"
     },
-    "Class": "UScriptClass'SpellModule_Cast'",
+    "Class": "UScriptClass'AbilityModule_Activate'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ModuleName": "Cast",
@@ -32,13 +22,13 @@
     }
   },
   {
-    "Type": "SpellModule_Collision",
+    "Type": "AbilityModule_Collision",
     "Name": "SpellModule_Collision_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Farming_Compost'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.9"
     },
-    "Class": "UScriptClass'SpellModule_Collision'",
+    "Class": "UScriptClass'AbilityModule_Collision'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Profile": {
@@ -56,18 +46,18 @@
       "ModuleName": "Collision",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting"
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_Compost",
+    "Type": "AbilityModule_Compost",
     "Name": "SpellModule_Compost_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Farming_Compost'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.9"
     },
-    "Class": "UScriptClass'SpellModule_Compost'",
+    "Class": "UScriptClass'AbilityModule_Compost'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "RemoveCombinedContentAmountRef": {
@@ -76,7 +66,7 @@
       "ModuleName": "Compost",
       "Triggers": {
         "bHasStateTrigger": true,
-        "StateTrigger": "ESpellStateTrigger::FinishedCasting",
+        "StateTrigger": "EModularAbilityStateTrigger::Activated",
         "CollisionRef": {
           "ModuleName": "Collision"
         }
@@ -84,13 +74,13 @@
     }
   },
   {
-    "Type": "SpellModule_CostItems",
+    "Type": "AbilityModule_CostItems",
     "Name": "SpellModule_CostItems_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Farming_Compost'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.9"
     },
-    "Class": "UScriptClass'SpellModule_CostItems'",
+    "Class": "UScriptClass'AbilityModule_CostItems'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "ItemsCostInfo": [
@@ -123,19 +113,20 @@
     }
   },
   {
-    "Type": "SpellModule_PlayMontage",
+    "Type": "AbilityModule_PlayMontage",
     "Name": "SpellModule_PlayMontage_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Farming_Compost'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.9"
     },
-    "Class": "UScriptClass'SpellModule_PlayMontage'",
+    "Class": "UScriptClass'AbilityModule_PlayMontage'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Montage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Sorcery_Spellcast_Mucksplosion'",
         "ObjectPath": "RSDragonwilds/Content/Art/Animation/PlayerM/Sorcery/AM_PlayerM_Sorcery_Spellcast_Mucksplosion.0"
       },
+      "AnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "ModuleName": "PlayMontage",
       "Triggers": {
         "bHasStateTrigger": true
@@ -143,13 +134,13 @@
     }
   },
   {
-    "Type": "SpellModule_RemoveCombinedContentAmount",
+    "Type": "AbilityModule_RemoveCombinedContentAmount",
     "Name": "SpellModule_RemoveCombinedContentAmount_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Farming_Compost'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.9"
     },
-    "Class": "UScriptClass'SpellModule_RemoveCombinedContentAmount'",
+    "Class": "UScriptClass'AbilityModule_RemoveCombinedContentAmount'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "AmountToRemove": 150,
@@ -170,35 +161,36 @@
       "bStoreDispenseResults": true,
       "ModuleName": "RemoveCombinedContentAmount",
       "Triggers": {
-        "bHasStateTrigger": true
+        "bHasStateTrigger": true,
+        "StateTrigger": "EModularAbilityStateTrigger::Activated"
       }
     }
   },
   {
-    "Type": "SpellModule_Shape",
+    "Type": "AbilityModule_Shape",
     "Name": "SpellModule_Shape_0",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Farming_Compost'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.9"
     },
-    "Class": "UScriptClass'SpellModule_Shape'",
+    "Class": "UScriptClass'AbilityModule_Shape'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "Shape": {
         "ObjectName": "DominionShape_Sphere'USD_Farming_Compost:SpellModule_Shape_0.DominionShape_Sphere_0'",
-        "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.0"
+        "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.8"
       },
       "ModuleName": "Shape"
     }
   },
   {
-    "Type": "SpellModule_UtilityMagic",
+    "Type": "AbilityModule_UtilityMagic",
     "Name": "SpellModule_UtilityMagic_1",
     "Outer": {
       "ObjectName": "UtilitySpellData'USD_Farming_Compost'",
       "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.9"
     },
-    "Class": "UScriptClass'SpellModule_UtilityMagic'",
+    "Class": "UScriptClass'AbilityModule_UtilityMagic'",
     "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Properties": {
       "UtilitySpellClass": {
@@ -209,6 +201,19 @@
       "Triggers": {
         "bHasStateTrigger": true
       }
+    }
+  },
+  {
+    "Type": "DominionShape_Sphere",
+    "Name": "DominionShape_Sphere_0",
+    "Outer": {
+      "ObjectName": "AbilityModule_Shape'USD_Farming_Compost:SpellModule_Shape_0'",
+      "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.6"
+    },
+    "Class": "UScriptClass'DominionShape_Sphere'",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "Radius": 300.0
     }
   },
   {
@@ -241,7 +246,7 @@
         "AssetPathName": "/Game/Art/UI/Skills/Icons/Tags/T_Icon_Tag_Skill_Farming.T_Icon_Tag_Skill_Farming",
         "SubPathString": ""
       },
-      "SpellcastingAnimationEquipmentRequirements": "ESpellcastingAnimationEquipmentRequirements::HideAll",
+      "PlacementAnimationEquipmentRequirements": "EAbilityAnimationEquipmentRequirements::HideAll",
       "CastType": "EUtilitySpellCastType::Placed",
       "SpellPlacementMontage": {
         "ObjectName": "AnimMontage'AM_PlayerM_Nature_SpellCastMode_Targeting'",
@@ -263,7 +268,7 @@
         "ObjectName": "ForceFeedbackEffect'SpellPadColourGreen'",
         "ObjectPath": "RSDragonwilds/Content/Gameplay/UtilityMagic/SpellPadColourFeedback/SpellPadColourGreen.1"
       },
-      "SpecialRequirementsStrategy": {
+      "ActivationRequirementsStrategy": {
         "ObjectName": "BlueprintGeneratedClass'BP_USSRS_RequiresCompostAmount_Compost_C'",
         "ObjectPath": "/Agility/Gameplay/UtilityMagic/PerkSpells/Farming/BP_USSRS_RequiresCompostAmount_Compost"
       },
@@ -271,50 +276,50 @@
         "Modules": [
           {
             "Module": {
-              "ObjectName": "SpellModule_PlayMontage'USD_Farming_Compost:SpellModule_PlayMontage_0'",
-              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.5"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Cast'USD_Farming_Compost:SpellModule_Cast_0'",
-              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.1"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_UtilityMagic'USD_Farming_Compost:SpellModule_UtilityMagic_1'",
-              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.8"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_Collision'USD_Farming_Compost:SpellModule_Collision_0'",
-              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.2"
-            }
-          },
-          {
-            "Module": {
-              "ObjectName": "SpellModule_CostItems'USD_Farming_Compost:SpellModule_CostItems_0'",
+              "ObjectName": "AbilityModule_PlayMontage'USD_Farming_Compost:SpellModule_PlayMontage_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.4"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Shape'USD_Farming_Compost:SpellModule_Shape_0'",
+              "ObjectName": "AbilityModule_Activate'USD_Farming_Compost:SpellModule_Cast_0'",
+              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.0"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_UtilityMagic'USD_Farming_Compost:SpellModule_UtilityMagic_1'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.7"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_Compost'USD_Farming_Compost:SpellModule_Compost_0'",
+              "ObjectName": "AbilityModule_Collision'USD_Farming_Compost:SpellModule_Collision_0'",
+              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.1"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_CostItems'USD_Farming_Compost:SpellModule_CostItems_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.3"
             }
           },
           {
             "Module": {
-              "ObjectName": "SpellModule_RemoveCombinedContentAmount'USD_Farming_Compost:SpellModule_RemoveCombinedContentAmount_1'",
+              "ObjectName": "AbilityModule_Shape'USD_Farming_Compost:SpellModule_Shape_0'",
               "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.6"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_RemoveCombinedContentAmount'USD_Farming_Compost:SpellModule_RemoveCombinedContentAmount_1'",
+              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.5"
+            }
+          },
+          {
+            "Module": {
+              "ObjectName": "AbilityModule_Compost'USD_Farming_Compost:SpellModule_Compost_0'",
+              "ObjectPath": "RSDragonwilds/Plugins/GameFeatures/Agility/Content/Gameplay/UtilityMagic/PerkSpells/Farming/USD_Farming_Compost.2"
             }
           }
         ]

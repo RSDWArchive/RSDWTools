@@ -1,0 +1,91 @@
+[
+  {
+    "Type": "BP_Consumables_SkillTome_C",
+    "Name": "ITEM_Consumable_Tome_Tier2_Prayer",
+    "Class": "BlueprintGeneratedClass'RSDragonwilds/Content/Gameplay/Items/Consumables/BP_Consumables_SkillTome.BP_Consumables_SkillTome_C'",
+    "Template": {
+      "ObjectName": "BP_Consumables_SkillTome_C'Default__BP_Consumables_SkillTome_C'",
+      "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/BP_Consumables_SkillTome.1"
+    },
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "XPEventHandle": {
+        "DataTable": {
+          "ObjectName": "DataTable'DT_XPEvents_Tomes'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/Tomes/DT_XPEvents_Tomes.0"
+        },
+        "RowName": "Tome_Tier2_Prayer"
+      },
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "SkillTome.Intermediate.Prayer",
+        "SourceString": "Tome of Prayer - Vol 2",
+        "LocalizedString": "Tome of Prayer - Vol 2"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "SkillTome.Intermediate.Prayer",
+        "SourceString": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP.",
+        "LocalizedString": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP."
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Skill_Tome_Prayer.T_Icon_Skill_Tome_Prayer",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Env/Props/Gameplay_Props/Skill_Tomes/SM_Skill_Tome_Mining.SM_Skill_Tome_Mining",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.5091534,
+          "Y": 6.098337,
+          "Z": 14.358985
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.25468,
+          "Y": -19.992119,
+          "Z": -1.0606391
+        },
+        "Max": {
+          "X": 14.236374,
+          "Y": 32.188793,
+          "Z": 13.358984
+        },
+        "IsValid": 1
+      },
+      "MaxStackSize": 99,
+      "Weight": 2.0,
+      "Category": {
+        "TagName": "ItemFilter.Type.Consumable.Tome"
+      },
+      "ItemFilterTags": [
+        "ItemFilter.Type.Consumable.Tome"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Skillbook"
+      },
+      "PersistenceID": "BG3M0U6N175bxb-Lytvo3w",
+      "InternalName": "tome_t2_prayer",
+      "NativeClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_Consumables_SkillTome_C'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/BP_Consumables_SkillTome.0"
+      }
+    }
+  }
+]

@@ -30,6 +30,35 @@
         "AssetPathName": "/Game/Art/Item/Resources/Planks/SM_Plank_Ash_01.SM_Plank_Ash_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.028412342,
+          "Y": 0.0059661865,
+          "Z": 8.359973
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": -0.70710677,
+          "Z": 0.0,
+          "W": -0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -51.5458,
+          "Y": -13.104603,
+          "Z": -1.062009
+        },
+        "Max": {
+          "X": 51.55773,
+          "Y": 13.161427,
+          "Z": 7.3599734
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -33,6 +33,26 @@
         "AssetPathName": "/Game/Art/Env/Props/Narrative_Props/Examination_Table/SM_Goblin_Legs.SM_Goblin_Legs",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.043180466,
+          "Y": 26.129025,
+          "Z": -23.563354
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -34.63551,
+          "Y": -75.11891,
+          "Z": 24.563354
+        },
+        "Max": {
+          "X": 34.54915,
+          "Y": 22.86086,
+          "Z": 118.304665
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

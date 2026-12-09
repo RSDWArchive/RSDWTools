@@ -8,14 +8,14 @@
       "ItemsConsumed": [
         {
           "ItemData": {
-            "ObjectName": "ItemData'ITEM_Resources_Fang'",
+            "ObjectName": "InterrableRemainsData'ITEM_Resources_Fang'",
             "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Fang.0"
           },
           "Count": 4
         },
         {
           "ItemData": {
-            "ObjectName": "ItemData'ITEM_Resources_AnimalBone'",
+            "ObjectName": "InterrableRemainsData'ITEM_Resources_AnimalBone'",
             "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_AnimalBone.0"
           },
           "Count": 4

@@ -29,6 +29,35 @@
         "AssetPathName": "/Fishing/Art/Skeleton/NPC/Aquatic/Fish_Bass_Undead_01/SM_Fish_Bass_Undead_01.SM_Fish_Bass_Undead_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.5651929,
+          "Y": -48.280216,
+          "Z": 10.427372
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": 0.0,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -9.427372,
+          "Y": -92.09438,
+          "Z": -12.930607
+        },
+        "Max": {
+          "X": 9.427372,
+          "Y": -4.4660444,
+          "Z": 16.060993
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

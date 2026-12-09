@@ -24,11 +24,11 @@
         },
         "RowName": "Consume_Tier1_Food"
       },
-      "Duration": 300.0,
+      "Duration": 150.0,
       "GameplayEffectsToApply": [
         {
           "Effect": {
-            "ObjectName": "GE_HealthFruit_C'ITEM_Consumable_Tea_Pumpkin:GE_HealthFruit_C_1'",
+            "ObjectName": "GE_HealthFruit_C'ITEM_Consumable_Tea_Pumpkin:GE_HealthFruit_C_0'",
             "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/Food/Items/v3/ITEM_Consumable_Tea_Pumpkin.2"
           }
         }
@@ -62,6 +62,26 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Item/Resources/Wrapped_Liquid_Container/SM_Wrapped_Liquid_Container_01.SM_Wrapped_Liquid_Container_01",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 2.5
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -15.849242,
+          "Y": -15.849242,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 15.849242,
+          "Y": 15.849242,
+          "Z": 27.5
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 50,
       "Weight": 1.0,
@@ -126,7 +146,7 @@
   },
   {
     "Type": "GE_HealthFruit_C",
-    "Name": "GE_HealthFruit_C_1",
+    "Name": "GE_HealthFruit_C_0",
     "Outer": {
       "ObjectName": "BP_Consumables_Drink_C'ITEM_Consumable_Tea_Pumpkin'",
       "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Consumables/Food/Items/v3/ITEM_Consumable_Tea_Pumpkin.0"

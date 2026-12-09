@@ -38,6 +38,35 @@
         "AssetPathName": "/Game/Marketplace/AlchemistsHouse/Assets/Models/SM_Scroll_2.SM_Scroll_2",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 7.977168
+        },
+        "Rotation": {
+          "X": 0.5,
+          "Y": -0.5,
+          "Z": 0.5,
+          "W": -0.5,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -23.960094,
+          "Y": -6.977168,
+          "Z": -6.9771686
+        },
+        "Max": {
+          "X": 23.960094,
+          "Y": 6.977168,
+          "Z": 6.9771686
+        },
+        "IsValid": 1
+      },
       "MaxStackSize": 99,
       "ItemFilterTags": [
         "ItemFilter.Type.Consumable.Plan"

@@ -29,6 +29,26 @@
         "AssetPathName": "/Game/Art/Item/Resources/Mining_Nodes/Coal/SM_Mining_Ore_Coal_02.SM_Mining_Ore_Coal_02",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.11442089,
+          "Y": 0.20275497,
+          "Z": 12.165012
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -13.349802,
+          "Y": -13.436646,
+          "Z": -11.165012
+        },
+        "Max": {
+          "X": 13.12096,
+          "Y": 13.0311365,
+          "Z": 14.9382305
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

@@ -8,7 +8,7 @@
       "ItemsConsumed": [
         {
           "ItemData": {
-            "ObjectName": "ItemData'ITEM_Resources_Fang'",
+            "ObjectName": "InterrableRemainsData'ITEM_Resources_Fang'",
             "ObjectPath": "RSDragonwilds/Content/Gameplay/Items/Resources/Animal/ITEM_Resources_Fang.0"
           },
           "Count": 1

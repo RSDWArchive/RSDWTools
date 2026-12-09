@@ -33,6 +33,35 @@
         "AssetPathName": "/DowdunReach/Art/Env/Architecture/DowdunReach/Nexus/SM_Dreamstone_Shard_01.SM_Dreamstone_Shard_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -9.316126,
+          "Y": 30.91938,
+          "Z": 9.648394
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -30.837717,
+          "Y": -9.549265,
+          "Z": -6.959304
+        },
+        "Max": {
+          "X": 12.205465,
+          "Y": 8.648393,
+          "Z": 68.798065
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

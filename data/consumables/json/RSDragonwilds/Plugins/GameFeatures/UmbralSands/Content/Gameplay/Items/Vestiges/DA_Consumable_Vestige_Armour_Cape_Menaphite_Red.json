@@ -17,7 +17,7 @@
       ],
       "UseVerb": {
         "Namespace": "",
-        "Key": "A0AF657B49BA67C5232D078FA631223F",
+        "Key": "CE5A1D454B723C9299F192823B702915",
         "SourceString": "Study",
         "LocalizedString": "Study"
       },
@@ -51,6 +51,35 @@
       "StaticMesh": {
         "AssetPathName": "/Game/Art/Env/Props/Gameplay_Props/Lore_Book/SM_DR_Scroll_02.SM_DR_Scroll_02",
         "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 4.7683716E-07,
+          "Y": 0.4820881,
+          "Z": 8.145835
+        },
+        "Rotation": {
+          "X": 0.70710677,
+          "Y": 0.0,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -7.1458416,
+          "Y": -28.347303,
+          "Z": -7.145838
+        },
+        "Max": {
+          "X": 7.145835,
+          "Y": 29.31148,
+          "Z": 7.1458387
+        },
+        "IsValid": 1
       },
       "MaxStackSize": 99,
       "ItemFilterTags": [

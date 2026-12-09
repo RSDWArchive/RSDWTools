@@ -29,6 +29,35 @@
         "AssetPathName": "/Game/Marketplace/AlchemistsHouse/Assets/Models/Book_2.Book_2",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 1.3210816,
+          "Y": 0.054909706,
+          "Z": 11.686507
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -16.673412,
+          "Y": -20.639364,
+          "Z": -1.625
+        },
+        "Max": {
+          "X": 14.031249,
+          "Y": 20.749184,
+          "Z": 10.686507
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

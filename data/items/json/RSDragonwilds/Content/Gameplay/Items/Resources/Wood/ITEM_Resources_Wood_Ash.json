@@ -30,6 +30,35 @@
         "AssetPathName": "/Game/Art/Env/Props/Env_Props/Human_Props/Campsite/SM_Chopped_Ash_log_01.SM_Chopped_Ash_log_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": -0.5975689,
+          "Y": 0.5437173,
+          "Z": 9.19328
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -9.935269,
+          "Y": -36.976894,
+          "Z": -8.976443
+        },
+        "Max": {
+          "X": 11.130406,
+          "Y": 38.064327,
+          "Z": 8.193279
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

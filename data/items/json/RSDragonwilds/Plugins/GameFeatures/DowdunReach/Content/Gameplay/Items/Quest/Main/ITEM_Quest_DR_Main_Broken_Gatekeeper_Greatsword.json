@@ -33,6 +33,35 @@
         "AssetPathName": "/DowdunReach/Art/Skeleton/Weapons/Faction/M_LRG_Black_Knight_Titan_Sword_1H_01/SM_M_LRG_Black_Knight_Titan_Sword_1H_01.SM_M_LRG_Black_Knight_Titan_Sword_1H_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 246.58768,
+          "Z": 29.664942
+        },
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.70710677,
+          "Z": -0.70710677,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -64.13131,
+          "Y": -28.664942,
+          "Z": -84.70384
+        },
+        "Max": {
+          "X": 64.13131,
+          "Y": 28.664942,
+          "Z": 577.8792
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 99,

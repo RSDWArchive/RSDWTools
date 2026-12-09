@@ -81,6 +81,26 @@
         "AssetPathName": "/Game/Art/Item/Consumable/Food/SM_Cabbage_01.SM_Cabbage_01",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.061645508,
+          "Y": -0.5626726,
+          "Z": 18.344818
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -17.841978,
+          "Y": -18.831587,
+          "Z": -17.344818
+        },
+        "Max": {
+          "X": 17.718687,
+          "Y": 19.956932,
+          "Z": 16.98513
+        },
+        "IsValid": 1
+      },
       "MaxStackSize": 99,
       "Weight": 0.7,
       "Category": {

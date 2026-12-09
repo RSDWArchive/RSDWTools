@@ -1,0 +1,135 @@
+[
+  {
+    "Type": "TrinketItemData",
+    "Name": "ITEM_Trinket_Holy_Symbol",
+    "Class": "UScriptClass'TrinketItemData'",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Properties": {
+      "bLosesDurabilityOverTimeEquipped": true,
+      "bLosesDurabilityOnAttack": false,
+      "bLosesDurabilityOnDamageReceived": false,
+      "Slot": "ELoadoutSlotStrategy::Necklace",
+      "AssociatedSkill": {
+        "ObjectName": "SkillData'SKILL_Attack'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Skills/SKILL_Attack.1"
+      },
+      "GrantedEffects": [
+        {
+          "ObjectName": "BlueprintGeneratedClass'GE_Trinket_ReducePrayerRegenTime_C'",
+          "ObjectPath": "RSDragonwilds/Content/Gameplay/GameplayEffects/Trinkets/GE_Trinket_ReducePrayerRegenTime.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'GE_Trinket_HolySymbol_C'",
+          "ObjectPath": "/Prayer/Gameplay/GameplayEffects/GE_Trinket_HolySymbol"
+        }
+      ],
+      "Name": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemNames.ST_ItemNames",
+        "Key": "Prayer.Amulet.HolySymbol",
+        "SourceString": "Holy Symbol",
+        "LocalizedString": "Holy Symbol"
+      },
+      "FlavourText": {
+        "TableId": "/Game/Gameplay/Items/ST_ItemDescriptions.ST_ItemDescriptions",
+        "Key": "Prayer.Amulet.HolySymbol",
+        "SourceString": "A necklace that proudly displays the Saradomin symbol.",
+        "LocalizedString": "A necklace that proudly displays the Saradomin symbol."
+      },
+      "Icon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Holy_Symbol.T_Icon_Holy_Symbol",
+        "SubPathString": ""
+      },
+      "CategoryClassIcon": {
+        "AssetPathName": "/Prayer/Art/UI/Icons/Icons/T_Icon_Tag_Skill_Prayer.T_Icon_Tag_Skill_Prayer",
+        "SubPathString": ""
+      },
+      "StaticMesh": {
+        "AssetPathName": "/Game/Art/Item/Resources/Jewelers_Box/SM_Jewelers_Box_01.SM_Jewelers_Box_01",
+        "SubPathString": ""
+      },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": -1.2523022,
+          "Z": 2.44554
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -24.112701,
+          "Y": -16.874136,
+          "Z": -1.44554
+        },
+        "Max": {
+          "X": 24.112701,
+          "Y": 19.37874,
+          "Z": 28.042828
+        },
+        "IsValid": 1
+      },
+      "Weight": 1.0,
+      "Category": {
+        "TagName": "Item.Equipment.Trinket"
+      },
+      "ItemFilterTags": [
+        "Item.Equipment.Trinket"
+      ],
+      "AudioSwitchTag": {
+        "TagName": "Audio.Magic.Trinket"
+      },
+      "MaxDrawDistance": 32000.0,
+      "BaseDurability": 24000,
+      "RepairCostRatios": [
+        1.0
+      ],
+      "DurabilityVsResourceConsumptionCurve": {
+        "ObjectName": "CurveFloat'CF_DurabilityRepairCost'",
+        "ObjectPath": "RSDragonwilds/Content/Gameplay/Character/Player/Equipment/Held/Hatchet/CF_DurabilityRepairCost.0"
+      },
+      "OnBreakSound": {
+        "ObjectName": "DominionMetaSoundSource'MSS_Pl_Cr_ItemBreak_Trinket'",
+        "ObjectPath": "RSDragonwilds/Content/Audio/MetasoundSources/UI/Crafting/Workbench/ItemBreak/MSS_Pl_Cr_ItemBreak_Trinket.0"
+      },
+      "BuffDatas": [
+        {
+          "Title": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "PrayerSymbol.Boon.Name",
+            "SourceString": "Nature",
+            "LocalizedString": "Nature"
+          },
+          "Description": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "PrayerSymbol.Boon.Description",
+            "SourceString": "Slightly increases the recharge rate of Prayer Point Charges.",
+            "LocalizedString": "Slightly increases the recharge rate of Prayer Point Charges."
+          },
+          "BuffIcon": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Title": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "HolySymbol.Boon.Name.1",
+            "SourceString": "Saradomin Alignment",
+            "LocalizedString": "Saradomin Alignment"
+          },
+          "Description": {
+            "TableId": "/Game/Gameplay/Items/ST_ItemBuffs.ST_ItemBuffs",
+            "Key": "HolySymbol.Boon.Description.1",
+            "SourceString": "Moderately increase the chance of lighting from the Saradomin Prayer.",
+            "LocalizedString": "Moderately increase the chance of lighting from the Saradomin Prayer."
+          },
+          "BuffIcon": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          }
+        }
+      ],
+      "PersistenceID": "dmzh6EScb3UIBve7o5D5VQ",
+      "InternalName": "trinket_prayer_holy_symbol"
+    }
+  }
+]

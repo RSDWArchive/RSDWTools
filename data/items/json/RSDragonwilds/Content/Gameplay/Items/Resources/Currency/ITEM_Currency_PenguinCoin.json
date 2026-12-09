@@ -29,9 +29,41 @@
         "AssetPathName": "/Game/Art/Item/Resources/Penguin_Coin/SM_Penguin_Coin_02.SM_Penguin_Coin_02",
         "SubPathString": ""
       },
+      "DropTransformOffset": {
+        "Location": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 4.5779886
+        },
+        "Rotation": {
+          "X": 1.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 0.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        }
+      },
+      "DropCollisionBox": {
+        "Min": {
+          "X": -15.650379,
+          "Y": -15.6504135,
+          "Z": -3.5779889
+        },
+        "Max": {
+          "X": 15.650379,
+          "Y": 15.6504135,
+          "Z": 3.5779889
+        },
+        "IsValid": 1
+      },
       "bShowNotificationOnFirstPickup": true,
       "bGoIntoHotbarOnPickup": false,
       "MaxStackSize": 9999,
+      "Category": {
+        "TagName": "ItemFilter.Material.SpecialMaterial"
+      },
       "ItemFilterTags": [
         "ItemFilter.Material.SpecialMaterial"
       ],
